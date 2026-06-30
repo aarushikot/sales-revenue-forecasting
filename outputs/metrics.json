@@ -1,0 +1,49 @@
+{
+  "forecast_engine": "fallback_trend_seasonal",
+  "forecast_horizon_months": 12,
+  "categories": [
+    "Apparel",
+    "Electronics",
+    "Home & Kitchen"
+  ],
+  "etl": {
+    "raw_rows": 3296,
+    "rows_after_dedupe": 3294,
+    "dropped_unparseable_date": 0,
+    "dropped_missing_keys": 1,
+    "standardized_categories": 3,
+    "recomputed_revenue": 2,
+    "final_rows": 3293,
+    "notes": [
+      "Removed 2 exact duplicate row(s).",
+      "Standardized casing/whitespace on 3 category value(s).",
+      "Dropped 1 row(s) missing key field(s)."
+    ]
+  },
+  "total_historical_revenue": 24810208.65,
+  "historical_rows": 3293,
+  "revenue_per_category": {
+    "Apparel": 4875172.73,
+    "Electronics": 14074227.02,
+    "Home & Kitchen": 5860808.9
+  },
+  "backtest_mape_per_category_pct": {
+    "Apparel": 2.66,
+    "Electronics": 2.12,
+    "Home & Kitchen": 1.1
+  },
+  "backtest_mape_mean_pct": 1.96,
+  "artifacts": {
+    "charts": {
+      "actual_vs_forecast_apparel": "outputs/actual_vs_forecast_apparel.png",
+      "actual_vs_forecast_electronics": "outputs/actual_vs_forecast_electronics.png",
+      "actual_vs_forecast_home_and_kitchen": "outputs/actual_vs_forecast_home_and_kitchen.png",
+      "seasonality": "outputs/seasonality.png"
+    },
+    "powerbi_exports": {
+      "fact_sales": "powerbi/fact_sales.csv",
+      "dim_date": "powerbi/dim_date.csv",
+      "forecast": "powerbi/forecast.csv"
+    }
+  }
+}

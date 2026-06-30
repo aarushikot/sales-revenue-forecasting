@@ -1,0 +1,3294 @@
+date,category,units,unit_price,revenue,region
+2022-01-01,Apparel,56,40.04,2242.24,South
+2022-01-01,Electronics,106,82.35,8729.1,South
+2022-01-01,Home & Kitchen,72,54.37,3914.64,South
+2022-01-02,Apparel,64,37.77,2417.28,East
+2022-01-02,Electronics,110,87.4,9614.0,East
+2022-01-02,Home & Kitchen,66,56.01,3696.66,East
+2022-01-03,Apparel,44,40.02,1760.88,West
+2022-01-03,Electronics,68,81.68,5554.24,West
+2022-01-03,Home & Kitchen,41,57.64,2363.24,West
+2022-01-04,Apparel,44,39.02,1716.88,North
+2022-01-04,Electronics,86,84.19,7240.34,North
+2022-01-04,Home & Kitchen,51,57.11,2912.61,North
+2022-01-05,Apparel,42,39.79,1671.18,South
+2022-01-05,Electronics,85,82.82,7039.7,South
+2022-01-05,Home & Kitchen,44,53.48,2353.12,South
+2022-01-06,Apparel,45,40.73,1832.85,East
+2022-01-06,Electronics,92,86.98,8002.16,East
+2022-01-06,Home & Kitchen,44,55.41,2438.04,East
+2022-01-07,Apparel,50,39.65,1982.5,West
+2022-01-07,Electronics,86,87.87,7556.82,West
+2022-01-07,Home & Kitchen,50,54.23,2711.5,West
+2022-01-08,Apparel,60,40.53,2431.8,North
+2022-01-08,Electronics,108,82.81,8943.48,North
+2022-01-08,Home & Kitchen,61,52.91,3227.51,North
+2022-01-09,Apparel,67,39.48,2645.16,South
+2022-01-09,Electronics,107,82.55,8832.85,South
+2022-01-09,Home & Kitchen,68,54.23,3687.64,South
+2022-01-10,Apparel,49,41.18,2017.82,East
+2022-01-10,Electronics,93,84.87,7892.91,East
+2022-01-10,Home & Kitchen,47,57.55,2704.85,East
+2022-01-11,Apparel,51,42.13,2148.63,West
+2022-01-11,Electronics,84,83.26,6993.84,West
+2022-01-11,Home & Kitchen,50,57.1,2855.0,West
+2022-01-12,Apparel,42,40.02,1680.84,North
+2022-01-12,Electronics,96,84.61,8122.56,North
+2022-01-12,Home & Kitchen,48,55.4,2659.2,North
+2022-01-13,Apparel,46,39.88,1834.48,South
+2022-01-13,Electronics,82,84.1,6896.2,South
+2022-01-13,Home & Kitchen,50,52.2,2610.0,South
+2022-01-14,Apparel,43,38.22,1643.46,East
+2022-01-14,Electronics,91,85.93,7819.63,East
+2022-01-14,Home & Kitchen,58,54.78,3177.24,East
+2022-01-15,Apparel,65,39.08,2540.2,West
+2022-01-15,Electronics,109,86.1,9384.9,West
+2022-01-15,Home & Kitchen,74,53.76,3978.24,West
+2022-01-16,Apparel,65,39.05,2538.25,North
+2022-01-16,Electronics,127,83.96,10662.92,North
+2022-01-16,Home & Kitchen,68,53.57,3642.76,North
+2022-01-17,Apparel,41,40.28,1651.48,South
+2022-01-17,Electronics,82,82.92,6799.44,South
+2022-01-17,Home & Kitchen,57,55.51,3164.07,South
+2022-01-18,Apparel,48,40.7,1953.6,East
+2022-01-18,Electronics,92,87.88,8084.96,East
+2022-01-18,Home & Kitchen,53,57.24,3033.72,East
+2022-01-19,Apparel,58,40.33,2339.14,West
+2022-01-19,Electronics,86,82.86,7125.96,West
+2022-01-19,Home & Kitchen,57,56.26,3206.82,West
+2022-01-20,Apparel,50,38.71,1935.5,North
+2022-01-20,Electronics,80,86.66,6932.8,North
+2022-01-20,Home & Kitchen,44,53.85,2369.4,North
+2022-01-21,Apparel,42,41.9,1759.8,South
+2022-01-21,Electronics,94,86.39,8120.66,South
+2022-01-21,Home & Kitchen,46,56.2,2585.2,South
+2022-01-22,Apparel,60,38.75,2325.0,East
+2022-01-22,Electronics,99,85.59,8473.41,East
+2022-01-22,Home & Kitchen,71,52.71,3742.41,East
+2022-01-23,Apparel,66,39.89,2632.74,West
+2022-01-23,Electronics,107,85.56,9154.92,West
+2022-01-23,Home & Kitchen,68,52.53,3572.04,West
+2022-01-24,Apparel,44,39.63,1743.72,North
+2022-01-24,Electronics,96,85.57,8214.72,North
+2022-01-24,Home & Kitchen,52,52.27,2718.04,North
+2022-01-25,Apparel,55,39.03,2146.65,South
+2022-01-25,Electronics,95,85.17,8091.15,South
+2022-01-25,Home & Kitchen,55,55.62,3059.1,South
+2022-01-26,Apparel,42,41.13,1727.46,East
+2022-01-26,Electronics,92,86.61,7968.12,East
+2022-01-26,Home & Kitchen,62,56.4,3496.8,East
+2022-01-27,Apparel,52,39.26,2041.52,West
+2022-01-27,Electronics,76,84.18,6397.68,West
+2022-01-27,Home & Kitchen,50,56.35,2817.5,West
+2022-01-28,Apparel,42,39.11,1642.62,North
+2022-01-28,Electronics,85,83.37,7086.45,North
+2022-01-28,Home & Kitchen,45,53.41,2403.45,North
+2022-01-29,Apparel,68,41.4,2815.2,South
+2022-01-29,Electronics,105,88.81,9325.05,South
+2022-01-29,Home & Kitchen,73,51.44,3755.12,South
+2022-01-30,Apparel,62,39.9,2473.8,East
+2022-01-30,Electronics,99,87.47,8659.53,East
+2022-01-30,Home & Kitchen,71,53.32,3785.72,East
+2022-01-31,Apparel,55,37.14,2042.7,West
+2022-01-31,Electronics,75,84.15,6311.25,West
+2022-01-31,Home & Kitchen,54,53.22,2873.88,West
+2022-02-01,Apparel,57,38.58,2199.06,North
+2022-02-01,Electronics,92,86.49,7957.08,North
+2022-02-01,Home & Kitchen,56,55.03,3081.68,North
+2022-02-02,Apparel,54,40.3,2176.2,South
+2022-02-02,Electronics,98,87.02,8527.96,South
+2022-02-02,Home & Kitchen,61,55.01,3355.61,South
+2022-02-03,Apparel,58,40.66,2358.28,East
+2022-02-03,Electronics,88,83.82,7376.16,East
+2022-02-03,Home & Kitchen,50,54.59,2729.5,East
+2022-02-04,Apparel,40,39.06,1562.4,West
+2022-02-04,Electronics,100,84.51,8451.0,West
+2022-02-04,Home & Kitchen,47,55.67,2616.49,West
+2022-02-05,Apparel,72,39.77,2863.44,North
+2022-02-05,Electronics,96,82.11,7882.56,North
+2022-02-05,Home & Kitchen,77,59.07,4548.39,North
+2022-02-06,Apparel,75,40.95,3071.25,South
+2022-02-06,Electronics,101,86.27,8713.27,South
+2022-02-06,Home & Kitchen,68,54.56,3710.08,South
+2022-02-07,Apparel,58,39.74,2304.92,East
+2022-02-07,Electronics,95,86.76,8242.2,East
+2022-02-07,Home & Kitchen,52,55.35,2878.2,East
+2022-02-08,Apparel,45,39.45,1775.25,West
+2022-02-08,Electronics,90,85.4,7686.0,West
+2022-02-08,Home & Kitchen,57,54.91,3129.87,West
+2022-02-09,Apparel,58,38.69,2244.02,North
+2022-02-09,Electronics,100,84.21,8421.0,North
+2022-02-09,Home & Kitchen,61,53.98,3292.78,North
+2022-02-10,Apparel,60,41.09,2465.4,South
+2022-02-10,Electronics,99,83.31,8247.69,South
+2022-02-10,Home & Kitchen,61,55.89,3409.29,South
+2022-02-11,Apparel,57,36.32,2070.24,East
+2022-02-11,Electronics,91,84.03,7646.73,East
+2022-02-11,Home & Kitchen,56,54.48,3050.88,East
+2022-02-12,Apparel,65,42.26,2746.9,West
+2022-02-12,Electronics,100,86.24,8624.0,West
+2022-02-12,Home & Kitchen,92,53.65,4935.8,West
+2022-02-13,Apparel,71,37.62,2671.02,North
+2022-02-13,Electronics,108,85.03,9183.24,North
+2022-02-13,Home & Kitchen,77,53.76,4139.52,North
+2022-02-14,Apparel,65,40.02,2601.3,South
+2022-02-14,Electronics,101,86.14,8700.14,South
+2022-02-14,Home & Kitchen,67,56.46,3782.82,South
+2022-02-15,Apparel,65,40.33,2621.45,East
+2022-02-15,Electronics,103,84.75,8729.25,East
+2022-02-15,Home & Kitchen,53,55.85,2960.05,East
+2022-02-16,Apparel,62,40.44,2507.28,West
+2022-02-16,Electronics,93,84.8,7886.4,West
+2022-02-16,Home & Kitchen,59,54.15,3194.85,West
+2022-02-17,Apparel,64,42.73,2734.72,North
+2022-02-17,Electronics,81,81.31,6586.11,North
+2022-02-17,Home & Kitchen,62,55.64,3449.68,North
+2022-02-18,Apparel,66,38.1,2514.6,South
+2022-02-18,Electronics,85,82.46,7009.1,South
+2022-02-18,Home & Kitchen,59,54.93,3240.87,South
+2022-02-19,Apparel,83,41.37,3433.71,East
+2022-02-19,Electronics,121,82.69,10005.49,East
+2022-02-19,Home & Kitchen,79,55.38,4375.02,East
+2022-02-20,Apparel,89,39.49,3514.61,West
+2022-02-20,Electronics,113,88.31,9979.03,West
+2022-02-20,Home & Kitchen,77,53.94,4153.38,West
+2022-02-21,Apparel,70,41.11,2877.7,North
+2022-02-21,Electronics,96,86.88,8340.48,North
+2022-02-21,Home & Kitchen,69,53.27,3675.63,North
+2022-02-22,Apparel,79,39.1,3088.9,South
+2022-02-22,Electronics,91,84.48,7687.68,South
+2022-02-22,Home & Kitchen,62,54.47,3377.14,South
+2022-02-23,Apparel,60,39.63,2377.8,East
+2022-02-23,Electronics,91,84.14,7656.74,East
+2022-02-23,Home & Kitchen,70,53.51,3745.7,East
+2022-02-24,Apparel,61,38.93,2374.73,West
+2022-02-24,Electronics,110,80.6,8866.0,West
+2022-02-24,Home & Kitchen,55,53.4,2937.0,West
+2022-02-25,Apparel,47,39.48,1855.56,North
+2022-02-25,Electronics,106,85.61,9074.66,North
+2022-02-25,Home & Kitchen,62,52.73,3269.26,North
+2022-02-26,Apparel,87,39.41,3428.67,South
+2022-02-26,Electronics,113,81.31,9188.03,South
+2022-02-26,Home & Kitchen,75,51.45,3858.75,South
+2022-02-27,Apparel,101,40.02,4042.02,East
+2022-02-27,Electronics,122,83.65,10205.3,East
+2022-02-27,Home & Kitchen,81,54.17,4387.77,East
+2022-02-28,Apparel,76,40.31,3063.56,West
+2022-02-28,Electronics,106,85.06,9016.36,West
+2022-02-28,Home & Kitchen,52,56.79,2953.08,West
+2022-03-01,Apparel,73,40.34,2944.82,North
+2022-03-01,Electronics,121,84.39,10211.19,North
+2022-03-01,Home & Kitchen,53,56.31,2984.43,North
+2022-03-02,Apparel,78,40.07,3125.46,South
+2022-03-02,Electronics,94,85.46,8033.24,South
+2022-03-02,Home & Kitchen,57,57.64,3285.48,South
+2022-03-03,Apparel,72,40.44,2911.68,East
+2022-03-03,Electronics,107,88.47,9466.29,East
+2022-03-03,Home & Kitchen,67,53.34,3573.78,East
+2022-03-04,Apparel,68,40.49,2753.32,West
+2022-03-04,Electronics,115,85.91,9879.65,West
+2022-03-04,Home & Kitchen,57,56.0,3192.0,West
+2022-03-05,Apparel,108,39.68,4285.44,North
+2022-03-05,Electronics,143,81.97,11721.71,North
+2022-03-05,Home & Kitchen,79,54.72,4322.88,North
+2022-03-06,Apparel,93,41.51,3860.43,South
+2022-03-06,Electronics,117,82.64,9668.88,South
+2022-03-06,Home & Kitchen,91,53.76,4892.16,South
+2022-03-07,Apparel,80,40.01,3200.8,East
+2022-03-07,Electronics,103,81.49,8393.47,East
+2022-03-07,Home & Kitchen,64,56.58,3621.12,East
+2022-03-08,Apparel,55,40.62,2234.1,West
+2022-03-08,Electronics,115,84.43,9709.45,West
+2022-03-08,Home & Kitchen,69,54.74,3777.06,West
+2022-03-09,Apparel,57,41.76,2380.32,North
+2022-03-09,Electronics,93,82.41,7664.13,North
+2022-03-09,Home & Kitchen,62,52.13,3232.06,North
+2022-03-10,Apparel,75,41.2,3090.0,South
+2022-03-10,Electronics,113,87.14,9846.82,South
+2022-03-10,Home & Kitchen,58,55.53,3220.74,South
+2022-03-11,Apparel,68,38.14,2593.52,East
+2022-03-11,Electronics,132,92.43,12200.76,East
+2022-03-11,Home & Kitchen,64,55.12,3527.68,East
+2022-03-12,Apparel,96,39.96,3836.16,West
+2022-03-12,Electronics,134,82.48,11052.32,West
+2022-03-12,Home & Kitchen,92,53.04,4879.68,West
+2022-03-13,Apparel,90,40.1,3609.0,North
+2022-03-13,Electronics,101,85.68,8653.68,North
+2022-03-13,Home & Kitchen,82,55.31,4535.42,North
+2022-03-14,Apparel,98,41.0,4018.0,South
+2022-03-14,Electronics,103,83.94,8645.82,South
+2022-03-14,Home & Kitchen,61,57.36,3498.96,South
+2022-03-15,Apparel,86,41.01,3526.86,East
+2022-03-15,Electronics,105,84.64,8887.2,East
+2022-03-15,Home & Kitchen,72,55.48,3994.56,East
+2022-03-16,Apparel,90,39.77,3579.3,West
+2022-03-16,Electronics,125,85.4,10675.0,West
+2022-03-16,Home & Kitchen,79,52.53,4149.87,West
+2022-03-17,Apparel,63,39.77,2505.51,North
+2022-03-17,Electronics,112,82.36,9224.32,North
+2022-03-17,Home & Kitchen,67,55.6,3725.2,North
+2022-03-18,Apparel,87,38.84,3379.08,South
+2022-03-18,Electronics,95,83.76,7957.2,South
+2022-03-18,Home & Kitchen,61,55.5,3385.5,South
+2022-03-19,Apparel,97,39.17,3799.49,East
+2022-03-19,Electronics,132,89.51,11815.32,East
+2022-03-19,Home & Kitchen,76,56.14,4266.64,East
+2022-03-20,Apparel,115,40.9,4703.5,West
+2022-03-20,Electronics,135,87.51,11813.85,West
+2022-03-20,Home & Kitchen,95,55.45,5267.75,West
+2022-03-21,Apparel,88,40.75,3586.0,North
+2022-03-21,Electronics,110,81.98,9017.8,North
+2022-03-21,Home & Kitchen,56,53.4,2990.4,North
+2022-03-22,Apparel,83,40.24,3339.92,South
+2022-03-22,Electronics,105,83.15,8730.75,South
+2022-03-22,Home & Kitchen,73,55.03,4017.19,South
+2022-03-23,Apparel,74,37.38,2766.12,East
+2022-03-23,Electronics,143,82.91,11856.13,East
+2022-03-23,Home & Kitchen,50,57.05,2852.5,East
+2022-03-24,Apparel,86,40.39,3473.54,West
+2022-03-24,Electronics,128,82.7,10585.6,West
+2022-03-24,Home & Kitchen,71,53.65,3809.15,West
+2022-03-25,Apparel,96,41.89,4021.44,North
+2022-03-25,Electronics,130,85.98,11177.4,North
+2022-03-25,Home & Kitchen,77,53.88,4148.76,North
+2022-03-26,Apparel,121,38.8,4694.8,South
+2022-03-26,Electronics,135,84.9,11461.5,South
+2022-03-26,Home & Kitchen,82,55.59,4558.38,South
+2022-03-27,Apparel,101,40.58,4098.58,East
+2022-03-27,Electronics,129,86.14,11112.06,East
+2022-03-27,Home & Kitchen,105,57.68,6056.4,East
+2022-03-28,Apparel,110,41.78,4595.8,West
+2022-03-28,Electronics,115,81.87,9415.05,West
+2022-03-28,Home & Kitchen,74,55.76,4126.24,West
+2022-03-29,Apparel,99,39.53,3913.47,North
+2022-03-29,Electronics,106,85.44,9056.64,North
+2022-03-29,Home & Kitchen,77,52.93,4075.61,North
+2022-03-30,Apparel,82,40.95,3357.9,South
+2022-03-30,Electronics,141,85.41,12042.81,South
+2022-03-30,Home & Kitchen,77,53.79,4141.83,South
+2022-03-31,Apparel,80,39.71,3176.8,East
+2022-03-31,Electronics,121,85.73,10373.33,East
+2022-03-31,Home & Kitchen,75,54.62,4096.5,East
+2022-04-01,Apparel,90,41.91,3771.9,West
+2022-04-01,Electronics,139,85.56,11892.84,West
+2022-04-01,Home & Kitchen,76,55.19,4194.44,West
+2022-04-02,Apparel,106,37.07,3929.42,North
+2022-04-02,Electronics,136,87.82,11943.52,North
+2022-04-02,Home & Kitchen,63,55.3,3483.9,North
+2022-04-03,Apparel,116,39.16,4542.56,South
+2022-04-03,Electronics,149,88.92,13249.08,South
+2022-04-03,Home & Kitchen,97,55.74,5406.78,South
+2022-04-04,Apparel,94,39.9,3750.6,East
+2022-04-04,Electronics,128,81.88,10480.64,East
+2022-04-04,Home & Kitchen,73,57.71,4212.83,East
+2022-04-05,Apparel,92,40.95,3767.4,West
+2022-04-05,Electronics,109,89.21,9723.89,West
+2022-04-05,Home & Kitchen,77,55.72,4290.44,West
+2022-04-06,Apparel,81,39.38,3189.78,North
+2022-04-06,Electronics,148,84.54,12511.92,North
+2022-04-06,Home & Kitchen,82,55.6,4559.2,North
+2022-04-07,Apparel,103,39.26,4043.78,South
+2022-04-07,Electronics,122,88.73,10825.06,South
+2022-04-07,Home & Kitchen,68,50.98,3466.64,South
+2022-04-08,Apparel,81,40.8,3304.8,East
+2022-04-08,Electronics,114,82.72,9430.08,East
+2022-04-08,Home & Kitchen,72,56.26,4050.72,East
+2022-04-09,Apparel,129,39.95,5153.55,West
+2022-04-09,Electronics,156,83.99,13102.44,West
+2022-04-09,Home & Kitchen,90,56.32,5068.8,West
+2022-04-10,Apparel,94,40.85,3839.9,North
+2022-04-10,Electronics,147,84.58,12433.26,North
+2022-04-10,Home & Kitchen,96,57.13,5484.48,North
+2022-04-11,Apparel,83,40.37,3350.71,South
+2022-04-11,Electronics,134,88.59,11871.06,South
+2022-04-11,Home & Kitchen,74,55.77,4126.98,South
+2022-04-12,Apparel,91,38.61,3513.51,East
+2022-04-12,Electronics,132,86.64,11436.48,East
+2022-04-12,Home & Kitchen,81,57.48,4655.88,East
+2022-04-13,Apparel,96,39.78,3818.88,West
+2022-04-13,Electronics,104,84.88,8827.52,West
+2022-04-13,Home & Kitchen,64,54.24,3471.36,West
+2022-04-14,Apparel,95,40.71,3867.45,North
+2022-04-14,Electronics,121,81.89,9908.69,North
+2022-04-14,Home & Kitchen,84,57.55,4834.2,North
+2022-04-15,Apparel,98,41.18,4035.64,South
+2022-04-15,Electronics,121,84.15,10182.15,South
+2022-04-15,Home & Kitchen,80,54.52,4361.6,South
+2022-04-16,Apparel,125,39.16,4895.0,East
+2022-04-16,Electronics,165,81.62,13467.3,East
+2022-04-16,Home & Kitchen,104,56.43,5868.72,East
+2022-04-17,Apparel,111,38.02,4220.22,West
+2022-04-17,Electronics,152,83.77,12733.04,West
+2022-04-17,Home & Kitchen,93,55.55,5166.15,West
+2022-04-18,Apparel,108,39.57,4273.56,North
+2022-04-18,Electronics,130,87.56,11382.8,North
+2022-04-18,Home & Kitchen,89,58.12,5172.68,North
+2022-04-19,Apparel,80,39.36,3148.8,South
+2022-04-19,Electronics,142,88.41,12554.22,South
+2022-04-19,Home & Kitchen,85,55.07,4680.95,South
+2022-04-20,Apparel,97,41.89,4063.33,East
+2022-04-20,Electronics,133,83.23,11069.59,East
+2022-04-20,Home & Kitchen,79,55.92,4417.68,East
+2022-04-21,Apparel,89,38.27,3406.03,West
+2022-04-21,Electronics,133,85.62,11387.46,West
+2022-04-21,Home & Kitchen,79,55.31,4369.49,West
+2022-04-22,Apparel,120,41.63,4995.6,North
+2022-04-22,Electronics,139,82.23,11429.97,North
+2022-04-22,Home & Kitchen,72,57.14,4114.08,North
+2022-04-23,Apparel,117,39.24,4591.08,South
+2022-04-23,Electronics,157,85.58,13436.06,South
+2022-04-23,Home & Kitchen,88,54.29,4777.52,South
+2022-04-24,Apparel,135,37.21,5023.35,East
+2022-04-24,Electronics,195,89.79,17509.05,East
+2022-04-24,Home & Kitchen,100,58.29,5829.0,East
+2022-04-25,Apparel,90,39.66,3569.4,West
+2022-04-25,Electronics,127,84.27,10702.29,West
+2022-04-25,Home & Kitchen,78,53.9,4204.2,West
+2022-04-26,Apparel,128,39.48,5053.44,North
+2022-04-26,Electronics,119,83.49,9935.31,North
+2022-04-26,Home & Kitchen,78,57.74,4503.72,North
+2022-04-27,Apparel,113,41.36,4673.68,South
+2022-04-27,Electronics,144,88.07,12682.08,South
+2022-04-27,Home & Kitchen,59,53.35,3147.65,South
+2022-04-28,Apparel,136,39.31,5346.16,East
+2022-04-28,Electronics,130,83.33,10832.9,East
+2022-04-28,Home & Kitchen,105,55.97,5876.85,East
+2022-04-29,Apparel,113,42.19,4767.47,West
+2022-04-29,Electronics,111,84.59,9389.49,West
+2022-04-29,Home & Kitchen,74,54.93,4064.82,West
+2022-04-30,Apparel,112,41.23,4617.76,North
+2022-04-30,Electronics,143,83.65,11961.95,North
+2022-04-30,Home & Kitchen,102,56.4,5752.8,North
+2022-05-01,Apparel,119,40.12,4774.28,South
+2022-05-01,Electronics,146,84.76,12374.96,South
+2022-05-01,Home & Kitchen,121,55.64,6732.44,South
+2022-05-02,Apparel,112,38.85,4351.2,East
+2022-05-02,Electronics,118,81.26,9588.68,East
+2022-05-02,Home & Kitchen,80,56.3,4504.0,East
+2022-05-03,Apparel,104,40.33,4194.32,West
+2022-05-03,Electronics,174,81.72,14219.28,West
+2022-05-03,Home & Kitchen,79,53.29,4209.91,West
+2022-05-04,Apparel,128,39.84,5099.52,North
+2022-05-04,Electronics,128,89.68,11479.04,North
+2022-05-04,Home & Kitchen,70,52.42,3669.4,North
+2022-05-05,Apparel,118,40.69,4801.42,South
+2022-05-05,Electronics,186,82.01,15253.86,South
+2022-05-05,Home & Kitchen,77,53.06,4085.62,South
+2022-05-06,Apparel,106,40.89,4334.34,East
+2022-05-06,Electronics,140,85.87,12021.8,East
+2022-05-06,Home & Kitchen,88,53.02,4665.76,East
+2022-05-07,Apparel,148,43.12,6381.76,West
+2022-05-07,Electronics,192,82.48,15836.16,West
+2022-05-07,Home & Kitchen,71,53.28,3782.88,West
+2022-05-08,Apparel,132,39.45,5207.4,North
+2022-05-08,Electronics,160,86.98,13916.8,North
+2022-05-08,Home & Kitchen,99,54.0,5346.0,North
+2022-05-09,Apparel,129,40.98,5286.42,South
+2022-05-09,Electronics,153,84.04,12858.12,South
+2022-05-09,Home & Kitchen,100,53.99,5399.0,South
+2022-05-10,Apparel,114,39.52,4505.28,East
+2022-05-10,Electronics,145,81.49,11816.05,East
+2022-05-10,Home & Kitchen,94,54.97,5167.18,East
+2022-05-11,Apparel,128,39.01,4993.28,West
+2022-05-11,Electronics,144,84.32,12142.08,West
+2022-05-11,Home & Kitchen,87,53.62,4664.94,West
+2022-05-12,Apparel,117,40.11,4692.87,North
+2022-05-12,Electronics,152,83.58,12704.16,North
+2022-05-12,Home & Kitchen,87,53.74,4675.38,North
+2022-05-13,Apparel,135,39.27,5301.45,South
+2022-05-13,Electronics,156,87.58,13662.48,South
+2022-05-13,Home & Kitchen,89,54.61,4860.29,South
+2022-05-14,Apparel,115,37.7,4335.5,East
+2022-05-14,Electronics,170,85.9,14603.0,East
+2022-05-14,Home & Kitchen,96,56.64,5437.44,East
+2022-05-15,Apparel,124,38.42,4764.08,West
+2022-05-15,Electronics,169,85.0,14365.0,West
+2022-05-15,Home & Kitchen,111,54.26,6022.86,West
+2022-05-16,Apparel,122,38.57,4705.54,North
+2022-05-16,Electronics,139,85.81,11927.59,North
+2022-05-16,Home & Kitchen,90,54.86,4937.4,North
+2022-05-17,Apparel,116,39.07,4532.12,South
+2022-05-17,Electronics,149,90.34,13460.66,South
+2022-05-17,Home & Kitchen,81,55.12,4464.72,South
+2022-05-18,Apparel,120,41.59,4990.8,East
+2022-05-18,Electronics,175,85.98,15046.5,East
+2022-05-18,Home & Kitchen,84,53.44,4488.96,East
+2022-05-19,Apparel,134,40.02,5362.68,West
+2022-05-19,Electronics,140,82.16,11502.4,West
+2022-05-19,Home & Kitchen,75,54.41,4080.75,West
+2022-05-20,Apparel,121,39.48,4777.08,North
+2022-05-20,Electronics,170,85.67,14563.9,North
+2022-05-20,Home & Kitchen,95,53.85,5115.75,North
+2022-05-21,Apparel,150,40.7,6105.0,South
+2022-05-21,Electronics,179,80.55,14418.45,South
+2022-05-21,Home & Kitchen,135,56.46,7622.1,South
+2022-05-22,Apparel,132,40.04,5285.28,East
+2022-05-22,Electronics,187,86.16,16111.92,East
+2022-05-22,Home & Kitchen,122,56.31,6869.82,East
+2022-05-23,Apparel,102,40.25,4105.5,West
+2022-05-23,Electronics,136,83.8,11396.8,West
+2022-05-23,Home & Kitchen,107,53.7,5745.9,West
+2022-05-24,Apparel,139,39.66,5512.74,North
+2022-05-24,Electronics,158,85.13,13450.54,North
+2022-05-24,Home & Kitchen,67,54.26,3635.42,North
+2022-05-25,Apparel,153,38.94,5957.82,South
+2022-05-25,Electronics,150,84.74,12711.0,South
+2022-05-25,Home & Kitchen,96,55.25,5304.0,South
+2022-05-26,Apparel,133,39.96,5314.68,East
+2022-05-26,Electronics,151,85.39,12893.89,East
+2022-05-26,Home & Kitchen,94,57.18,5374.92,East
+2022-05-27,Apparel,129,39.86,5141.94,West
+2022-05-27,Electronics,178,78.46,13965.88,West
+2022-05-27,Home & Kitchen,95,56.32,5350.4,West
+2022-05-28,Apparel,150,41.02,6153.0,North
+2022-05-28,Electronics,169,85.45,14441.05,North
+2022-05-28,Home & Kitchen,99,53.19,5265.81,North
+2022-05-29,Apparel,170,40.0,6800.0,South
+2022-05-29,Electronics,179,84.05,15044.95,South
+2022-05-29,Home & Kitchen,128,55.17,7061.76,South
+2022-05-30,Apparel,142,39.16,5560.72,East
+2022-05-30,Electronics,129,85.84,11073.36,East
+2022-05-30,Home & Kitchen,86,53.97,4641.42,East
+2022-05-31,Apparel,142,39.09,5550.78,West
+2022-05-31,Electronics,184,81.09,14920.56,West
+2022-05-31,Home & Kitchen,86,53.83,4629.38,West
+2022-06-01,Apparel,147,42.65,6269.55,North
+2022-06-01,Electronics,171,84.16,14391.36,North
+2022-06-01,Home & Kitchen,81,52.52,4254.12,North
+2022-06-02,Apparel,131,37.37,4895.47,South
+2022-06-02,Electronics,156,82.32,12841.92,South
+2022-06-02,Home & Kitchen,91,54.02,4915.82,South
+2022-06-03,Apparel,126,41.48,5226.48,East
+2022-06-03,Electronics,152,88.32,13424.64,East
+2022-06-03,Home & Kitchen,103,55.48,5714.44,East
+2022-06-04,Apparel,160,40.3,6448.0,West
+2022-06-04,Electronics,186,89.42,16632.12,West
+2022-06-04,Home & Kitchen,114,53.77,6129.78,West
+2022-06-05,Apparel,168,40.58,6817.44,North
+2022-06-05,Electronics,197,86.12,16965.64,North
+2022-06-05,Home & Kitchen,110,55.6,6116.0,North
+2022-06-06,Apparel,151,41.1,6206.1,South
+2022-06-06,Electronics,186,86.12,16018.32,South
+2022-06-06,Home & Kitchen,100,54.85,5485.0,South
+2022-06-07,Apparel,156,40.43,6307.08,East
+2022-06-07,Electronics,172,84.24,14489.28,East
+2022-06-07,Home & Kitchen,104,55.01,5721.04,East
+2022-06-08,Apparel,148,39.63,5865.24,West
+2022-06-08,Electronics,160,83.22,13315.2,West
+2022-06-08,Home & Kitchen,102,54.19,5527.38,West
+2022-06-09,Apparel,127,42.05,5340.35,North
+2022-06-09,Electronics,175,82.0,14350.0,North
+2022-06-09,Home & Kitchen,77,55.44,4268.88,North
+2022-06-10,Apparel,139,40.97,5694.83,South
+2022-06-10,Electronics,172,84.51,14535.72,South
+2022-06-10,Home & Kitchen,101,55.95,5650.95,South
+2022-06-11,Apparel,156,39.3,6130.8,East
+2022-06-11,Electronics,199,86.91,17295.09,East
+2022-06-11,Home & Kitchen,117,54.42,6367.14,East
+2022-06-12,Apparel,155,41.72,6466.6,West
+2022-06-12,Electronics,211,86.86,18327.46,West
+2022-06-12,Home & Kitchen,104,55.91,5814.64,West
+2022-06-13,Apparel,145,37.95,5502.75,North
+2022-06-13,Electronics,135,84.83,11452.05,North
+2022-06-13,Home & Kitchen,99,54.07,5352.93,North
+2022-06-14,Apparel,134,42.14,5646.76,South
+2022-06-14,Electronics,142,83.68,11882.56,South
+2022-06-14,Home & Kitchen,106,53.54,5675.24,South
+2022-06-15,Apparel,134,37.84,5070.56,East
+2022-06-15,Electronics,130,84.0,10920.0,East
+2022-06-15,Electronics,186,86.63,16113.18,East
+2022-06-15,Home & Kitchen,90,57.7,5193.0,East
+2022-06-16,Apparel,164,40.82,6694.48,West
+2022-06-16,Electronics,150,82.42,12363.0,West
+2022-06-16,Home & Kitchen,104,54.41,5658.64,West
+2022-06-17,Apparel,137,39.55,5418.35,North
+2022-06-17,Electronics,162,81.9,13267.8,North
+2022-06-17,Home & Kitchen,98,55.26,5415.48,North
+2022-06-18,Apparel,173,39.35,6807.55,South
+2022-06-18,Electronics,168,85.8,14414.4,South
+2022-06-18,Home & Kitchen,82,53.5,4387.0,South
+2022-06-19,Apparel,174,40.65,7073.1,East
+2022-06-19,Electronics,201,86.55,17396.55,East
+2022-06-19,Home & Kitchen,113,54.41,6148.33,East
+2022-06-20,Apparel,142,40.17,5704.14,West
+2022-06-20,Electronics,125,85.78,10722.5,West
+2022-06-20,Home & Kitchen,98,56.86,5572.28,West
+2022-06-21,Apparel,136,41.25,5610.0,North
+2022-06-21,Electronics,164,86.06,14113.84,North
+2022-06-21,Home & Kitchen,93,53.25,4952.25,North
+2022-06-22,Apparel,127,38.05,4832.35,South
+2022-06-22,Electronics,189,79.74,15070.86,South
+2022-06-22,Home & Kitchen,99,54.46,5391.54,South
+2022-06-23,Apparel,148,40.76,6032.48,East
+2022-06-23,Electronics,153,86.51,13236.03,East
+2022-06-23,Home & Kitchen,95,54.52,5179.4,East
+2022-06-24,Apparel,146,40.49,5911.54,West
+2022-06-24,Electronics,137,88.76,12160.12,West
+2022-06-24,Home & Kitchen,118,51.3,6053.4,West
+2022-06-25,Apparel,152,40.94,6222.88,North
+2022-06-25,Electronics,188,87.16,16386.08,North
+2022-06-25,Home & Kitchen,110,54.99,6048.9,North
+2022-06-26,Apparel,157,39.42,6188.94,South
+2022-06-26,Electronics,171,87.08,14890.68,South
+2022-06-26,Home & Kitchen,105,56.48,5930.4,South
+2022-06-27,Apparel,135,42.42,5726.7,East
+2022-06-27,Electronics,181,85.59,15491.79,East
+2022-06-27,Home & Kitchen,104,54.92,5711.68,East
+2022-06-28,Apparel,115,40.6,4669.0,West
+2022-06-28,Electronics,167,85.69,14310.23,West
+2022-06-28,Home & Kitchen,94,54.82,5153.08,West
+2022-06-29,Apparel,116,39.87,4624.92,North
+2022-06-29,Electronics,149,84.62,12608.38,North
+2022-06-29,Home & Kitchen,96,54.87,5267.52,North
+2022-06-30,Apparel,134,37.5,5025.0,South
+2022-06-30,Electronics,161,85.98,13842.78,South
+2022-06-30,Home & Kitchen,95,55.42,5264.9,South
+2022-07-01,Apparel,145,39.54,5733.3,East
+2022-07-01,Electronics,180,82.3,14814.0,East
+2022-07-01,Home & Kitchen,104,52.97,5508.88,East
+2022-07-02,Apparel,125,41.01,5126.25,West
+2022-07-02,Electronics,179,88.78,15891.62,West
+2022-07-02,Home & Kitchen,103,52.11,5367.33,West
+2022-07-03,Apparel,181,41.79,7563.99,North
+2022-07-03,Electronics,168,82.9,13927.2,North
+2022-07-03,Home & Kitchen,125,55.41,6926.25,North
+2022-07-04,Apparel,145,40.06,5808.7,South
+2022-07-04,Electronics,167,87.15,14554.05,South
+2022-07-04,Home & Kitchen,102,52.64,5369.28,South
+2022-07-05,Apparel,159,42.02,6681.18,East
+2022-07-05,Electronics,164,88.39,14495.96,East
+2022-07-05,Home & Kitchen,114,54.0,6156.0,East
+2022-07-06,Apparel,156,38.87,6063.72,West
+2022-07-06,Electronics,178,87.15,15512.7,West
+2022-07-06,Home & Kitchen,99,56.41,5584.59,West
+2022-07-07,Apparel,143,40.53,5795.79,North
+2022-07-07,Electronics,173,90.94,15732.62,North
+2022-07-07,Home & Kitchen,87,54.1,4706.7,North
+2022-07-08,Apparel,115,40.56,4664.4,South
+2022-07-08,Electronics,160,79.89,12782.4,South
+2022-07-08,Home & Kitchen,99,59.71,5911.29,South
+2022-07-09,Apparel,194,40.77,7909.38,East
+2022-07-09,Electronics,211,83.83,17688.13,East
+2022-07-09,Home & Kitchen,118,57.65,6802.7,East
+2022-07-10,Apparel,181,40.22,7279.82,West
+2022-07-10,Electronics,184,88.34,16254.56,West
+2022-07-10,Home & Kitchen,129,55.61,7173.69,West
+2022-07-11,Apparel,139,40.46,5623.94,North
+2022-07-11,Electronics,137,81.81,11207.97,North
+2022-07-11,Home & Kitchen,87,56.75,4937.25,North
+2022-07-12,Apparel,128,38.84,4971.52,South
+2022-07-12,Electronics,137,82.97,11366.89,South
+2022-07-12,Home & Kitchen,82,57.64,4726.48,South
+2022-07-13,Apparel,157,41.65,6539.05,East
+2022-07-13,Electronics,171,86.34,14764.14,East
+2022-07-13,Home & Kitchen,99,50.63,5012.37,East
+2022-07-14,Apparel,126,41.16,5186.16,West
+2022-07-14,Electronics,168,81.4,13675.2,West
+2022-07-14,Home & Kitchen,94,56.08,5271.52,West
+2022-07-15,Apparel,138,40.41,5576.58,North
+2022-07-15,Electronics,126,85.14,10727.64,North
+2022-07-15,Home & Kitchen,95,56.18,5337.1,North
+2022-07-16,Apparel,164,41.19,6755.16,South
+2022-07-16,Electronics,173,86.17,14907.41,South
+2022-07-16,Home & Kitchen,105,52.85,5549.25,South
+2022-07-17,Apparel,158,41.69,6587.02,East
+2022-07-17,Electronics,194,85.35,16557.9,East
+2022-07-17,Home & Kitchen,114,55.05,6275.7,East
+2022-07-18,Apparel,143,40.75,5827.25,West
+2022-07-18,Electronics,176,85.58,15062.08,West
+2022-07-18,Home & Kitchen,93,57.03,5303.79,West
+2022-07-19,Apparel,127,42.59,5408.93,North
+2022-07-19,Electronics,172,83.2,14310.4,North
+2022-07-19,Home & Kitchen,88,55.52,4885.76,North
+2022-07-20,Apparel,88,41.0,3608.0,South
+2022-07-20,Apparel,145,40.86,5924.7,South
+2022-07-20,Electronics,160,85.5,13680.0,South
+2022-07-20,Home & Kitchen,97,52.43,5085.71,South
+2022-07-21,Apparel,116,39.01,4525.16,East
+2022-07-21,Electronics,176,84.0,14784.0,East
+2022-07-21,Home & Kitchen,84,55.02,4621.68,East
+2022-07-22,Apparel,155,40.34,6252.7,West
+2022-07-22,Electronics,171,84.32,14418.72,West
+2022-07-22,Home & Kitchen,116,55.96,6491.36,West
+2022-07-23,Apparel,126,41.25,5197.5,North
+2022-07-23,Electronics,178,87.12,15507.36,North
+2022-07-23,Home & Kitchen,95,49.87,4737.65,North
+2022-07-24,Apparel,147,41.69,6128.43,South
+2022-07-24,Electronics,144,81.69,11763.36,South
+2022-07-24,Home & Kitchen,123,54.84,6745.32,South
+2022-07-25,Apparel,136,40.25,5474.0,East
+2022-07-25,Electronics,138,79.05,10908.9,East
+2022-07-25,Home & Kitchen,107,53.55,5729.85,East
+2022-07-26,Apparel,153,38.92,5954.76,West
+2022-07-26,Electronics,151,86.91,13123.41,West
+2022-07-26,Home & Kitchen,100,56.4,5640.0,West
+2022-07-27,Apparel,123,39.76,4890.48,North
+2022-07-27,Electronics,157,85.5,13423.5,North
+2022-07-27,Home & Kitchen,92,54.3,4995.6,North
+2022-07-28,Apparel,148,38.4,5683.2,South
+2022-07-28,Electronics,179,88.39,15821.81,South
+2022-07-28,Home & Kitchen,96,55.9,5366.4,South
+2022-07-29,Apparel,113,40.99,4631.87,East
+2022-07-29,Electronics,160,88.45,14152.0,East
+2022-07-29,Home & Kitchen,96,56.61,5434.56,East
+2022-07-30,Apparel,145,39.53,5731.85,West
+2022-07-30,Electronics,181,82.86,14997.66,West
+2022-07-30,Home & Kitchen,108,52.81,5703.48,West
+2022-07-31,Apparel,125,39.19,4898.75,North
+2022-07-31,Electronics,168,81.22,13644.96,North
+2022-07-31,Home & Kitchen,136,54.0,7344.0,North
+2022-08-01,Apparel,135,41.12,5551.2,South
+2022-08-01,Electronics,146,84.09,12277.14,South
+2022-08-01,Home & Kitchen,90,54.89,4940.1,South
+2022-08-02,Apparel,124,41.99,5206.76,East
+2022-08-02,Electronics,173,89.39,15464.47,East
+2022-08-02,Home & Kitchen,96,54.36,5218.56,East
+2022-08-03,Apparel,125,39.18,4897.5,West
+2022-08-03,Electronics,138,86.0,11868.0,West
+2022-08-03,Home & Kitchen,95,54.93,5218.35,West
+2022-08-04,Apparel,155,40.25,6238.75,North
+2022-08-04,Electronics,143,86.21,12328.03,North
+2022-08-04,Home & Kitchen,97,51.11,4957.67,North
+2022-08-05,Apparel,126,39.81,5016.06,South
+2022-08-05,Electronics,158,80.33,12692.14,South
+2022-08-05,Home & Kitchen,113,54.76,6187.88,South
+2022-08-06,Apparel,172,41.76,7182.72,East
+2022-08-06,Electronics,194,83.46,16191.24,East
+2022-08-06,Home & Kitchen,119,52.73,6274.87,East
+2022-08-07,Apparel,139,39.95,5553.05,West
+2022-08-07,Electronics,168,82.27,13821.36,West
+2022-08-07,Home & Kitchen,107,53.89,5766.23,West
+2022-08-08,Apparel,134,38.82,5201.88,North
+2022-08-08,Electronics,148,86.09,12741.32,North
+2022-08-08,Home & Kitchen,108,54.03,5835.24,North
+2022-08-09,Apparel,131,40.01,5241.31,South
+2022-08-09,Electronics,155,85.84,13305.2,South
+2022-08-09,Home & Kitchen,101,53.93,5446.93,South
+2022-08-10,Apparel,147,41.45,6093.15,East
+2022-08-10,Electronics,164,88.37,14492.68,East
+2022-08-10,Home & Kitchen,90,54.59,4913.1,East
+2022-08-11,Apparel,127,39.74,5046.98,West
+2022-08-11,Electronics,152,81.23,12346.96,West
+2022-08-11,Home & Kitchen,106,51.88,5499.28,West
+2022-08-12,Apparel,139,39.3,5462.7,North
+2022-08-12,Electronics,174,84.15,14642.1,North
+2022-08-12,Home & Kitchen,81,51.79,4194.99,North
+2022-08-13,Apparel,157,39.89,6262.73,South
+2022-08-13,Electronics,195,85.98,16766.1,South
+2022-08-13,Home & Kitchen,99,53.66,5312.34,South
+2022-08-14,Apparel,133,38.85,5167.05,East
+2022-08-14,Electronics,172,85.89,14773.08,East
+2022-08-14,Home & Kitchen,93,53.79,5002.47,East
+2022-08-15,Apparel,148,39.81,5891.88,West
+2022-08-15,Electronics,187,90.3,16886.1,West
+2022-08-15,Home & Kitchen,74,53.32,3945.68,West
+2022-08-16,Apparel,150,39.38,5907.0,North
+2022-08-16,Electronics,157,85.41,13409.37,North
+2022-08-16,Home & Kitchen,104,55.67,5789.68,North
+2022-08-17,Apparel,132,42.87,5658.84,South
+2022-08-17,Electronics,173,82.84,14331.32,South
+2022-08-17,Home & Kitchen,95,53.35,5068.25,South
+2022-08-18,Apparel,114,37.72,4300.08,East
+2022-08-18,Electronics,161,84.93,13673.73,East
+2022-08-18,Home & Kitchen,78,53.12,4143.36,East
+2022-08-19,Apparel,144,39.01,5617.44,West
+2022-08-19,Electronics,160,82.87,13259.2,West
+2022-08-19,Home & Kitchen,92,56.43,5191.56,West
+2022-08-20,Apparel,144,39.3,5659.2,North
+2022-08-20,Electronics,145,79.71,11557.95,North
+2022-08-20,Home & Kitchen,120,56.04,6724.8,North
+2022-08-21,Apparel,148,38.86,5751.28,South
+2022-08-21,Electronics,153,83.83,12825.99,South
+2022-08-21,Home & Kitchen,102,55.04,5614.08,South
+2022-08-22,Apparel,123,40.54,4986.42,East
+2022-08-22,Electronics,149,89.94,13401.06,East
+2022-08-22,Home & Kitchen,89,54.67,4865.63,East
+2022-08-23,Apparel,112,39.16,4385.92,West
+2022-08-23,Electronics,170,82.55,14033.5,West
+2022-08-23,Home & Kitchen,110,52.09,5729.9,West
+2022-08-24,Apparel,120,38.29,4594.8,North
+2022-08-24,Electronics,158,83.96,13265.68,North
+2022-08-24,Home & Kitchen,89,57.0,5073.0,North
+2022-08-25,Apparel,119,40.14,4776.66,South
+2022-08-25,Electronics,148,85.47,12649.56,South
+2022-08-25,Home & Kitchen,78,53.94,4207.32,South
+2022-08-26,Apparel,118,39.67,4681.06,East
+2022-08-26,Electronics,161,84.13,13544.93,East
+2022-08-26,Home & Kitchen,86,54.63,4698.18,East
+2022-08-27,Apparel,140,39.21,5489.4,West
+2022-08-27,Electronics,188,82.09,15432.92,West
+2022-08-27,Home & Kitchen,91,55.98,5094.18,West
+2022-08-28,Apparel,150,41.72,6258.0,North
+2022-08-28,Electronics,169,91.62,15483.78,North
+2022-08-28,Home & Kitchen,116,55.84,6477.44,North
+2022-08-29,Apparel,116,40.58,4707.28,South
+2022-08-29,Electronics,154,88.65,13652.1,South
+2022-08-29,Home & Kitchen,82,55.14,4521.48,South
+2022-08-30,Apparel,118,40.44,4771.92,East
+2022-08-30,Electronics,152,86.48,13144.96,East
+2022-08-30,Home & Kitchen,82,54.45,4464.9,East
+2022-08-31,Apparel,139,40.61,5644.79,West
+2022-08-31,Electronics,149,84.57,12600.93,West
+2022-08-31,Home & Kitchen,109,55.16,6012.44,West
+2022-09-01,Apparel,98,40.54,3972.92,North
+2022-09-01,Electronics,138,86.1,11881.8,North
+2022-09-01,Home & Kitchen,79,55.3,4368.7,North
+2022-09-02,Apparel,134,39.73,5323.82,South
+2022-09-02,Electronics,136,86.7,11791.2,South
+2022-09-02,Home & Kitchen,77,53.02,4082.54,South
+2022-09-03,Apparel,150,39.17,5875.5,East
+2022-09-03,Electronics,184,85.93,15811.12,East
+2022-09-03,Home & Kitchen,96,54.27,5209.92,East
+2022-09-04,Apparel,115,40.17,4619.55,West
+2022-09-04,Electronics,161,86.16,13871.76,West
+2022-09-04,Home & Kitchen,117,55.95,6546.15,West
+2022-09-05,Apparel,96,39.71,3812.16,North
+2022-09-05,Electronics,143,87.39,12496.77,North
+2022-09-05,Home & Kitchen,93,53.19,4946.67,North
+2022-09-06,Apparel,131,37.71,4940.01,South
+2022-09-06,Electronics,120,84.14,10096.8,South
+2022-09-06,Home & Kitchen,83,55.45,4602.35,South
+2022-09-07,Apparel,101,38.76,3914.76,East
+2022-09-07,Electronics,117,81.19,9499.23,East
+2022-09-07,Home & Kitchen,82,54.54,4472.28,East
+2022-09-08,Apparel,114,39.56,4509.84,West
+2022-09-08,Electronics,166,87.28,14488.48,West
+2022-09-08,Home & Kitchen,91,54.42,4952.22,West
+2022-09-09,Apparel,130,41.15,5349.5,North
+2022-09-09,Electronics,135,81.17,10957.95,North
+2022-09-09,Home & Kitchen,89,57.63,5129.07,North
+2022-09-10,Apparel,138,40.17,5543.46,South
+2022-09-10,Electronics,114,83.61,9531.54,South
+2022-09-10,Home & Kitchen,103,56.95,5865.85,South
+2022-09-11,Apparel,136,38.97,5299.92,East
+2022-09-11,Electronics,202,86.11,17394.22,East
+2022-09-11,Home & Kitchen,110,52.58,5783.8,East
+2022-09-12,Apparel,122,38.67,4717.74,West
+2022-09-12,Electronics,136,86.19,11721.84,West
+2022-09-12,Home & Kitchen,77,53.62,4128.74,West
+2022-09-13,Apparel,121,41.42,5011.82,North
+2022-09-13,Electronics,121,84.24,10193.04,North
+2022-09-13,Home & Kitchen,79,54.85,4333.15,North
+2022-09-14,Apparel,113,39.79,4496.27,South
+2022-09-14,Electronics,144,84.78,12208.32,South
+2022-09-14,Home & Kitchen,91,57.07,5193.37,South
+2022-09-15,Apparel,114,36.57,4168.98,East
+2022-09-15,Electronics,154,85.88,13225.52,East
+2022-09-15,Home & Kitchen,88,54.26,4774.88,East
+2022-09-16,Apparel,113,39.86,4504.18,West
+2022-09-16,Electronics,151,83.24,12569.24,West
+2022-09-16,Home & Kitchen,67,55.12,3693.04,West
+2022-09-17,Apparel,126,40.85,5147.1,North
+2022-09-17,Electronics,174,89.15,15512.1,North
+2022-09-17,Home & Kitchen,103,55.3,5695.9,North
+2022-09-18,Apparel,125,38.63,4828.75,South
+2022-09-18,Electronics,143,82.74,11831.82,South
+2022-09-18,Home & Kitchen,124,57.05,7074.2,South
+2022-09-19,Apparel,106,40.08,4248.48,East
+2022-09-19,Electronics,159,84.51,13437.09,East
+2022-09-19,Home & Kitchen,91,53.41,4860.31,East
+2022-09-20,Apparel,108,40.19,4340.52,West
+2022-09-20,Electronics,159,83.87,13335.33,West
+2022-09-20,Home & Kitchen,80,54.84,4387.2,West
+2022-09-21,Apparel,117,38.7,4527.9,North
+2022-09-21,Electronics,159,85.34,13569.06,North
+2022-09-21,Home & Kitchen,77,55.83,4298.91,North
+2022-09-22,Apparel,107,41.55,4445.85,South
+2022-09-22,Electronics,142,88.99,12636.58,South
+2022-09-22,Home & Kitchen,86,53.2,4575.2,South
+2022-09-23,Apparel,86,40.22,3458.92,East
+2022-09-23,Electronics,133,82.6,10985.8,East
+2022-09-23,Home & Kitchen,93,55.17,5130.81,East
+2022-09-24,Apparel,114,39.56,4509.84,West
+2022-09-24,Electronics,148,86.15,12750.2,West
+2022-09-24,Home & Kitchen,83,54.92,4558.36,West
+2022-09-25,Apparel,110,39.8,4378.0,North
+2022-09-25,Electronics,131,86.63,11348.53,North
+2022-09-25,Home & Kitchen,103,56.61,5830.83,North
+2022-09-26,Apparel,121,38.48,4656.08,South
+2022-09-26,Electronics,129,87.93,11342.97,South
+2022-09-26,Home & Kitchen,79,56.37,4453.23,South
+2022-09-27,Apparel,89,38.44,3421.16,East
+2022-09-27,Electronics,103,82.99,8547.97,East
+2022-09-27,Home & Kitchen,83,52.83,4384.89,East
+2022-09-28,Apparel,118,39.45,4655.1,West
+2022-09-28,Electronics,112,82.89,9283.68,West
+2022-09-28,Home & Kitchen,70,56.85,3979.5,West
+2022-09-29,Apparel,100,39.52,3952.0,North
+2022-09-29,Electronics,138,84.54,11666.52,North
+2022-09-29,Home & Kitchen,91,55.53,5053.23,North
+2022-09-30,Apparel,90,39.72,3574.8,South
+2022-09-30,Electronics,131,84.59,11081.29,South
+2022-09-30,Home & Kitchen,93,56.74,5276.82,South
+2022-10-01,Apparel,145,41.67,6042.15,East
+2022-10-01,Electronics,155,82.43,12776.65,East
+2022-10-01,Home & Kitchen,105,53.5,5617.5,East
+2022-10-02,Apparel,106,40.78,4322.68,West
+2022-10-02,Electronics,162,86.69,14043.78,West
+2022-10-02,Home & Kitchen,115,55.88,6426.2,West
+2022-10-03,Apparel,89,37.87,3370.43,North
+2022-10-03,Electronics,138,86.42,11925.96,North
+2022-10-03,Home & Kitchen,77,53.9,4150.3,North
+2022-10-04,Apparel,106,41.39,4387.34,South
+2022-10-04,Electronics,136,90.19,12265.84,South
+2022-10-04,Home & Kitchen,82,52.24,4283.68,South
+2022-10-05,Apparel,105,39.44,4141.2,East
+2022-10-05,Electronics,130,84.22,10948.6,East
+2022-10-05,Home & Kitchen,85,53.43,4541.55,East
+2022-10-06,Apparel,93,40.9,3803.7,West
+2022-10-06,Electronics,121,82.37,9966.77,West
+2022-10-06,Home & Kitchen,82,54.14,4439.48,West
+2022-10-07,Apparel,98,39.53,3873.94,North
+2022-10-07,Electronics,114,82.73,9431.22,North
+2022-10-07,Home & Kitchen,77,53.75,4138.75,North
+2022-10-08,Apparel,93,40.14,3733.02,South
+2022-10-08,Electronics,147,85.85,12619.95,South
+2022-10-08,Home & Kitchen,95,58.12,5521.4,South
+2022-10-09,Apparel,122,38.56,4704.32,East
+2022-10-09,Electronics,148,83.05,12291.4,East
+2022-10-09,Home & Kitchen,110,55.58,6113.8,East
+2022-10-10,Apparel,97,40.4,3918.8,West
+2022-10-10,Electronics,140,86.89,12164.6,West
+2022-10-10,Home & Kitchen,78,56.39,4398.42,West
+2022-10-11,Apparel,98,41.05,4022.9,North
+2022-10-11,Electronics,126,83.34,10500.84,North
+2022-10-11,Home & Kitchen,86,53.63,4612.18,North
+2022-10-12,Apparel,84,38.06,3197.04,South
+2022-10-12,Electronics,135,85.48,11539.8,South
+2022-10-12,Home & Kitchen,77,51.99,4003.23,South
+2022-10-13,Apparel,85,41.07,3490.95,East
+2022-10-13,Electronics,109,84.83,9246.47,East
+2022-10-13,Home & Kitchen,86,58.41,5023.26,East
+2022-10-14,Apparel,84,39.17,3290.28,West
+2022-10-14,Electronics,130,82.71,10752.3,West
+2022-10-14,Home & Kitchen,77,51.49,3964.73,West
+2022-10-15,Apparel,87,42.1,3662.7,North
+2022-10-15,Electronics,147,81.29,11949.63,North
+2022-10-15,Home & Kitchen,100,53.51,5351.0,North
+2022-10-16,Apparel,114,40.92,4664.88,South
+2022-10-16,Electronics,163,88.18,14373.34,South
+2022-10-16,Home & Kitchen,88,56.03,4930.64,South
+2022-10-17,Apparel,95,40.69,3865.55,East
+2022-10-17,Electronics,122,85.93,10483.46,East
+2022-10-17,Home & Kitchen,78,54.19,4226.82,East
+2022-10-18,Apparel,84,39.8,3343.2,West
+2022-10-18,Electronics,94,82.05,7712.7,West
+2022-10-18,Home & Kitchen,71,55.21,3919.91,West
+2022-10-19,Apparel,81,43.16,3495.96,North
+2022-10-19,Electronics,120,82.27,9872.4,North
+2022-10-19,Home & Kitchen,72,53.17,3828.24,North
+2022-10-20,Apparel,89,39.44,3510.16,South
+2022-10-20,Electronics,132,90.09,11891.88,South
+2022-10-20,Home & Kitchen,72,55.56,4000.32,South
+2022-10-21,Apparel,88,38.79,3413.52,East
+2022-10-21,Electronics,108,82.86,8948.88,East
+2022-10-21,Home & Kitchen,73,52.67,3844.91,East
+2022-10-22,Apparel,116,39.21,4548.36,West
+2022-10-22,Electronics,144,89.11,12831.84,West
+2022-10-22,Home & Kitchen,102,50.48,5148.96,West
+2022-10-23,Apparel,105,41.28,4334.4,North
+2022-10-23,Electronics,123,85.64,10533.72,North
+2022-10-23,Home & Kitchen,88,53.98,4750.24,North
+2022-10-24,Apparel,85,40.11,3409.35,South
+2022-10-24,Electronics,143,80.79,11552.97,South
+2022-10-24,Home & Kitchen,75,55.93,4194.75,South
+2022-10-25,Apparel,81,39.93,3234.33,East
+2022-10-25,Electronics,105,83.92,8811.6,East
+2022-10-25,Home & Kitchen,82,53.82,4413.24,East
+2022-10-26,Apparel,76,39.46,2998.96,West
+2022-10-26,Electronics,114,87.07,9925.98,West
+2022-10-26,Home & Kitchen,78,55.32,4314.96,West
+2022-10-27,Apparel,91,39.87,3628.17,North
+2022-10-27,Electronics,123,80.47,9897.81,North
+2022-10-27,Home & Kitchen,60,58.14,3488.4,North
+2022-10-28,Apparel,73,39.38,2874.74,South
+2022-10-28,Electronics,125,83.53,10441.25,South
+2022-10-28,Home & Kitchen,62,55.69,3452.78,South
+2022-10-29,Apparel,107,40.81,4366.67,East
+2022-10-29,Electronics,154,83.4,12843.6,East
+2022-10-29,Home & Kitchen,94,55.45,5212.3,East
+2022-10-30,Apparel,101,39.69,4008.69,West
+2022-10-30,Electronics,128,86.38,11056.64,West
+2022-10-30,Home & Kitchen,86,56.36,4846.96,West
+2022-10-31,Apparel,81,39.23,3177.63,North
+2022-10-31,Electronics,127,86.14,10939.78,North
+2022-10-31,Home & Kitchen,61,54.89,3348.29,North
+2022-11-01,Apparel,74,41.16,3045.84,South
+2022-11-01,Electronics,97,86.37,8377.89,South
+2022-11-01,Home & Kitchen,68,53.88,3663.84,South
+2022-11-02,Apparel,82,38.82,3183.24,East
+2022-11-02,Electronics,105,85.6,8988.0,East
+2022-11-02,Home & Kitchen,75,56.78,4258.5,East
+2022-11-03,Apparel,69,40.13,2768.97,West
+2022-11-03,Electronics,100,86.14,8614.0,West
+2022-11-03,Home & Kitchen,69,56.29,3884.01,West
+2022-11-04,Apparel,87,37.7,3279.9,North
+2022-11-04,Electronics,107,81.73,8745.11,North
+2022-11-04,Home & Kitchen,71,53.53,3800.63,North
+2022-11-05,Apparel,94,38.35,3604.9,South
+2022-11-05,Electronics,143,85.62,12243.66,South
+2022-11-05,Home & Kitchen,86,54.51,4687.86,South
+2022-11-06,Apparel,85,39.56,3362.6,East
+2022-11-06,Electronics,125,88.7,11087.5,East
+2022-11-06,Home & Kitchen,82,55.71,4568.22,East
+2022-11-07,Apparel,69,39.36,2715.84,West
+2022-11-07,Electronics,109,85.08,9273.72,West
+2022-11-07,Home & Kitchen,72,52.38,3771.36,West
+2022-11-08,Apparel,72,39.36,2833.92,North
+2022-11-08,Electronics,117,83.42,9760.14,North
+2022-11-08,Home & Kitchen,58,55.7,3230.6,North
+2022-11-09,Apparel,61,40.94,2497.34,South
+2022-11-09,Electronics,119,83.64,9953.16,South
+2022-11-09,Home & Kitchen,64,55.5,3552.0,South
+2022-11-10,Apparel,76,41.01,3116.76,East
+2022-11-10,Electronics,109,88.47,9643.23,East
+2022-11-10,Home & Kitchen,75,52.9,3967.5,East
+2022-11-11,Apparel,59,40.36,2381.24,West
+2022-11-11,Electronics,101,78.85,7963.85,West
+2022-11-11,Home & Kitchen,59,57.76,3407.84,West
+2022-11-12,Apparel,94,38.76,3643.44,North
+2022-11-12,Electronics,152,91.5,13908.0,North
+2022-11-12,Home & Kitchen,90,54.31,4887.9,North
+2022-11-13,Apparel,87,39.86,3467.82,South
+2022-11-13,Electronics,125,80.06,10007.5,South
+2022-11-13,Home & Kitchen,79,54.16,4278.64,South
+2022-11-14,Apparel,81,42.31,3427.11,East
+2022-11-14,Electronics,108,84.27,9101.16,East
+2022-11-14,Home & Kitchen,60,56.46,3387.6,East
+2022-11-15,Apparel,57,42.99,2450.43,West
+2022-11-15,Electronics,109,82.16,8955.44,West
+2022-11-15,Home & Kitchen,63,56.8,3578.4,West
+2022-11-16,Apparel,61,41.18,2511.98,North
+2022-11-16,Electronics,117,86.34,10101.78,North
+2022-11-16,Home & Kitchen,65,53.28,3463.2,North
+2022-11-17,Apparel,73,38.81,2833.13,South
+2022-11-17,Electronics,94,86.78,8157.32,South
+2022-11-17,Home & Kitchen,65,50.67,3293.55,South
+2022-11-18,Apparel,70,39.87,2790.9,East
+2022-11-18,Electronics,133,85.44,11363.52,East
+2022-11-18,Home & Kitchen,67,54.72,3666.24,East
+2022-11-19,Apparel,89,40.28,3584.92,West
+2022-11-19,Electronics,123,84.64,10410.72,West
+2022-11-19,Home & Kitchen,93,51.89,4825.77,West
+2022-11-20,Apparel,93,40.09,3728.37,North
+2022-11-20,Electronics,135,80.59,10879.65,North
+2022-11-20,Home & Kitchen,95,56.35,5353.25,North
+2022-11-21,Apparel,64,41.32,2644.48,South
+2022-11-21,Electronics,111,84.0,9324.0,South
+2022-11-21,Home & Kitchen,76,54.91,4173.16,South
+2022-11-22,Apparel,68,40.88,2779.84,East
+2022-11-22,Electronics,129,84.56,10908.24,East
+2022-11-22,Home & Kitchen,74,52.57,3890.18,East
+2022-11-23,Apparel,60,38.75,2325.0,West
+2022-11-23,Electronics,127,82.19,10438.13,West
+2022-11-23,Home & Kitchen,72,53.73,3868.56,West
+2022-11-24,Apparel,60,39.26,2355.6,North
+2022-11-24,Electronics,114,85.81,9782.34,North
+2022-11-24,Home & Kitchen,56,53.15,2976.4,North
+2022-11-25,Apparel,68,41.17,2799.56,South
+2022-11-25,Electronics,98,85.45,8374.1,South
+2022-11-25,Home & Kitchen,67,53.64,3593.88,South
+2022-11-26,Apparel,79,41.72,3295.88,East
+2022-11-26,Electronics,141,84.17,11867.97,East
+2022-11-26,Home & Kitchen,88,52.02,4577.76,East
+2022-11-27,Apparel,91,40.29,3666.39,West
+2022-11-27,Electronics,104,84.96,8835.84,West
+2022-11-27,Home & Kitchen,66,57.26,3779.16,West
+2022-11-28,Apparel,57,41.89,2387.73,North
+2022-11-28,Electronics,97,84.13,8160.61,North
+2022-11-28,Home & Kitchen,72,53.27,3835.44,North
+2022-11-29,Apparel,61,40.15,2449.15,South
+2022-11-29,Electronics,106,80.65,8548.9,South
+2022-11-29,Home & Kitchen,66,56.68,3740.88,South
+2022-11-30,Apparel,59,38.93,2296.87,East
+2022-11-30,Electronics,89,86.23,7674.47,East
+2022-11-30,Home & Kitchen,69,55.24,3811.56,East
+2022-12-01,Apparel,52,40.76,2119.52,West
+2022-12-01,Electronics,100,78.46,7846.0,West
+2022-12-01,Home & Kitchen,73,53.79,3926.67,West
+2022-12-02,Apparel,56,43.67,2445.52,North
+2022-12-02,Electronics,114,85.69,9768.66,North
+2022-12-02,Home & Kitchen,66,54.97,3628.02,North
+2022-12-03,Apparel,70,38.49,2694.3,South
+2022-12-03,Electronics,115,81.64,9388.6,South
+2022-12-03,Home & Kitchen,81,54.36,4403.16,South
+2022-12-04,Apparel,82,41.84,3430.88,East
+2022-12-04,Electronics,134,85.89,11509.26,East
+2022-12-04,Home & Kitchen,84,55.06,4625.04,East
+2022-12-05,Apparel,60,40.69,2441.4,West
+2022-12-05,Electronics,130,86.07,11189.1,West
+2022-12-05,Home & Kitchen,58,56.32,3266.56,West
+2022-12-06,Apparel,48,39.19,1881.12,North
+2022-12-06,Electronics,109,84.57,9218.13,North
+2022-12-06,Home & Kitchen,59,54.64,3223.76,North
+2022-12-07,Apparel,52,37.73,1961.96,South
+2022-12-07,Electronics,113,86.59,9784.67,South
+2022-12-07,Home & Kitchen,63,55.59,3502.17,South
+2022-12-08,Apparel,59,37.31,2201.29,East
+2022-12-08,Electronics,118,83.67,9873.06,East
+2022-12-08,Home & Kitchen,51,56.47,2879.97,East
+2022-12-09,Apparel,50,39.36,1968.0,West
+2022-12-09,Electronics,100,83.78,8378.0,West
+2022-12-09,Home & Kitchen,60,57.01,3420.6,West
+2022-12-10,Apparel,70,40.48,2833.6,North
+2022-12-10,Electronics,132,88.82,11724.24,North
+2022-12-10,Home & Kitchen,79,54.92,4338.68,North
+2022-12-11,Apparel,78,41.07,3203.46,South
+2022-12-11,Electronics,116,83.92,9734.72,South
+2022-12-11,Home & Kitchen,98,54.54,5344.92,South
+2022-12-12,Apparel,62,41.37,2564.94,East
+2022-12-12,Electronics,107,84.37,9027.59,East
+2022-12-12,Home & Kitchen,73,55.06,4019.38,East
+2022-12-13,Apparel,57,40.36,2300.52,West
+2022-12-13,Electronics,114,79.26,9035.64,West
+2022-12-13,Home & Kitchen,67,55.12,3693.04,West
+2022-12-14,Apparel,60,40.17,2410.2,North
+2022-12-14,Electronics,95,83.0,7885.0,North
+2022-12-14,Home & Kitchen,70,53.87,3770.9,North
+2022-12-15,Apparel,55,39.6,2178.0,South
+2022-12-15,Electronics,79,82.54,6520.66,South
+2022-12-15,Home & Kitchen,58,53.95,3129.1,South
+2022-12-16,Apparel,52,40.51,2106.52,East
+2022-12-16,Electronics,94,84.49,7942.06,East
+2022-12-16,Home & Kitchen,65,54.64,3551.6,East
+2022-12-17,Apparel,74,39.2,2900.8,West
+2022-12-17,Electronics,135,84.38,11391.3,West
+2022-12-17,Home & Kitchen,88,57.15,5029.2,West
+2022-12-18,Apparel,69,38.55,2659.95,North
+2022-12-18,Electronics,109,84.85,9248.65,North
+2022-12-18,Home & Kitchen,74,53.79,3980.46,North
+2022-12-19,Apparel,62,40.09,2485.58,South
+2022-12-19,Electronics,114,82.51,9406.14,South
+2022-12-19,Home & Kitchen,55,58.35,3209.25,South
+2022-12-20,Apparel,51,40.97,2089.47,East
+2022-12-20,Electronics,93,86.42,8037.06,East
+2022-12-20,Home & Kitchen,66,55.79,3682.14,East
+2022-12-21,Apparel,53,38.31,2030.43,West
+2022-12-21,Electronics,101,86.65,8751.65,West
+2022-12-21,Home & Kitchen,55,55.0,3025.0,West
+2022-12-22,Apparel,62,39.36,2440.32,North
+2022-12-22,Electronics,103,86.79,8939.37,North
+2022-12-22,Home & Kitchen,67,54.58,3656.86,North
+2022-12-23,Apparel,53,40.05,2122.65,South
+2022-12-23,Electronics,92,84.97,7817.24,South
+2022-12-23,Home & Kitchen,71,58.81,4175.51,South
+2022-12-24,Apparel,82,40.02,3281.64,East
+2022-12-24,Electronics,118,81.9,9664.2,East
+2022-12-24,Home & Kitchen,74,53.31,3944.94,East
+2022-12-25,Apparel,65,40.65,2642.25,West
+2022-12-25,Electronics,102,86.75,8848.5,West
+2022-12-25,Home & Kitchen,75,57.65,4323.75,West
+2022-12-26,Apparel,53,42.27,2240.31,North
+2022-12-26,Electronics,99,82.39,8156.61,North
+2022-12-26,Home & Kitchen,71,54.78,3889.38,North
+2022-12-27,Apparel,55,37.32,2052.6,South
+2022-12-27,Electronics,102,87.88,8963.76,South
+2022-12-27,Home & Kitchen,64,53.65,3433.6,South
+2022-12-28,Apparel,57,42.33,2412.81,East
+2022-12-28,Electronics,79,81.18,6413.22,East
+2022-12-28,Home & Kitchen,70,54.37,3805.9,East
+2022-12-29,Apparel,64,42.2,2700.8,West
+2022-12-29,Electronics,93,88.73,8251.89,West
+2022-12-29,Home & Kitchen,62,56.0,3472.0,West
+2022-12-30,Apparel,50,41.09,2054.5,North
+2022-12-30,Electronics,106,86.96,9217.76,North
+2022-12-30,Home & Kitchen,63,54.61,3440.43,North
+2022-12-31,Apparel,68,40.27,2738.36,South
+2022-12-31,Electronics,107,82.15,8790.05,South
+2022-12-31,Home & Kitchen,82,56.31,4617.42,South
+2023-01-01,Apparel,64,39.23,2510.72,South
+2023-01-01,Electronics,126,85.15,10728.9,South
+2023-01-01,Home & Kitchen,96,55.97,5373.12,South
+2023-01-02,Apparel,52,41.08,2136.16,East
+2023-01-02,Electronics,108,84.52,9128.16,East
+2023-01-02,Home & Kitchen,69,54.67,3772.23,East
+2023-01-03,Apparel,60,40.33,2419.8,West
+2023-01-03,Electronics,106,85.4,9052.4,West
+2023-01-03,Home & Kitchen,60,56.08,3364.8,West
+2023-01-04,Apparel,48,39.63,1902.24,North
+2023-01-04,Electronics,111,87.06,9663.66,North
+2023-01-04,Home & Kitchen,65,52.65,3422.25,North
+2023-01-05,Apparel,51,41.04,2093.04,South
+2023-01-05,Electronics,86,79.27,6817.22,South
+2023-01-05,Home & Kitchen,62,54.86,3401.32,South
+2023-01-06,Apparel,62,41.27,2558.74,East
+2023-01-06,Electronics,114,88.03,10035.42,East
+2023-01-06,Home & Kitchen,61,57.44,3503.84,East
+2023-01-07,Apparel,68,36.71,2496.28,West
+2023-01-07,Electronics,109,80.26,8748.34,West
+2023-01-07,Home & Kitchen,86,57.27,4925.22,West
+2023-01-08,Apparel,61,41.71,2544.31,North
+2023-01-08,Electronics,123,87.37,10746.51,North
+2023-01-08,Home & Kitchen,85,55.13,4686.05,North
+2023-01-09,Apparel,54,39.1,2111.4,South
+2023-01-09,Electronics,122,86.32,10531.04,South
+2023-01-09,Home & Kitchen,59,55.02,3246.18,South
+2023-01-10,Apparel,66,41.52,2740.32,East
+2023-01-10,Electronics,100,82.72,8272.0,East
+2023-01-10,Home & Kitchen,65,52.74,3428.1,East
+2023-01-11,Apparel,57,39.65,2260.05,West
+2023-01-11,Electronics,104,84.24,8760.96,West
+2023-01-11,Home & Kitchen,61,54.47,3322.67,West
+2023-01-12,Apparel,56,40.27,2255.12,North
+2023-01-12,Electronics,93,90.22,8390.46,North
+2023-01-12,Home & Kitchen,68,55.76,3791.68,North
+2023-01-13,Apparel,66,40.51,2673.66,South
+2023-01-13,Electronics,123,87.9,10811.7,South
+2023-01-13,Home & Kitchen,61,55.77,3401.97,South
+2023-01-14,Apparel,80,41.4,3312.0,East
+2023-01-14,Electronics,111,87.18,9676.98,East
+2023-01-14,Home & Kitchen,82,50.27,4122.14,East
+2023-01-15,Apparel,66,40.91,2700.06,West
+2023-01-15,Electronics,130,86.13,11196.9,West
+2023-01-15,Home & Kitchen,79,56.78,4485.62,West
+2023-01-16,Apparel,56,36.98,2070.88,North
+2023-01-16,Electronics,118,86.62,10221.16,North
+2023-01-16,Home & Kitchen,54,55.19,2980.26,North
+2023-01-17,Apparel,45,38.78,1745.1,South
+2023-01-17,Electronics,113,86.62,9788.06,South
+2023-01-17,Home & Kitchen,76,53.74,4084.24,South
+2023-01-18,Apparel,61,40.14,2448.54,East
+2023-01-18,Electronics,109,80.45,8769.05,East
+2023-01-18,Home & Kitchen,66,52.85,3488.1,East
+2023-01-19,Apparel,59,42.34,2498.06,West
+2023-01-19,Electronics,106,83.58,8859.48,West
+2023-01-19,Home & Kitchen,77,54.86,4224.22,West
+2023-01-20,Apparel,51,39.97,2038.47,North
+2023-01-20,Electronics,92,89.29,8214.68,North
+2023-01-20,Home & Kitchen,66,57.23,3777.18,North
+2023-01-21,Apparel,79,39.12,3090.48,South
+2023-01-21,Electronics,145,88.47,12828.15,South
+2023-01-21,Home & Kitchen,90,53.56,4820.4,South
+2023-01-22,Apparel,77,38.08,2932.16,East
+2023-01-22,Electronics,127,88.44,11231.88,East
+2023-01-22,Home & Kitchen,79,55.82,4409.78,East
+2023-01-23,Apparel,68,39.18,2664.24,West
+2023-01-23,Electronics,106,85.52,9065.12,West
+2023-01-23,Home & Kitchen,62,51.51,3193.62,West
+2023-01-24,Apparel,72,39.96,2877.12,North
+2023-01-24,Electronics,95,86.01,8170.95,North
+2023-01-24,Home & Kitchen,66,52.56,3468.96,North
+2023-01-25,Apparel,66,39.94,2636.04,South
+2023-01-25,Electronics,108,81.68,8821.44,South
+2023-01-25,Home & Kitchen,78,55.29,4312.62,South
+2023-01-26,Apparel,60,39.3,2358.0,East
+2023-01-26,Electronics,107,84.8,9073.6,East
+2023-01-26,Home & Kitchen,61,53.85,3284.85,East
+2023-01-27,Apparel,61,40.38,2463.18,West
+2023-01-27,Electronics,127,87.28,11084.56,West
+2023-01-27,Home & Kitchen,54,53.19,2872.26,West
+2023-01-28,Apparel,73,39.85,2909.05,North
+2023-01-28,Electronics,126,85.63,10789.38,North
+2023-01-28,Home & Kitchen,94,58.68,5515.92,North
+2023-01-29,Apparel,75,42.76,3207.0,South
+2023-01-29,Electronics,127,84.48,10728.96,South
+2023-01-29,Home & Kitchen,92,54.85,5046.2,South
+2023-01-30,Apparel,61,41.85,2552.85,East
+2023-01-30,Electronics,97,84.61,8207.17,East
+2023-01-30,Home & Kitchen,65,53.42,3472.3,East
+2023-01-31,Apparel,61,40.31,2458.91,West
+2023-01-31,Electronics,101,81.81,8262.81,West
+2023-01-31,Home & Kitchen,82,54.69,4484.58,West
+2023-02-01,Apparel,54,39.46,2130.84,North
+2023-02-01,Electronics,115,86.0,9890.0,North
+2023-02-01,Home & Kitchen,83,57.3,4755.9,North
+2023-02-02,Apparel,64,41.9,2681.6,South
+2023-02-02,Electronics,90,84.69,7622.1,South
+2023-02-02,Home & Kitchen,56,53.9,3018.4,South
+2023-02-03,Apparel,65,41.66,2707.9,East
+2023-02-03,Electronics,121,87.7,10611.7,East
+2023-02-03,Home & Kitchen,64,54.87,3511.68,East
+2023-02-04,Apparel,87,41.95,3649.65,West
+2023-02-04,Electronics,141,85.1,11999.1,West
+2023-02-04,Home & Kitchen,86,59.94,5154.84,West
+2023-02-05,Apparel,82,42.87,3515.34,North
+2023-02-05,Electronics,118,82.24,9704.32,North
+2023-02-05,Home & Kitchen,78,55.38,4319.64,North
+2023-02-06,Apparel,62,39.08,2422.96,South
+2023-02-06,Electronics,115,85.97,9886.55,South
+2023-02-06,Home & Kitchen,74,55.0,4070.0,South
+2023-02-07,Apparel,57,42.8,2439.6,East
+2023-02-07,Electronics,126,87.8,11062.8,East
+2023-02-07,Home & Kitchen,70,53.28,3729.6,East
+2023-02-08,Apparel,71,39.6,2811.6,West
+2023-02-08,Electronics,110,81.83,9001.3,West
+2023-02-08,Home & Kitchen,70,55.84,3908.8,West
+2023-02-09,Apparel,75,40.83,3062.25,North
+2023-02-09,Electronics,109,85.55,9324.95,North
+2023-02-09,Home & Kitchen,72,55.94,4027.68,North
+2023-02-10,Apparel,80,38.14,3051.2,South
+2023-02-10,Electronics,110,83.53,9188.3,South
+2023-02-10,Home & Kitchen,80,56.55,4524.0,South
+2023-02-11,Apparel,83,39.44,3273.52,East
+2023-02-11,Electronics,134,83.71,11217.14,East
+2023-02-11,Home & Kitchen,89,53.07,4723.23,East
+2023-02-12,Apparel,69,41.27,2847.63,West
+2023-02-12,Electronics,123,85.79,10552.17,West
+2023-02-12,Home & Kitchen,83,54.64,4535.12,West
+2023-02-13,Apparel,67,40.89,2739.63,North
+2023-02-13,Electronics,109,85.62,9332.58,North
+2023-02-13,Home & Kitchen,73,54.21,3957.33,North
+2023-02-14,Apparel,85,39.58,3364.3,South
+2023-02-14,Electronics,118,82.09,9686.62,South
+2023-02-14,Home & Kitchen,65,53.04,3447.6,South
+2023-02-15,Apparel,67,40.14,2689.38,East
+2023-02-15,Electronics,109,88.67,9665.03,East
+2023-02-15,Home & Kitchen,60,54.61,3276.6,East
+2023-02-16,Apparel,77,39.32,3027.64,West
+2023-02-16,Electronics,102,79.6,8119.2,West
+2023-02-16,Home & Kitchen,61,53.35,3254.35,West
+2023-02-17,Apparel,66,41.27,2723.82,North
+2023-02-17,Electronics,94,85.07,7996.58,North
+2023-02-17,Home & Kitchen,69,52.8,3643.2,North
+2023-02-18,Apparel,93,37.55,3492.15,South
+2023-02-18,Electronics,135,84.7,11434.5,South
+2023-02-18,Home & Kitchen,94,56.22,5284.68,South
+2023-02-19,Apparel,79,41.8,3302.2,East
+2023-02-19,Electronics,151,78.18,11805.18,East
+2023-02-19,Home & Kitchen,86,54.28,4668.08,East
+2023-02-20,Apparel,76,39.09,2970.84,West
+2023-02-20,Electronics,122,88.98,10855.56,West
+2023-02-20,Home & Kitchen,77,53.82,4144.14,West
+2023-02-21,Apparel,72,40.02,2881.44,North
+2023-02-21,Electronics,105,84.03,8823.15,North
+2023-02-21,Home & Kitchen,68,56.97,3873.96,North
+2023-02-22,Apparel,79,38.37,3031.23,South
+2023-02-22,Electronics,110,82.72,9099.2,South
+2023-02-22,Home & Kitchen,80,55.99,4479.2,South
+2023-02-23,Apparel,68,40.33,2742.44,East
+2023-02-23,Electronics,115,88.64,10193.6,East
+2023-02-23,Home & Kitchen,81,51.74,4190.94,East
+2023-02-24,Apparel,74,40.69,3011.06,West
+2023-02-24,Electronics,142,84.14,11947.88,West
+2023-02-24,Home & Kitchen,84,55.65,4674.6,West
+2023-02-25,Apparel,82,40.43,3315.26,North
+2023-02-25,Electronics,164,85.09,13954.76,North
+2023-02-25,Home & Kitchen,102,55.64,5675.28,North
+2023-02-26,Apparel,105,40.58,4260.9,South
+2023-02-26,Electronics,163,84.76,13815.88,South
+2023-02-26,Home & Kitchen,93,54.55,5073.15,South
+2023-02-27,Apparel,78,39.88,3110.64,East
+2023-02-27,Electronics,123,85.93,10569.39,East
+2023-02-27,Home & Kitchen,78,54.49,4250.22,East
+2023-02-28,Apparel,71,39.91,2833.61,West
+2023-02-28,Electronics,161,87.17,14034.37,West
+2023-02-28,Home & Kitchen,82,52.38,4295.16,West
+2023-03-01,Apparel,88,39.86,3507.68,North
+2023-03-01,Electronics,114,87.47,9971.58,North
+2023-03-01,Home & Kitchen,72,58.37,4202.64,North
+2023-03-02,Apparel,72,39.41,2837.52,South
+2023-03-02,Electronics,118,83.75,9882.5,South
+2023-03-02,Home & Kitchen,71,54.61,3877.31,South
+2023-03-03,Apparel,82,39.55,3243.1,East
+2023-03-03,Electronics,135,85.08,11485.8,East
+2023-03-03,Home & Kitchen,70,55.55,3888.5,East
+2023-03-04,Apparel,103,40.63,4184.89,West
+2023-03-04,Electronics,146,85.04,12415.84,West
+2023-03-04,Home & Kitchen,88,54.69,4812.72,West
+2023-03-05,Apparel,108,41.71,4504.68,North
+2023-03-05,Electronics,147,86.08,12653.76,North
+2023-03-05,Home & Kitchen,103,53.85,5546.55,North
+2023-03-06,Apparel,90,38.88,3499.2,South
+2023-03-06,Electronics,101,86.7,8756.7,South
+2023-03-06,Home & Kitchen,84,56.36,4734.24,South
+2023-03-07,Apparel,75,39.91,2993.25,East
+2023-03-07,Electronics,113,81.32,9189.16,East
+2023-03-07,Home & Kitchen,86,55.23,4749.78,East
+2023-03-08,Apparel,80,38.63,3090.4,West
+2023-03-08,Electronics,126,85.21,10736.46,West
+2023-03-08,Home & Kitchen,104,56.74,5900.96,West
+2023-03-09,Apparel,80,39.43,3154.4,North
+2023-03-09,Electronics,118,87.12,10280.16,North
+2023-03-09,Home & Kitchen,81,53.55,4337.55,North
+2023-03-10,Apparel,79,39.62,3129.98,South
+2023-03-10,Electronics,110,83.96,9235.6,South
+2023-03-10,Home & Kitchen,75,54.0,4050.0,South
+2023-03-10,Home & Kitchen,78,57.35,4473.3,South
+2023-03-11,Apparel,116,40.24,4667.84,East
+2023-03-11,Electronics,138,84.88,11713.44,East
+2023-03-11,Home & Kitchen,114,57.44,6548.16,East
+2023-03-12,Apparel,130,40.2,5226.0,West
+2023-03-12,Electronics,151,82.43,12446.93,West
+2023-03-12,Home & Kitchen,105,52.93,5557.65,West
+2023-03-13,Apparel,85,40.0,3400.0,North
+2023-03-13,Electronics,139,85.16,11837.24,North
+2023-03-13,Home & Kitchen,84,52.95,4447.8,North
+2023-03-14,Apparel,90,40.52,3646.8,South
+2023-03-14,Electronics,105,80.01,8401.05,South
+2023-03-14,Home & Kitchen,68,55.39,3766.52,South
+2023-03-15,Apparel,107,38.99,4171.93,East
+2023-03-15,Electronics,130,84.44,10977.2,East
+2023-03-15,Home & Kitchen,85,56.49,4801.65,East
+2023-03-16,Apparel,97,40.25,3904.25,West
+2023-03-16,Electronics,130,84.93,11040.9,West
+2023-03-16,Home & Kitchen,85,55.88,4749.8,West
+2023-03-17,Apparel,76,40.92,3109.92,North
+2023-03-17,Electronics,135,87.42,11801.7,North
+2023-03-17,Home & Kitchen,73,54.83,4002.59,North
+2023-03-18,Apparel,123,38.97,4793.31,South
+2023-03-18,Electronics,134,82.01,10989.34,South
+2023-03-18,Home & Kitchen,85,51.69,4393.65,South
+2023-03-19,Apparel,110,37.93,4172.3,East
+2023-03-19,Electronics,135,85.74,11574.9,East
+2023-03-19,Home & Kitchen,108,53.76,5806.08,East
+2023-03-20,Apparel,81,41.26,3342.06,West
+2023-03-20,Electronics,150,83.9,12585.0,West
+2023-03-20,Home & Kitchen,90,56.83,5114.7,West
+2023-03-21,Apparel,89,38.67,3441.63,North
+2023-03-21,Electronics,101,80.65,8145.65,North
+2023-03-21,Home & Kitchen,78,55.97,4365.66,North
+2023-03-22,Apparel,96,39.37,3779.52,South
+2023-03-22,Electronics,124,83.58,10363.92,South
+2023-03-22,Home & Kitchen,78,51.95,4052.1,South
+2023-03-23,Apparel,90,40.89,3680.1,East
+2023-03-23,Electronics,130,85.1,11063.0,East
+2023-03-23,Home & Kitchen,85,54.22,4608.7,East
+2023-03-24,Apparel,85,38.91,3307.35,West
+2023-03-24,Electronics,132,87.68,11573.76,West
+2023-03-24,Home & Kitchen,80,58.26,4660.8,West
+2023-03-25,Apparel,116,41.16,4774.56,North
+2023-03-25,Electronics,144,82.8,11923.2,North
+2023-03-25,Home & Kitchen,87,55.63,4839.81,North
+2023-03-26,Apparel,130,39.2,5096.0,South
+2023-03-26,Electronics,163,81.08,13216.04,South
+2023-03-26,Home & Kitchen,93,56.5,5254.5,South
+2023-03-27,Apparel,107,39.06,4179.42,East
+2023-03-27,Electronics,144,85.26,12277.44,East
+2023-03-27,Home & Kitchen,88,55.63,4895.44,East
+2023-03-28,Apparel,117,38.64,4520.88,West
+2023-03-28,Electronics,137,89.05,12199.85,West
+2023-03-28,Home & Kitchen,78,53.74,4191.72,West
+2023-03-29,Apparel,113,39.21,4430.73,North
+2023-03-29,Electronics,131,90.25,11822.75,North
+2023-03-29,Home & Kitchen,94,57.92,5444.48,North
+2023-03-30,Apparel,121,40.71,4925.91,South
+2023-03-30,Electronics,137,81.74,11198.38,South
+2023-03-30,Home & Kitchen,91,53.52,4870.32,South
+2023-03-31,Apparel,91,39.37,3582.67,East
+2023-03-31,Electronics,142,82.26,11680.92,East
+2023-03-31,Home & Kitchen,90,59.01,5310.9,East
+2023-04-01,Apparel,130,41.26,5363.8,West
+2023-04-01,Electronics,147,86.01,12643.47,West
+2023-04-01,Home & Kitchen,106,57.41,6085.46,West
+2023-04-02,Apparel,120,40.05,4806.0,North
+2023-04-02,Electronics,169,83.41,14096.29,North
+2023-04-02,Home & Kitchen,98,54.93,5383.14,North
+2023-04-03,Apparel,112,40.16,4497.92,South
+2023-04-03,Electronics,157,87.95,13808.15,South
+2023-04-03,Home & Kitchen,94,55.66,5232.04,South
+2023-04-04,Apparel,91,39.02,3550.82,East
+2023-04-04,Electronics,164,86.35,14161.4,East
+2023-04-04,Home & Kitchen,82,53.66,4400.12,East
+2023-04-05,Apparel,108,41.46,4477.68,West
+2023-04-05,Electronics,164,80.2,13152.8,West
+2023-04-05,Home & Kitchen,98,56.97,5583.06,West
+2023-04-06,Apparel,123,40.94,5035.62,North
+2023-04-06,Electronics,140,82.79,11590.6,North
+2023-04-06,Home & Kitchen,103,57.98,5971.94,North
+2023-04-07,Apparel,110,40.9,4499.0,South
+2023-04-07,Electronics,147,83.54,12280.38,South
+2023-04-07,Home & Kitchen,91,54.49,4958.59,South
+2023-04-08,Apparel,117,39.82,4658.94,East
+2023-04-08,Electronics,161,89.8,14457.8,East
+2023-04-08,Home & Kitchen,123,56.18,6910.14,East
+2023-04-09,Apparel,116,38.5,4466.0,West
+2023-04-09,Electronics,162,86.06,13941.72,West
+2023-04-09,Home & Kitchen,98,53.29,5222.42,West
+2023-04-10,Apparel,113,40.22,4544.86,North
+2023-04-10,Electronics,144,85.19,12267.36,North
+2023-04-10,Home & Kitchen,95,54.71,5197.45,North
+2023-04-11,Apparel,118,40.66,4797.88,South
+2023-04-11,Electronics,148,86.14,12748.72,South
+2023-04-11,Home & Kitchen,91,56.77,5166.07,South
+2023-04-12,Apparel,114,40.67,4636.38,East
+2023-04-12,Electronics,166,89.2,14807.2,East
+2023-04-12,Home & Kitchen,98,57.19,5604.62,East
+2023-04-13,Apparel,111,40.5,4495.5,West
+2023-04-13,Electronics,154,86.5,13321.0,West
+2023-04-13,Home & Kitchen,74,55.42,4101.08,West
+2023-04-14,Apparel,104,40.44,4205.76,North
+2023-04-14,Electronics,133,84.78,11275.74,North
+2023-04-14,Home & Kitchen,99,52.48,5195.52,North
+2023-04-15,Apparel,140,39.2,5488.0,South
+2023-04-15,Electronics,184,87.21,16046.64,South
+2023-04-15,Home & Kitchen,103,53.61,5521.83,South
+2023-04-16,Apparel,133,39.25,5220.25,East
+2023-04-16,Electronics,173,87.26,15095.98,East
+2023-04-16,Home & Kitchen,111,57.69,6403.59,East
+2023-04-17,Apparel,109,38.65,4212.85,West
+2023-04-17,Electronics,159,88.06,14001.54,West
+2023-04-17,Home & Kitchen,112,53.66,6009.92,West
+2023-04-18,Apparel,130,41.28,5366.4,North
+2023-04-18,Electronics,157,84.09,13202.13,North
+2023-04-18,Home & Kitchen,99,55.92,5536.08,North
+2023-04-19,Apparel,123,42.37,5211.51,South
+2023-04-19,Electronics,158,77.53,12249.74,South
+2023-04-19,Home & Kitchen,98,55.66,5454.68,South
+2023-04-20,Apparel,115,43.64,5018.6,East
+2023-04-20,Electronics,160,75.7,12112.0,East
+2023-04-20,Home & Kitchen,97,57.78,5604.66,East
+2023-04-21,Apparel,115,40.31,4635.65,West
+2023-04-21,Electronics,128,86.15,11027.2,West
+2023-04-21,Home & Kitchen,105,53.25,5591.25,West
+2023-04-22,Apparel,131,40.45,5298.95,North
+2023-04-22,Electronics,181,82.04,14849.24,North
+2023-04-22,Home & Kitchen,122,56.47,6889.34,North
+2023-04-23,Apparel,149,39.86,5939.14,South
+2023-04-23,Electronics,161,88.49,14246.89,South
+2023-04-23,Home & Kitchen,117,56.87,6653.79,South
+2023-04-24,Apparel,142,40.29,5721.18,East
+2023-04-24,Electronics,149,90.72,13517.28,East
+2023-04-24,Home & Kitchen,98,55.33,5422.34,East
+2023-04-25,Apparel,124,38.91,4824.84,West
+2023-04-25,Electronics,157,86.04,13508.28,West
+2023-04-25,Home & Kitchen,97,51.67,5011.99,West
+2023-04-26,Apparel,127,39.84,5059.68,North
+2023-04-26,Electronics,183,85.33,15615.39,North
+2023-04-26,Home & Kitchen,96,53.9,5174.4,North
+2023-04-27,Apparel,115,39.07,4493.05,South
+2023-04-27,Electronics,142,84.72,12030.24,South
+2023-04-27,Home & Kitchen,85,57.37,4876.45,South
+2023-04-28,Apparel,156,39.68,6190.08,East
+2023-04-28,Electronics,158,81.52,12880.16,East
+2023-04-28,Home & Kitchen,102,54.95,5604.9,East
+2023-04-29,Apparel,121,39.16,4738.36,West
+2023-04-29,Electronics,173,83.11,14378.03,West
+2023-04-29,Home & Kitchen,109,55.49,6048.41,West
+2023-04-30,Apparel,142,40.66,5773.72,North
+2023-04-30,Electronics,194,85.09,16507.46,North
+2023-04-30,Home & Kitchen,128,53.64,6865.92,North
+2023-05-01,Apparel,132,40.81,5386.92,South
+2023-05-01,Electronics,156,84.73,13217.88,South
+2023-05-01,Electronics,100,90.0,9000.0,South
+2023-05-01,Home & Kitchen,98,56.43,5530.14,South
+2023-05-02,Apparel,118,40.41,4768.38,East
+2023-05-02,Electronics,165,86.57,14284.05,East
+2023-05-02,Home & Kitchen,80,54.91,4392.8,East
+2023-05-03,Apparel,116,39.26,4554.16,West
+2023-05-03,Electronics,145,82.34,11939.3,West
+2023-05-03,Home & Kitchen,95,54.78,5204.1,West
+2023-05-04,Apparel,116,38.57,4474.12,North
+2023-05-04,Electronics,180,83.95,15111.0,North
+2023-05-04,Home & Kitchen,94,55.23,5191.62,North
+2023-05-05,Apparel,142,40.83,5797.86,South
+2023-05-05,Electronics,140,86.13,12058.2,South
+2023-05-05,Home & Kitchen,119,54.47,6481.93,South
+2023-05-06,Apparel,161,40.05,6448.05,East
+2023-05-06,Electronics,190,81.1,15409.0,East
+2023-05-06,Home & Kitchen,122,58.29,7111.38,East
+2023-05-07,Apparel,159,37.89,6024.51,West
+2023-05-07,Electronics,186,86.88,16159.68,West
+2023-05-07,Home & Kitchen,112,57.99,6494.88,West
+2023-05-08,Apparel,142,40.21,5709.82,North
+2023-05-08,Electronics,170,86.61,14723.7,North
+2023-05-08,Home & Kitchen,101,57.94,5851.94,North
+2023-05-09,Apparel,139,40.46,5623.94,South
+2023-05-09,Electronics,142,85.84,12189.28,South
+2023-05-09,Home & Kitchen,109,55.51,6050.59,South
+2023-05-10,Apparel,119,38.2,4545.8,East
+2023-05-10,Electronics,160,83.77,13403.2,East
+2023-05-10,Home & Kitchen,101,53.97,5450.97,East
+2023-05-11,Apparel,123,40.68,5003.64,West
+2023-05-11,Electronics,180,88.77,15978.6,West
+2023-05-11,Home & Kitchen,102,56.48,5760.96,West
+2023-05-12,Apparel,142,38.36,5447.12,North
+2023-05-12,Electronics,196,88.35,17316.6,North
+2023-05-12,Home & Kitchen,102,54.48,5556.96,North
+2023-05-13,Apparel,137,39.13,5360.81,South
+2023-05-13,Electronics,183,85.9,15719.7,South
+2023-05-13,Home & Kitchen,117,56.64,6626.88,South
+2023-05-14,Apparel,147,38.37,5640.39,East
+2023-05-14,Electronics,200,85.31,17062.0,East
+2023-05-14,Home & Kitchen,135,53.9,7276.5,East
+2023-05-15,Apparel,115,39.01,4486.15,West
+2023-05-15,Electronics,170,87.1,14807.0,West
+2023-05-15,Home & Kitchen,96,55.63,5340.48,West
+2023-05-16,Apparel,136,38.58,5246.88,North
+2023-05-16,Electronics,167,83.14,13884.38,North
+2023-05-16,Home & Kitchen,119,56.89,6769.91,North
+2023-05-17,Apparel,134,41.27,5530.18,South
+2023-05-17,Electronics,162,86.62,14032.44,South
+2023-05-17,Home & Kitchen,90,54.56,4910.4,South
+2023-05-18,Apparel,119,39.75,4730.25,East
+2023-05-18,Electronics,169,85.87,14512.03,East
+2023-05-18,Home & Kitchen,94,54.56,5128.64,East
+2023-05-19,Apparel,151,39.5,5964.5,West
+2023-05-19,Electronics,181,84.04,15211.24,West
+2023-05-19,Home & Kitchen,121,52.65,6370.65,West
+2023-05-20,Apparel,147,41.4,6085.8,North
+2023-05-20,Electronics,203,85.97,17451.91,North
+2023-05-20,Home & Kitchen,102,53.63,5470.26,North
+2023-05-21,Apparel,151,41.33,6240.83,South
+2023-05-21,Electronics,165,88.68,14632.2,South
+2023-05-21,Home & Kitchen,126,56.02,7058.52,South
+2023-05-22,Apparel,145,39.59,5740.55,East
+2023-05-22,Electronics,163,80.78,13167.14,East
+2023-05-22,Home & Kitchen,109,56.94,6206.46,East
+2023-05-23,Apparel,146,40.38,5895.48,West
+2023-05-23,Electronics,154,82.4,12689.6,West
+2023-05-23,Home & Kitchen,86,56.96,4898.56,West
+2023-05-24,Apparel,154,39.34,6058.36,North
+2023-05-24,Electronics,173,84.3,14583.9,North
+2023-05-24,Home & Kitchen,102,56.21,5733.42,North
+2023-05-25,Apparel,141,39.93,5630.13,South
+2023-05-25,Electronics,167,86.58,14458.86,South
+2023-05-25,Home & Kitchen,92,55.01,5060.92,South
+2023-05-26,Apparel,151,38.77,5854.27,East
+2023-05-26,Electronics,179,85.81,15359.99,East
+2023-05-26,Home & Kitchen,108,56.91,6146.28,East
+2023-05-27,Apparel,175,40.56,7098.0,West
+2023-05-27,Electronics,199,86.57,17227.43,West
+2023-05-27,Home & Kitchen,104,55.05,5725.2,West
+2023-05-28,Apparel,139,41.45,5761.55,North
+2023-05-28,Electronics,151,84.07,12694.57,North
+2023-05-28,Home & Kitchen,111,55.83,6197.13,North
+2023-05-29,Apparel,174,41.2,7168.8,South
+2023-05-29,Electronics,136,85.09,11572.24,South
+2023-05-29,Home & Kitchen,115,57.12,6568.8,South
+2023-05-30,Apparel,163,40.1,6536.3,East
+2023-05-30,Electronics,174,87.67,15254.58,East
+2023-05-30,Home & Kitchen,101,56.53,5709.53,East
+2023-05-31,Apparel,119,37.79,4497.01,West
+2023-05-31,Electronics,196,85.52,16761.92,West
+2023-05-31,Home & Kitchen,122,52.29,6379.38,West
+2023-06-01,Apparel,147,39.29,5775.63,North
+2023-06-01,Electronics,166,86.24,14315.84,North
+2023-06-01,Home & Kitchen,114,56.58,6450.12,North
+2023-06-02,Apparel,131,39.92,5229.52,South
+2023-06-02,Electronics,166,85.0,14110.0,South
+2023-06-02,Home & Kitchen,105,53.0,5565.0,South
+2023-06-03,Apparel,172,38.26,6580.72,East
+2023-06-03,Electronics,213,83.58,17802.54,East
+2023-06-03,Home & Kitchen,138,53.02,7316.76,East
+2023-06-04,Apparel,155,41.81,6480.55,West
+2023-06-04,Electronics,210,86.73,18213.3,West
+2023-06-04,Home & Kitchen,124,54.93,6811.32,West
+2023-06-05,Apparel,129,41.04,5294.16,North
+2023-06-05,Electronics,160,87.48,13996.8,North
+2023-06-05,Home & Kitchen,116,53.97,6260.52,North
+2023-06-06,Apparel,138,40.65,5609.7,South
+2023-06-06,Electronics,189,85.26,16114.14,South
+2023-06-06,Home & Kitchen,101,55.16,5571.16,South
+2023-06-07,Apparel,162,40.89,6624.18,East
+2023-06-07,Electronics,164,82.81,13580.84,East
+2023-06-07,Home & Kitchen,119,58.77,6993.63,East
+2023-06-08,Apparel,160,38.62,6179.2,West
+2023-06-08,Electronics,168,86.38,14511.84,West
+2023-06-08,Home & Kitchen,92,55.52,5107.84,West
+2023-06-09,Apparel,163,38.98,6353.74,North
+2023-06-09,Electronics,161,86.12,13865.32,North
+2023-06-09,Home & Kitchen,97,56.68,5497.96,North
+2023-06-10,Apparel,169,40.31,6812.39,South
+2023-06-10,Electronics,172,84.48,14530.56,South
+2023-06-10,Home & Kitchen,115,53.89,6197.35,South
+2023-06-11,Apparel,173,40.4,6989.2,East
+2023-06-11,Electronics,199,91.24,18156.76,East
+2023-06-11,Home & Kitchen,120,54.87,6584.4,East
+2023-06-12,Apparel,135,38.38,5181.3,West
+2023-06-12,Electronics,154,88.75,13667.5,West
+2023-06-12,Home & Kitchen,113,55.8,6305.4,West
+2023-06-13,Apparel,161,40.22,6475.42,North
+2023-06-13,Electronics,182,86.05,15661.1,North
+2023-06-13,Home & Kitchen,109,52.81,5756.29,North
+2023-06-14,Apparel,165,39.95,6591.75,South
+2023-06-14,Electronics,181,86.13,15589.53,South
+2023-06-14,Home & Kitchen,118,54.91,6479.38,South
+2023-06-15,Apparel,127,41.16,5227.32,East
+2023-06-15,Electronics,177,88.71,15701.67,East
+2023-06-15,Home & Kitchen,123,53.83,6621.09,East
+2023-06-16,Apparel,143,40.41,5778.63,West
+2023-06-16,Electronics,171,87.89,15029.19,West
+2023-06-16,Home & Kitchen,92,54.94,5054.48,West
+2023-06-17,Apparel,156,41.97,6547.32,North
+2023-06-17,Electronics,185,84.85,15697.25,North
+2023-06-17,Home & Kitchen,145,55.27,8014.15,North
+2023-06-18,Apparel,152,39.6,6019.2,South
+2023-06-18,Electronics,177,86.16,15250.32,South
+2023-06-18,Home & Kitchen,126,53.56,6748.56,South
+2023-06-19,Apparel,151,38.69,5842.19,East
+2023-06-19,Electronics,206,84.8,17468.8,East
+2023-06-19,Home & Kitchen,130,53.3,6929.0,East
+2023-06-20,Apparel,154,41.93,6457.22,West
+2023-06-20,Electronics,177,82.16,14542.32,West
+2023-06-20,Home & Kitchen,102,55.94,5705.88,West
+2023-06-21,Apparel,142,40.47,5746.74,North
+2023-06-21,Electronics,176,80.94,14245.44,North
+2023-06-21,Home & Kitchen,90,57.1,5139.0,North
+2023-06-22,Apparel,109,39.95,4354.55,South
+2023-06-22,Electronics,164,85.58,14035.12,South
+2023-06-22,Home & Kitchen,118,56.48,6664.64,South
+2023-06-23,Apparel,145,39.02,5657.9,East
+2023-06-23,Electronics,205,92.16,18892.8,East
+2023-06-23,Home & Kitchen,117,54.73,6403.41,East
+2023-06-24,Apparel,186,39.61,7367.46,West
+2023-06-24,Electronics,187,88.66,16579.42,West
+2023-06-24,Home & Kitchen,115,54.77,6298.55,West
+2023-06-25,Apparel,165,39.55,6525.75,North
+2023-06-25,Electronics,204,84.61,17260.44,North
+2023-06-25,Home & Kitchen,116,55.8,6472.8,North
+2023-06-26,Apparel,122,38.64,4714.08,South
+2023-06-26,Electronics,189,85.16,16095.24,South
+2023-06-26,Home & Kitchen,120,57.44,6892.8,South
+2023-06-27,Apparel,165,37.47,6182.55,East
+2023-06-27,Electronics,183,83.96,15364.68,East
+2023-06-27,Home & Kitchen,115,56.53,6500.95,East
+2023-06-28,Apparel,139,39.52,5493.28,West
+2023-06-28,Electronics,156,81.06,12645.36,West
+2023-06-28,Home & Kitchen,108,54.21,5854.68,West
+2023-06-29,Apparel,177,40.92,7242.84,North
+2023-06-29,Electronics,194,84.29,16352.26,North
+2023-06-29,Home & Kitchen,117,54.36,6360.12,North
+2023-06-30,Apparel,142,41.57,5902.94,South
+2023-06-30,Electronics,171,85.02,14538.42,South
+2023-06-30,Home & Kitchen,114,53.25,6070.5,South
+2023-07-01,Apparel,156,41.21,6428.76,East
+2023-07-01,Electronics,216,85.46,18459.36,East
+2023-07-01,Home & Kitchen,118,56.05,6613.9,East
+2023-07-02,Apparel,146,41.29,6028.34,West
+2023-07-02,Electronics,187,88.13,16480.31,West
+2023-07-02,Home & Kitchen,141,53.37,7525.17,West
+2023-07-03,Apparel,145,38.77,5621.65,North
+2023-07-03,Electronics,211,86.26,18200.86,North
+2023-07-03,Home & Kitchen,119,54.12,6440.28,North
+2023-07-04,Apparel,148,40.33,5968.84,South
+2023-07-04,Electronics,200,88.17,17634.0,South
+2023-07-04,Home & Kitchen,112,57.34,6422.08,South
+2023-07-05,Apparel,143,40.66,5814.38,East
+2023-07-05,Electronics,203,86.57,17573.71,East
+2023-07-05,Home & Kitchen,121,56.31,6813.51,East
+2023-07-06,Apparel,142,40.74,5785.08,West
+2023-07-06,Electronics,193,86.33,16661.69,West
+2023-07-06,Home & Kitchen,133,53.84,7160.72,West
+2023-07-07,Apparel,158,39.93,6308.94,North
+2023-07-07,Electronics,162,86.79,14059.98,North
+2023-07-07,Home & Kitchen,100,53.81,5381.0,North
+2023-07-08,Apparel,161,40.18,6468.98,South
+2023-07-08,Electronics,173,82.97,14353.81,South
+2023-07-08,Home & Kitchen,126,51.11,6439.86,South
+2023-07-09,Apparel,178,42.47,7559.66,East
+2023-07-09,Electronics,226,87.14,19693.64,East
+2023-07-09,Home & Kitchen,127,54.1,6870.7,East
+2023-07-10,Apparel,165,41.17,6793.05,West
+2023-07-10,Electronics,209,84.31,17620.79,West
+2023-07-10,Home & Kitchen,120,55.58,6669.6,West
+2023-07-11,Apparel,197,40.62,8002.14,North
+2023-07-11,Electronics,161,84.39,13586.79,North
+2023-07-11,Home & Kitchen,105,55.97,5876.85,North
+2023-07-12,Apparel,158,40.84,6452.72,South
+2023-07-12,Electronics,184,85.2,15676.8,South
+2023-07-12,Home & Kitchen,120,53.73,6447.6,South
+2023-07-13,Apparel,135,39.47,5328.45,East
+2023-07-13,Electronics,203,84.08,17068.24,East
+2023-07-13,Home & Kitchen,106,51.33,5440.98,East
+2023-07-14,Apparel,143,40.78,5831.54,West
+2023-07-14,Electronics,188,82.48,15506.24,West
+2023-07-14,Home & Kitchen,99,53.77,5323.23,West
+2023-07-15,Apparel,165,40.17,6628.05,North
+2023-07-15,Electronics,209,85.01,17767.09,North
+2023-07-15,Home & Kitchen,130,53.44,6947.2,North
+2023-07-16,Apparel,186,41.04,7633.44,South
+2023-07-16,Electronics,185,84.4,15614.0,South
+2023-07-16,Home & Kitchen,123,52.98,6516.54,South
+2023-07-17,Apparel,148,39.2,5801.6,East
+2023-07-17,Electronics,178,84.31,15007.18,East
+2023-07-17,Home & Kitchen,113,55.7,6294.1,East
+2023-07-18,Apparel,167,40.93,6835.31,West
+2023-07-18,Electronics,214,84.75,18136.5,West
+2023-07-18,Home & Kitchen,116,55.02,6382.32,West
+2023-07-19,Apparel,126,39.62,4992.12,North
+2023-07-19,Electronics,177,79.65,14098.05,North
+2023-07-19,Home & Kitchen,94,53.98,5074.12,North
+2023-07-20,Apparel,152,40.93,6221.36,South
+2023-07-20,Electronics,165,84.33,13914.45,South
+2023-07-20,Home & Kitchen,107,54.33,5813.31,South
+2023-07-21,Apparel,163,40.34,6575.42,East
+2023-07-21,Electronics,169,88.52,14959.88,East
+2023-07-21,Home & Kitchen,112,57.35,6423.2,East
+2023-07-22,Apparel,177,40.08,7094.16,West
+2023-07-22,Electronics,196,88.29,17304.84,West
+2023-07-22,Home & Kitchen,140,53.37,7471.8,West
+2023-07-23,Apparel,155,39.69,6151.95,North
+2023-07-23,Electronics,200,85.09,17018.0,North
+2023-07-23,Home & Kitchen,138,56.06,7736.28,North
+2023-07-24,Apparel,149,39.96,5954.04,South
+2023-07-24,Electronics,179,85.01,15216.79,South
+2023-07-24,Home & Kitchen,102,56.4,5752.8,South
+2023-07-25,Apparel,120,39.52,4742.4,East
+2023-07-25,Electronics,212,79.08,16764.96,East
+2023-07-25,Home & Kitchen,109,52.67,5741.03,East
+2023-07-26,Apparel,149,39.66,5909.34,West
+2023-07-26,Electronics,144,83.61,12039.84,West
+2023-07-26,Home & Kitchen,116,55.36,6421.76,West
+2023-07-27,Apparel,144,40.59,5844.96,North
+2023-07-27,Electronics,180,86.76,15616.8,North
+2023-07-27,Home & Kitchen,108,54.94,5933.52,North
+2023-07-28,Apparel,131,38.05,4984.55,South
+2023-07-28,Electronics,188,84.02,15795.76,South
+2023-07-28,Home & Kitchen,103,56.01,5769.03,South
+2023-07-29,Apparel,159,40.92,6506.28,East
+2023-07-29,Electronics,218,87.63,19103.34,East
+2023-07-29,Home & Kitchen,128,55.27,7074.56,East
+2023-07-30,Apparel,193,40.94,7901.42,West
+2023-07-30,Electronics,201,87.45,17577.45,West
+2023-07-30,Home & Kitchen,133,53.09,7060.97,West
+2023-07-31,Apparel,125,39.72,4965.0,North
+2023-07-31,Electronics,184,83.57,15376.88,North
+2023-07-31,Home & Kitchen,100,51.35,5135.0,North
+2023-08-01,Apparel,150,40.21,6031.5,South
+2023-08-01,Electronics,191,85.28,16288.48,South
+2023-08-01,Home & Kitchen,116,53.0,6148.0,South
+2023-08-02,Apparel,154,38.9,5990.6,East
+2023-08-02,Electronics,179,88.76,15888.04,East
+2023-08-02,Home & Kitchen,111,55.61,6172.71,East
+2023-08-03,Apparel,146,40.5,5913.0,West
+2023-08-03,Electronics,135,81.38,10986.3,West
+2023-08-03,Home & Kitchen,116,53.01,6149.16,West
+2023-08-04,Apparel,157,39.03,6127.71,North
+2023-08-04,Electronics,157,84.07,13198.99,North
+2023-08-04,Home & Kitchen,109,57.76,6295.84,North
+2023-08-05,Apparel,157,36.76,5771.32,South
+2023-08-05,Electronics,191,81.16,15501.56,South
+2023-08-05,Home & Kitchen,149,56.63,8437.87,South
+2023-08-06,Apparel,152,39.37,5984.24,East
+2023-08-06,Electronics,176,82.8,14572.8,East
+2023-08-06,Home & Kitchen,132,53.34,7040.88,East
+2023-08-07,Apparel,129,40.2,5185.8,West
+2023-08-07,Electronics,221,89.59,19799.39,West
+2023-08-07,Home & Kitchen,117,54.74,6404.58,West
+2023-08-08,Apparel,143,37.29,5332.47,North
+2023-08-08,Electronics,170,84.07,14291.9,North
+2023-08-08,Home & Kitchen,115,53.96,6205.4,North
+2023-08-09,Apparel,146,38.89,5677.94,South
+2023-08-09,Electronics,156,80.13,12500.28,South
+2023-08-09,Home & Kitchen,107,55.27,5913.89,South
+2023-08-10,Apparel,150,38.46,5769.0,East
+2023-08-10,Electronics,174,82.46,14348.04,East
+2023-08-10,Home & Kitchen,111,55.81,6194.91,East
+2023-08-11,Apparel,143,39.66,5671.38,West
+2023-08-11,Electronics,175,80.92,14161.0,West
+2023-08-11,Home & Kitchen,102,52.78,5383.56,West
+2023-08-12,Apparel,164,40.15,6584.6,North
+2023-08-12,Electronics,179,85.38,15283.02,North
+2023-08-12,Home & Kitchen,147,59.11,8689.17,North
+2023-08-13,Apparel,155,38.16,5914.8,South
+2023-08-13,Electronics,200,86.06,17212.0,South
+2023-08-13,Home & Kitchen,132,52.82,6972.24,South
+2023-08-14,Apparel,120,39.3,4716.0,East
+2023-08-14,Electronics,152,87.18,13251.36,East
+2023-08-14,Home & Kitchen,100,55.84,5584.0,East
+2023-08-15,Apparel,140,39.27,5497.8,West
+2023-08-15,Electronics,161,86.61,13944.21,West
+2023-08-15,Home & Kitchen,122,53.0,6466.0,West
+2023-08-16,Apparel,148,39.66,5869.68,North
+2023-08-16,Electronics,174,81.49,14179.26,North
+2023-08-16,Home & Kitchen,106,55.32,5863.92,North
+2023-08-17,Apparel,126,39.67,4998.42,South
+2023-08-17,Electronics,168,85.93,14436.24,South
+2023-08-17,Home & Kitchen,117,54.43,6368.31,South
+2023-08-18,Apparel,142,40.39,5735.38,East
+2023-08-18,Electronics,184,84.64,15573.76,East
+2023-08-18,Home & Kitchen,90,56.02,5041.8,East
+2023-08-19,Apparel,186,39.2,7291.2,West
+2023-08-19,Electronics,221,87.57,19352.97,West
+2023-08-19,Home & Kitchen,139,54.86,7625.54,West
+2023-08-20,Apparel,154,40.51,6238.54,North
+2023-08-20,Electronics,186,86.91,16165.26,North
+2023-08-20,Home & Kitchen,130,54.22,7048.6,North
+2023-08-21,Apparel,137,39.4,5397.8,South
+2023-08-21,Electronics,206,90.0,18540.0,South
+2023-08-21,Home & Kitchen,97,56.69,5498.93,South
+2023-08-22,Apparel,115,39.39,4529.85,East
+2023-08-22,Electronics,151,82.64,12478.64,East
+2023-08-22,Home & Kitchen,110,55.81,6139.1,East
+2023-08-23,Apparel,121,37.93,4589.53,West
+2023-08-23,Electronics,197,82.3,16213.1,West
+2023-08-23,Home & Kitchen,122,53.26,6497.72,West
+2023-08-24,Apparel,125,38.74,4842.5,North
+2023-08-24,Electronics,148,83.76,12396.48,North
+2023-08-24,Home & Kitchen,100,55.26,5526.0,North
+2023-08-25,Apparel,143,40.72,5822.96,South
+2023-08-25,Electronics,178,84.74,15083.72,South
+2023-08-25,Home & Kitchen,100,56.29,5629.0,South
+2023-08-26,Apparel,138,39.69,5477.22,East
+2023-08-26,Electronics,176,83.28,14657.28,East
+2023-08-26,Home & Kitchen,121,53.36,6456.56,East
+2023-08-27,Apparel,123,39.41,4847.43,West
+2023-08-27,Electronics,174,82.76,14400.24,West
+2023-08-27,Home & Kitchen,124,55.28,6854.72,West
+2023-08-28,Apparel,138,40.99,5656.62,North
+2023-08-28,Electronics,208,85.76,17838.08,North
+2023-08-28,Home & Kitchen,115,55.65,6399.75,North
+2023-08-29,Apparel,123,41.26,5074.98,South
+2023-08-29,Electronics,184,83.75,15410.0,South
+2023-08-29,Home & Kitchen,110,55.53,6108.3,South
+2023-08-30,Apparel,112,38.5,4312.0,East
+2023-08-30,Electronics,165,83.18,13724.7,East
+2023-08-30,Home & Kitchen,102,53.82,5489.64,East
+2023-08-31,Apparel,140,42.01,5881.4,West
+2023-08-31,Electronics,123,81.49,10023.27,West
+2023-08-31,Home & Kitchen,107,54.45,5826.15,West
+2023-09-01,Apparel,137,39.95,5473.15,North
+2023-09-01,Electronics,137,79.26,10858.62,North
+2023-09-01,Home & Kitchen,122,57.21,6979.62,North
+2023-09-02,Apparel,115,37.57,4320.55,South
+2023-09-02,Electronics,163,88.38,14405.94,South
+2023-09-02,Home & Kitchen,129,55.62,7174.98,South
+2023-09-03,Apparel,149,39.57,5895.93,East
+2023-09-03,Electronics,184,88.29,16245.36,East
+2023-09-03,Home & Kitchen,120,52.92,6350.4,East
+2023-09-04,Apparel,114,40.08,4569.12,West
+2023-09-04,Electronics,173,87.0,15051.0,West
+2023-09-04,Home & Kitchen,101,55.17,5572.17,West
+2023-09-05,Apparel,129,41.13,5305.77,North
+2023-09-05,Electronics,151,86.34,13037.34,North
+2023-09-05,Home & Kitchen,105,55.77,5855.85,North
+2023-09-06,Apparel,129,41.47,5349.63,South
+2023-09-06,Electronics,177,83.53,14784.81,South
+2023-09-06,Home & Kitchen,112,53.86,6032.32,South
+2023-09-07,Apparel,127,39.86,5062.22,East
+2023-09-07,Electronics,174,86.44,15040.56,East
+2023-09-07,Home & Kitchen,95,57.39,5452.05,East
+2023-09-08,Apparel,139,38.83,5397.37,West
+2023-09-08,Electronics,155,82.14,12731.7,West
+2023-09-08,Home & Kitchen,110,54.36,5979.6,West
+2023-09-09,Apparel,184,40.45,7442.8,North
+2023-09-09,Electronics,160,85.22,13635.2,North
+2023-09-09,Home & Kitchen,60,55.0,3300.0,North
+2023-09-09,Home & Kitchen,118,54.83,6469.94,North
+2023-09-10,Apparel,148,40.63,6013.24,South
+2023-09-10,Electronics,187,82.98,15517.26,South
+2023-09-10,Home & Kitchen,120,55.78,6693.6,South
+2023-09-11,Apparel,147,40.95,6019.65,East
+2023-09-11,Electronics,163,86.45,14091.35,East
+2023-09-11,Home & Kitchen,127,55.31,7024.37,East
+2023-09-12,Apparel,103,41.68,4293.04,West
+2023-09-12,Electronics,172,88.96,15301.12,West
+2023-09-12,Home & Kitchen,108,52.22,5639.76,West
+2023-09-13,Apparel,118,40.13,4735.34,North
+2023-09-13,Electronics,182,82.45,15005.9,North
+2023-09-13,Home & Kitchen,96,57.03,5474.88,North
+2023-09-14,Apparel,106,40.63,4306.78,South
+2023-09-14,Electronics,188,83.65,15726.2,South
+2023-09-14,Home & Kitchen,104,47.76,4967.04,South
+2023-09-15,Apparel,113,40.12,4533.56,East
+2023-09-15,Electronics,177,85.17,15075.09,East
+2023-09-15,Home & Kitchen,107,58.16,6223.12,East
+2023-09-16,Apparel,134,42.31,5669.54,West
+2023-09-16,Electronics,171,80.39,13746.69,West
+2023-09-16,Home & Kitchen,94,57.51,5405.94,West
+2023-09-17,Apparel,165,40.06,6609.9,North
+2023-09-17,Electronics,174,81.02,14097.48,North
+2023-09-17,Home & Kitchen,85,56.55,4806.75,North
+2023-09-18,Apparel,120,39.55,4746.0,South
+2023-09-18,Electronics,174,88.87,15463.38,South
+2023-09-18,Home & Kitchen,99,51.12,5060.88,South
+2023-09-19,Apparel,131,39.61,5188.91,East
+2023-09-19,Electronics,146,85.77,12522.42,East
+2023-09-19,Home & Kitchen,103,56.9,5860.7,East
+2023-09-20,Apparel,112,41.17,4611.04,West
+2023-09-20,Electronics,146,83.4,12176.4,West
+2023-09-20,Home & Kitchen,102,55.96,5707.92,West
+2023-09-21,Apparel,110,39.95,4394.5,North
+2023-09-21,Electronics,170,84.9,14433.0,North
+2023-09-21,Home & Kitchen,94,51.93,4881.42,North
+2023-09-22,Apparel,97,40.85,3962.45,South
+2023-09-22,Electronics,184,83.77,15413.68,South
+2023-09-22,Home & Kitchen,105,57.89,6078.45,South
+2023-09-23,Apparel,159,40.87,6498.33,East
+2023-09-23,Electronics,192,85.25,16368.0,East
+2023-09-23,Home & Kitchen,129,51.72,6671.88,East
+2023-09-24,Apparel,152,38.98,5924.96,West
+2023-09-24,Electronics,188,83.86,15765.68,West
+2023-09-24,Home & Kitchen,98,53.6,5252.8,West
+2023-09-25,Apparel,116,38.87,4508.92,North
+2023-09-25,Electronics,154,84.71,13045.34,North
+2023-09-25,Home & Kitchen,82,55.07,4515.74,North
+2023-09-26,Apparel,110,40.93,4502.3,South
+2023-09-26,Electronics,142,86.69,12309.98,South
+2023-09-26,Home & Kitchen,101,52.64,5316.64,South
+2023-09-27,Apparel,113,38.3,4327.9,East
+2023-09-27,Electronics,164,86.51,14187.64,East
+2023-09-27,Home & Kitchen,104,55.99,5822.96,East
+2023-09-28,Apparel,97,38.34,3718.98,West
+2023-09-28,Electronics,177,88.7,15699.9,West
+2023-09-28,Home & Kitchen,91,54.72,4979.52,West
+2023-09-29,Apparel,116,42.48,4927.68,North
+2023-09-29,Electronics,147,85.95,12634.65,North
+2023-09-29,Home & Kitchen,77,54.45,4192.65,North
+2023-09-30,Apparel,145,37.72,5469.4,South
+2023-09-30,Electronics,160,85.06,13609.6,South
+2023-09-30,Home & Kitchen,114,55.28,6301.92,South
+2023-10-01,Apparel,145,41.12,5962.4,East
+2023-10-01,Electronics,160,89.13,14260.8,East
+2023-10-01,Home & Kitchen,118,55.4,6537.2,East
+2023-10-02,Apparel,92,39.64,3646.88,West
+2023-10-02,Electronics,157,84.44,13257.08,West
+2023-10-02,Home & Kitchen,92,55.47,5103.24,West
+2023-10-03,Apparel,120,40.66,4879.2,North
+2023-10-03,Electronics,169,79.46,13428.74,North
+2023-10-03,Home & Kitchen,104,54.84,5703.36,North
+2023-10-04,Apparel,93,40.73,3787.89,South
+2023-10-04,Electronics,120,87.03,10443.6,South
+2023-10-04,Home & Kitchen,97,54.69,5304.93,South
+2023-10-05,Apparel,83,39.73,3297.59,East
+2023-10-05,Electronics,151,85.64,12931.64,East
+2023-10-05,Home & Kitchen,88,55.86,4915.68,East
+2023-10-06,Apparel,118,40.02,4722.36,West
+2023-10-06,Electronics,129,84.94,10957.26,West
+2023-10-06,Home & Kitchen,89,55.64,4951.96,West
+2023-10-07,Apparel,117,41.07,4805.19,North
+2023-10-07,Electronics,200,87.1,17420.0,North
+2023-10-07,Home & Kitchen,112,54.5,6104.0,North
+2023-10-08,Apparel,134,41.57,5570.38,South
+2023-10-08,Electronics,169,83.88,14175.72,South
+2023-10-08,Home & Kitchen,107,54.16,5795.12,South
+2023-10-09,Apparel,112,41.3,4625.6,East
+2023-10-09,Electronics,142,79.57,11298.94,East
+2023-10-09,Home & Kitchen,77,55.63,4283.51,East
+2023-10-10,Apparel,110,40.32,4435.2,West
+2023-10-10,Electronics,151,87.16,13161.16,West
+2023-10-10,Home & Kitchen,95,56.4,5358.0,West
+2023-10-11,Apparel,103,39.72,4091.16,North
+2023-10-11,Electronics,123,83.31,10247.13,North
+2023-10-11,Home & Kitchen,87,58.13,5057.31,North
+2023-10-12,Apparel,89,38.85,3457.65,South
+2023-10-12,Electronics,129,82.54,10647.66,South
+2023-10-12,Home & Kitchen,88,53.56,4713.28,South
+2023-10-13,Apparel,97,40.29,3908.13,East
+2023-10-13,Electronics,146,79.68,11633.28,East
+2023-10-13,Home & Kitchen,82,52.14,4275.48,East
+2023-10-14,Apparel,135,39.95,5393.25,West
+2023-10-14,Electronics,173,86.92,15037.16,West
+2023-10-14,Home & Kitchen,126,57.26,7214.76,West
+2023-10-15,Apparel,129,41.3,5327.7,North
+2023-10-15,Electronics,158,78.67,12429.86,North
+2023-10-15,Home & Kitchen,116,53.52,6208.32,North
+2023-10-16,Apparel,96,40.71,3908.16,South
+2023-10-16,Electronics,129,88.14,11370.06,South
+2023-10-16,Home & Kitchen,107,54.42,5822.94,South
+2023-10-17,Apparel,95,41.59,3951.05,East
+2023-10-17,Electronics,103,84.11,8663.33,East
+2023-10-17,Home & Kitchen,88,57.37,5048.56,East
+2023-10-18,Apparel,103,38.57,3972.71,West
+2023-10-18,Electronics,126,87.05,10968.3,West
+2023-10-18,Home & Kitchen,96,58.63,5628.48,West
+2023-10-19,Apparel,98,41.98,4114.04,North
+2023-10-19,Electronics,132,86.03,11355.96,North
+2023-10-19,Home & Kitchen,92,54.34,4999.28,North
+2023-10-20,Apparel,94,40.54,3810.76,South
+2023-10-20,Electronics,150,89.68,13452.0,South
+2023-10-20,Home & Kitchen,84,51.95,4363.8,South
+2023-10-21,Apparel,119,38.76,4612.44,East
+2023-10-21,Electronics,156,85.96,13409.76,East
+2023-10-21,Home & Kitchen,104,56.89,5916.56,East
+2023-10-22,Apparel,118,38.33,4522.94,West
+2023-10-22,Electronics,135,88.04,11885.4,West
+2023-10-22,Home & Kitchen,113,55.03,6218.39,West
+2023-10-23,Apparel,87,41.29,3592.23,North
+2023-10-23,Electronics,129,83.57,10780.53,North
+2023-10-23,Home & Kitchen,80,55.37,4429.6,North
+2023-10-24,Apparel,96,39.63,3804.48,South
+2023-10-24,Electronics,139,81.01,11260.39,South
+2023-10-24,Home & Kitchen,97,55.71,5403.87,South
+2023-10-25,Apparel,96,39.93,3833.28,East
+2023-10-25,Electronics,142,87.47,12420.74,East
+2023-10-25,Home & Kitchen,90,53.69,4832.1,East
+2023-10-26,Apparel,91,40.79,3711.89,West
+2023-10-26,Electronics,143,80.95,11575.85,West
+2023-10-26,Home & Kitchen,96,49.83,4783.68,West
+2023-10-27,Apparel,84,40.05,3364.2,North
+2023-10-27,Electronics,136,86.89,11817.04,North
+2023-10-27,Home & Kitchen,91,59.24,5390.84,North
+2023-10-28,Apparel,104,38.1,3962.4,South
+2023-10-28,Electronics,126,82.26,10364.76,South
+2023-10-28,Home & Kitchen,89,54.6,4859.4,South
+2023-10-29,Apparel,97,41.88,4062.36,East
+2023-10-29,Electronics,169,85.69,14481.61,East
+2023-10-29,Home & Kitchen,105,54.24,5695.2,East
+2023-10-30,Apparel,92,38.41,3533.72,West
+2023-10-30,Electronics,142,89.74,12743.08,West
+2023-10-30,Home & Kitchen,96,55.78,5354.88,West
+2023-10-31,Apparel,74,39.87,2950.38,North
+2023-10-31,Electronics,142,86.68,12308.56,North
+2023-10-31,Home & Kitchen,88,56.32,4956.16,North
+2023-11-01,Apparel,101,39.78,4017.78,South
+2023-11-01,Electronics,172,84.45,14525.4,South
+2023-11-01,Home & Kitchen,86,60.25,5181.5,South
+2023-11-02,Apparel,98,40.42,3961.16,East
+2023-11-02,Electronics,124,86.09,10675.16,East
+2023-11-02,Home & Kitchen,87,55.32,4812.84,East
+2023-11-03,Apparel,90,38.4,3456.0,West
+2023-11-03,Electronics,141,83.66,11796.06,West
+2023-11-03,Home & Kitchen,71,54.1,3841.1,West
+2023-11-04,Apparel,113,39.6,4474.8,North
+2023-11-04,Electronics,136,90.89,12361.04,North
+2023-11-04,Home & Kitchen,115,52.8,6072.0,North
+2023-11-05,Apparel,112,39.02,4370.24,South
+2023-11-05,Electronics,157,83.13,13051.41,South
+2023-11-05,Home & Kitchen,81,55.05,4459.05,South
+2023-11-06,Apparel,86,40.42,3476.12,East
+2023-11-06,Electronics,145,84.72,12284.4,East
+2023-11-06,Home & Kitchen,97,55.07,5341.79,East
+2023-11-07,Apparel,82,40.49,3320.18,West
+2023-11-07,Electronics,129,86.43,11149.47,West
+2023-11-07,Home & Kitchen,82,51.93,4258.26,West
+2023-11-08,Apparel,81,39.22,3176.82,North
+2023-11-08,Electronics,115,85.9,9878.5,North
+2023-11-08,Home & Kitchen,88,56.09,4935.92,North
+2023-11-09,Apparel,96,41.26,3960.96,South
+2023-11-09,Electronics,157,86.19,13531.83,South
+2023-11-09,Home & Kitchen,69,56.87,3924.03,South
+2023-11-10,Apparel,75,40.68,3051.0,East
+2023-11-10,Electronics,127,83.71,10631.17,East
+2023-11-10,Home & Kitchen,91,56.87,5175.17,East
+2023-11-11,Apparel,92,38.58,3549.36,West
+2023-11-11,Electronics,143,84.35,12062.05,West
+2023-11-11,Home & Kitchen,108,56.08,6056.64,West
+2023-11-12,Apparel,109,37.96,4137.64,North
+2023-11-12,Electronics,143,87.34,12489.62,North
+2023-11-12,Home & Kitchen,107,56.43,6038.01,North
+2023-11-13,Apparel,87,39.7,3453.9,South
+2023-11-13,Electronics,108,87.2,9417.6,South
+2023-11-13,Home & Kitchen,68,52.52,3571.36,South
+2023-11-14,Apparel,78,40.49,3158.22,East
+2023-11-14,Electronics,125,85.96,10745.0,East
+2023-11-14,Home & Kitchen,77,54.79,4218.83,East
+2023-11-15,Apparel,84,39.01,3276.84,West
+2023-11-15,Electronics,115,88.39,10164.85,West
+2023-11-15,Home & Kitchen,86,55.54,4776.44,West
+2023-11-16,Apparel,84,40.14,3371.76,North
+2023-11-16,Electronics,145,87.45,12680.25,North
+2023-11-16,Home & Kitchen,92,56.9,5234.8,North
+2023-11-17,Apparel,68,39.8,2706.4,South
+2023-11-17,Electronics,109,87.11,9494.99,South
+2023-11-17,Home & Kitchen,75,55.39,4154.25,South
+2023-11-18,Apparel,109,42.01,4579.09,East
+2023-11-18,Electronics,152,80.91,12298.32,East
+2023-11-18,Home & Kitchen,92,54.69,5031.48,East
+2023-11-19,Apparel,102,38.57,3934.14,West
+2023-11-19,Electronics,146,85.93,12545.78,West
+2023-11-19,Home & Kitchen,103,49.38,5086.14,West
+2023-11-20,Apparel,80,41.02,3281.6,North
+2023-11-20,Electronics,135,85.45,11535.75,North
+2023-11-20,Home & Kitchen,102,55.93,5704.86,North
+2023-11-21,Apparel,81,40.94,3316.14,South
+2023-11-21,Electronics,131,88.76,11627.56,South
+2023-11-21,Home & Kitchen,77,58.18,4479.86,South
+2023-11-22,Apparel,78,39.91,3112.98,East
+2023-11-22,Electronics,143,77.69,11109.67,East
+2023-11-22,Home & Kitchen,79,55.22,4362.38,East
+2023-11-23,Apparel,70,37.72,2640.4,West
+2023-11-23,Electronics,123,84.58,10403.34,West
+2023-11-23,Home & Kitchen,77,57.73,4445.21,West
+2023-11-24,Apparel,77,40.22,3096.94,North
+2023-11-24,Electronics,104,85.24,8864.96,North
+2023-11-24,Home & Kitchen,80,55.25,4420.0,North
+2023-11-25,Apparel,97,38.39,3723.83,South
+2023-11-25,Electronics,162,82.23,13321.26,South
+2023-11-25,Home & Kitchen,111,55.97,6212.67,South
+2023-11-26,Apparel,98,42.47,4162.06,East
+2023-11-26,Electronics,149,82.66,12316.34,East
+2023-11-26,Home & Kitchen,98,56.83,5569.34,East
+2023-11-27,Apparel,74,39.93,2954.82,West
+2023-11-27,Electronics,117,88.77,10386.09,West
+2023-11-27,Home & Kitchen,101,55.52,5607.52,West
+2023-11-28,Apparel,75,42.44,3183.0,North
+2023-11-28,Electronics,118,86.18,10169.24,North
+2023-11-28,Home & Kitchen,82,55.28,4532.96,North
+2023-11-29,Apparel,65,40.24,2615.6,South
+2023-11-29,Electronics,101,89.75,9064.75,South
+2023-11-29,Home & Kitchen,91,54.01,4914.91,South
+2023-11-30,Apparel,66,39.34,2596.44,East
+2023-11-30,Electronics,132,84.53,11157.96,East
+2023-11-30,Home & Kitchen,78,52.46,4091.88,East
+2023-12-01,Apparel,71,41.62,2955.02,West
+2023-12-01,Electronics,132,81.4,10744.8,West
+2023-12-01,Home & Kitchen,71,54.15,3844.65,West
+2023-12-02,Apparel,106,40.54,4297.24,North
+2023-12-02,Electronics,159,84.17,13383.03,North
+2023-12-02,Home & Kitchen,98,57.92,5676.16,North
+2023-12-03,Apparel,86,42.99,3697.14,South
+2023-12-03,Electronics,139,83.75,11641.25,South
+2023-12-03,Home & Kitchen,103,53.5,5510.5,South
+2023-12-04,Apparel,68,39.31,2673.08,East
+2023-12-04,Electronics,116,86.77,10065.32,East
+2023-12-04,Home & Kitchen,74,57.27,4237.98,East
+2023-12-05,Apparel,58,41.68,2417.44,West
+2023-12-05,Electronics,127,86.66,11005.82,West
+2023-12-05,Home & Kitchen,89,55.05,4899.45,West
+2023-12-06,Apparel,77,42.9,3303.3,North
+2023-12-06,Electronics,123,86.31,10616.13,North
+2023-12-06,Home & Kitchen,76,56.86,4321.36,North
+2023-12-07,Apparel,60,41.75,2505.0,South
+2023-12-07,Electronics,118,90.69,10701.42,South
+2023-12-07,Home & Kitchen,72,55.65,4006.8,South
+2023-12-08,Apparel,70,40.97,2867.9,East
+2023-12-08,Electronics,103,88.22,9086.66,East
+2023-12-08,Home & Kitchen,98,55.34,5423.32,East
+2023-12-09,Apparel,73,41.76,3048.48,West
+2023-12-09,Electronics,160,82.83,13252.8,West
+2023-12-09,Home & Kitchen,90,55.68,5011.2,West
+2023-12-10,Apparel,94,39.95,3755.3,North
+2023-12-10,Electronics,172,87.54,15056.88,North
+2023-12-10,Home & Kitchen,93,52.7,4901.1,North
+2023-12-11,Apparel,73,39.08,2852.84,South
+2023-12-11,Electronics,134,85.07,11399.38,South
+2023-12-11,Home & Kitchen,85,56.84,4831.4,South
+2023-12-12,Apparel,64,39.44,2524.16,East
+2023-12-12,Electronics,119,84.47,10051.93,East
+2023-12-12,Home & Kitchen,77,54.38,4187.26,East
+2023-12-13,Apparel,55,41.03,2256.65,West
+2023-12-13,Electronics,127,88.57,11248.39,West
+2023-12-13,Home & Kitchen,71,54.75,3887.25,West
+2023-12-14,Apparel,76,39.16,2976.16,North
+2023-12-14,Electronics,124,82.68,10252.32,North
+2023-12-14,Home & Kitchen,74,53.33,3946.42,North
+2023-12-15,Apparel,70,39.68,2777.6,South
+2023-12-15,Electronics,132,87.35,11530.2,South
+2023-12-15,Home & Kitchen,94,55.77,5242.38,South
+2023-12-16,Apparel,88,39.25,3454.0,East
+2023-12-16,Electronics,149,86.9,12948.1,East
+2023-12-16,Home & Kitchen,102,56.46,5758.92,East
+2023-12-17,Apparel,78,41.26,3218.28,West
+2023-12-17,Electronics,136,82.63,11237.68,West
+2023-12-17,Home & Kitchen,104,54.32,5649.28,West
+2023-12-18,Apparel,67,42.43,2842.81,North
+2023-12-18,Electronics,111,80.83,8972.13,North
+2023-12-18,Home & Kitchen,81,54.56,4419.36,North
+2023-12-19,Apparel,67,38.89,2605.63,South
+2023-12-19,Electronics,124,84.79,10513.96,South
+2023-12-19,Home & Kitchen,82,55.56,4555.92,South
+2023-12-20,Apparel,75,40.76,3057.0,East
+2023-12-20,Electronics,116,77.46,8985.36,East
+2023-12-20,Home & Kitchen,76,52.81,4013.56,East
+2023-12-21,Apparel,72,41.43,2982.96,West
+2023-12-21,Electronics,106,87.86,9313.16,West
+2023-12-21,Home & Kitchen,80,54.66,4372.8,West
+2023-12-22,Apparel,62,39.85,2470.7,North
+2023-12-22,Electronics,113,85.92,9708.96,North
+2023-12-22,Home & Kitchen,64,55.84,3573.76,North
+2023-12-23,Apparel,83,38.45,3191.35,South
+2023-12-23,Electronics,120,88.67,10640.4,South
+2023-12-23,Home & Kitchen,106,59.17,6272.02,South
+2023-12-24,Apparel,82,41.6,3411.2,East
+2023-12-24,Electronics,137,85.74,11746.38,East
+2023-12-24,Home & Kitchen,93,54.11,5032.23,East
+2023-12-25,Apparel,68,38.38,2609.84,West
+2023-12-25,Electronics,149,88.87,13241.63,West
+2023-12-25,Home & Kitchen,70,55.34,3873.8,West
+2023-12-26,Apparel,56,42.0,2352.0,North
+2023-12-26,Electronics,117,83.49,9768.33,North
+2023-12-26,Home & Kitchen,80,53.66,4292.8,North
+2023-12-27,Apparel,66,39.22,2588.52,South
+2023-12-27,Electronics,117,86.3,10097.1,South
+2023-12-27,Home & Kitchen,77,51.74,3983.98,South
+2023-12-28,Apparel,65,38.23,2484.95,East
+2023-12-28,Electronics,120,83.99,10078.8,East
+2023-12-28,Home & Kitchen,86,53.73,4620.78,East
+2023-12-29,Apparel,76,39.53,3004.28,West
+2023-12-29,Electronics,139,84.71,11774.69,West
+2023-12-29,Home & Kitchen,78,52.65,4106.7,West
+2023-12-30,Apparel,96,40.06,3845.76,North
+2023-12-30,Electronics,171,85.23,14574.33,North
+2023-12-30,Home & Kitchen,91,54.54,4963.14,North
+2023-12-31,Apparel,97,40.31,3910.07,South
+2023-12-31,Electronics,164,85.91,14089.24,South
+2023-12-31,Home & Kitchen,97,55.79,5411.63,South
+2024-01-01,Apparel,72,40.86,2941.92,South
+2024-01-01,Electronics,133,83.15,11058.95,South
+2024-01-01,Home & Kitchen,90,56.21,5058.9,South
+2024-01-02,Apparel,71,40.42,2869.82,East
+2024-01-02,Electronics,111,86.17,9564.87,East
+2024-01-02,Home & Kitchen,86,57.39,4935.54,East
+2024-01-03,Apparel,65,42.3,2749.5,West
+2024-01-03,Electronics,133,85.1,11318.3,West
+2024-01-03,Home & Kitchen,83,54.94,4560.02,West
+2024-01-04,Apparel,60,40.01,2400.6,North
+2024-01-04,Electronics,106,81.53,8642.18,North
+2024-01-04,Home & Kitchen,87,56.77,4938.99,North
+2024-01-05,Apparel,67,40.48,2712.16,South
+2024-01-05,Electronics,104,80.49,8370.96,South
+2024-01-05,Home & Kitchen,84,52.6,4418.4,South
+2024-01-06,Apparel,81,40.38,3270.78,East
+2024-01-06,Electronics,141,87.87,12389.67,East
+2024-01-06,Home & Kitchen,89,54.55,4854.95,East
+2024-01-07,Apparel,83,38.1,3162.3,West
+2024-01-07,Electronics,139,79.24,11014.36,West
+2024-01-07,Home & Kitchen,105,54.96,5770.8,West
+2024-01-08,Apparel,67,38.68,2591.56,North
+2024-01-08,Electronics,119,84.58,10065.02,North
+2024-01-08,Home & Kitchen,88,57.17,5030.96,North
+2024-01-09,Apparel,55,40.16,2208.8,South
+2024-01-09,Electronics,147,81.28,11948.16,South
+2024-01-09,Home & Kitchen,89,56.99,5072.11,South
+2024-01-10,Apparel,71,40.63,2884.73,East
+2024-01-10,Electronics,117,89.35,10453.95,East
+2024-01-10,Home & Kitchen,71,55.8,3961.8,East
+2024-01-11,Apparel,71,37.68,2675.28,West
+2024-01-11,Electronics,128,86.44,11064.32,West
+2024-01-11,Home & Kitchen,75,52.28,3921.0,West
+2024-01-12,Apparel,58,42.37,2457.46,North
+2024-01-12,Electronics,124,85.84,10644.16,North
+2024-01-12,Home & Kitchen,77,57.19,4403.63,North
+2024-01-13,Apparel,77,40.73,3136.21,South
+2024-01-13,Electronics,151,82.94,12523.94,South
+2024-01-13,Home & Kitchen,102,58.33,5949.66,South
+2024-01-14,Apparel,80,40.1,3208.0,East
+2024-01-14,Electronics,153,81.5,12469.5,East
+2024-01-14,Home & Kitchen,99,59.04,5844.96,East
+2024-01-15,Apparel,64,40.67,2602.88,West
+2024-01-15,Electronics,127,85.46,10853.42,West
+2024-01-15,Home & Kitchen,81,55.04,4458.24,West
+2024-01-16,Apparel,69,39.46,2722.74,North
+2024-01-16,Electronics,115,84.94,9768.1,North
+2024-01-16,Home & Kitchen,70,56.83,3978.1,North
+2024-01-17,Apparel,61,40.32,2459.52,South
+2024-01-17,Electronics,115,82.27,9461.05,South
+2024-01-17,Home & Kitchen,76,53.93,4098.68,South
+2024-01-18,Apparel,60,40.51,2430.6,East
+2024-01-18,Electronics,119,82.18,9779.42,East
+2024-01-18,Home & Kitchen,91,56.91,5178.81,East
+2024-01-19,Apparel,87,41.62,3620.94,West
+2024-01-19,Electronics,128,82.07,10504.96,West
+2024-01-19,Home & Kitchen,90,54.4,4896.0,West
+2024-01-20,Apparel,94,39.9,3750.6,North
+2024-01-20,Electronics,152,81.99,12462.48,North
+2024-01-20,Home & Kitchen,98,54.9,5380.2,North
+2024-01-21,Apparel,71,38.41,2727.11,South
+2024-01-21,Electronics,134,83.41,11176.94,South
+2024-01-21,Home & Kitchen,106,57.56,6101.36,South
+2024-01-22,Apparel,79,39.05,3084.95,East
+2024-01-22,Electronics,141,85.84,12103.44,East
+2024-01-22,Home & Kitchen,84,58.26,4893.84,East
+2024-01-23,Apparel,65,39.8,2587.0,West
+2024-01-23,Electronics,122,86.27,10524.94,West
+2024-01-23,Home & Kitchen,88,54.61,4805.68,West
+2024-01-24,Apparel,63,38.53,2427.39,North
+2024-01-24,Electronics,98,84.89,8319.22,North
+2024-01-24,Home & Kitchen,88,57.81,5087.28,North
+2024-01-25,Apparel,71,38.93,2764.03,South
+2024-01-25,Electronics,150,85.34,12801.0,South
+2024-01-25,Home & Kitchen,98,56.96,5582.08,South
+2024-01-26,Apparel,66,39.06,2577.96,East
+2024-01-26,Electronics,126,86.4,10886.4,East
+2024-01-26,Home & Kitchen,82,54.64,4480.48,East
+2024-01-27,Apparel,94,39.72,3733.68,West
+2024-01-27,Electronics,157,79.91,12545.87,West
+2024-01-27,Home & Kitchen,105,57.76,6064.8,West
+2024-01-28,Apparel,88,40.72,3583.36,North
+2024-01-28,Electronics,120,85.54,10264.8,North
+2024-01-28,Home & Kitchen,104,55.75,5798.0,North
+2024-01-29,Apparel,71,39.67,2816.57,South
+2024-01-29,Electronics,117,88.35,10336.95,South
+2024-01-29,Home & Kitchen,83,54.46,4520.18,South
+2024-01-30,Apparel,76,40.8,3100.8,East
+2024-01-30,Electronics,123,80.07,9848.61,East
+2024-01-30,Home & Kitchen,81,55.22,4472.82,East
+2024-01-31,Apparel,72,40.1,2887.2,West
+2024-01-31,Electronics,111,77.99,8656.89,West
+2024-01-31,Home & Kitchen,97,54.6,5296.2,West
+2024-02-01,Apparel,68,38.97,2649.96,North
+2024-02-01,Electronics,124,84.52,10480.48,North
+2024-02-01,Home & Kitchen,83,53.57,4446.31,North
+2024-02-02,Apparel,80,40.53,3242.4,South
+2024-02-02,Electronics,122,87.75,10705.5,South
+2024-02-02,Home & Kitchen,89,57.26,5096.14,South
+2024-02-03,Apparel,97,40.34,3912.98,East
+2024-02-03,Electronics,164,84.57,13869.48,East
+2024-02-03,Home & Kitchen,118,55.34,6530.12,East
+2024-02-04,Apparel,93,40.84,3798.12,West
+2024-02-04,Electronics,115,86.57,9955.55,West
+2024-02-04,Home & Kitchen,107,54.75,5858.25,West
+2024-02-05,Apparel,82,41.09,3369.38,North
+2024-02-05,Electronics,136,85.79,11667.44,North
+2024-02-05,Home & Kitchen,88,55.52,4885.76,North
+2024-02-06,Apparel,75,41.66,3124.5,South
+2024-02-06,Electronics,142,82.03,11648.26,South
+2024-02-06,Home & Kitchen,84,55.23,4639.32,South
+2024-02-07,Apparel,78,40.76,3179.28,East
+2024-02-07,Electronics,156,82.55,12877.8,East
+2024-02-07,Home & Kitchen,88,54.51,4796.88,East
+2024-02-08,Apparel,79,40.3,3183.7,West
+2024-02-08,Electronics,140,80.7,11298.0,West
+2024-02-08,Home & Kitchen,82,57.82,4741.24,West
+2024-02-09,Apparel,72,40.84,2940.48,North
+2024-02-09,Electronics,118,88.87,10486.66,North
+2024-02-09,Home & Kitchen,108,53.01,5725.08,North
+2024-02-10,Apparel,123,39.55,4864.65,South
+2024-02-10,Electronics,145,87.14,12635.3,South
+2024-02-10,Home & Kitchen,90,53.42,4807.8,South
+2024-02-11,Apparel,97,39.46,3827.62,East
+2024-02-11,Electronics,153,84.73,12963.69,East
+2024-02-11,Home & Kitchen,102,56.48,5760.96,East
+2024-02-12,Apparel,75,41.85,3138.75,West
+2024-02-12,Electronics,150,84.4,12660.0,West
+2024-02-12,Home & Kitchen,90,55.28,4975.2,West
+2024-02-13,Apparel,74,39.43,2917.82,North
+2024-02-13,Electronics,109,82.95,9041.55,North
+2024-02-13,Home & Kitchen,90,53.86,4847.4,North
+2024-02-14,Apparel,67,39.09,2619.03,South
+2024-02-14,Electronics,140,86.01,12041.4,South
+2024-02-14,Home & Kitchen,84,54.97,4617.48,South
+2024-02-15,Apparel,67,40.76,2730.92,East
+2024-02-15,Electronics,112,83.15,9312.8,East
+2024-02-15,Home & Kitchen,72,53.08,3821.76,East
+2024-02-16,Apparel,104,39.56,4114.24,West
+2024-02-16,Electronics,126,84.07,10592.82,West
+2024-02-16,Home & Kitchen,77,56.26,4332.02,West
+2024-02-17,Apparel,83,41.08,3409.64,North
+2024-02-17,Electronics,131,83.4,10925.4,North
+2024-02-17,Home & Kitchen,107,56.01,5993.07,North
+2024-02-18,Apparel,93,41.56,3865.08,South
+2024-02-18,Electronics,142,86.97,12349.74,South
+2024-02-18,Home & Kitchen,86,52.55,4519.3,South
+2024-02-19,Apparel,81,39.24,3178.44,East
+2024-02-19,Electronics,146,84.63,12355.98,East
+2024-02-19,Home & Kitchen,93,50.42,4689.06,East
+2024-02-20,Apparel,82,40.91,3354.62,West
+2024-02-20,Electronics,130,85.36,11096.8,West
+2024-02-20,Home & Kitchen,98,51.99,5095.02,West
+2024-02-21,Apparel,82,39.4,3230.8,North
+2024-02-21,Electronics,125,82.08,10260.0,North
+2024-02-21,Home & Kitchen,95,53.53,5085.35,North
+2024-02-22,Apparel,83,38.47,3193.01,South
+2024-02-22,Electronics,124,83.38,10339.12,South
+2024-02-22,Home & Kitchen,98,60.29,5908.42,South
+2024-02-23,Apparel,89,37.86,3369.54,East
+2024-02-23,Electronics,121,85.41,10334.61,East
+2024-02-23,Home & Kitchen,68,56.15,3818.2,East
+2024-02-24,Apparel,99,40.91,4050.09,West
+2024-02-24,Electronics,167,80.95,13518.65,West
+2024-02-24,Home & Kitchen,87,55.7,4845.9,West
+2024-02-25,Apparel,108,40.71,4396.68,North
+2024-02-25,Electronics,157,84.44,13257.08,North
+2024-02-25,Home & Kitchen,105,55.21,5797.05,North
+2024-02-26,Apparel,87,41.4,3601.8,South
+2024-02-26,Electronics,144,84.97,12235.68,South
+2024-02-26,Home & Kitchen,81,56.29,4559.49,South
+2024-02-27,Apparel,96,40.54,3891.84,East
+2024-02-27,Electronics,119,81.78,9731.82,East
+2024-02-27,Home & Kitchen,77,57.05,4392.85,East
+2024-02-28,Apparel,97,40.9,3967.3,West
+2024-02-28,Electronics,140,87.62,12266.8,West
+2024-02-28,Home & Kitchen,86,52.69,4531.34,West
+2024-02-29,Apparel,85,38.39,3263.15,North
+2024-02-29,Electronics,109,85.88,9360.92,North
+2024-02-29,Home & Kitchen,105,54.89,5763.45,North
+2024-03-01,Apparel,94,40.66,3822.04,South
+2024-03-01,Electronics,158,84.61,13368.38,South
+2024-03-01,Home & Kitchen,108,57.02,6158.16,South
+2024-03-02,Apparel,121,38.88,4704.48,East
+2024-03-02,Electronics,168,83.21,13979.28,East
+2024-03-02,Home & Kitchen,100,54.86,5486.0,East
+2024-03-03,Apparel,100,40.55,4055.0,West
+2024-03-03,Electronics,158,80.87,12777.46,West
+2024-03-03,Home & Kitchen,111,57.52,6384.72,West
+2024-03-04,Apparel,92,37.74,3472.08,North
+2024-03-04,Electronics,109,87.4,9526.6,North
+2024-03-04,Home & Kitchen,96,55.29,5307.84,North
+2024-03-05,Apparel,96,37.78,3626.88,South
+2024-03-05,Electronics,129,83.84,10815.36,South
+2024-03-05,Home & Kitchen,90,54.92,4942.8,South
+2024-03-06,Apparel,85,41.62,3537.7,East
+2024-03-06,Electronics,124,81.4,10093.6,East
+2024-03-06,Home & Kitchen,105,55.01,5776.05,East
+2024-03-07,Apparel,112,38.54,4316.48,West
+2024-03-07,Electronics,142,83.14,11805.88,West
+2024-03-07,Home & Kitchen,89,54.07,4812.23,West
+2024-03-08,Apparel,92,40.05,3684.6,North
+2024-03-08,Electronics,151,86.15,13008.65,North
+2024-03-08,Home & Kitchen,88,52.69,4636.72,North
+2024-03-09,Apparel,134,39.41,5280.94,South
+2024-03-09,Electronics,169,85.61,14468.09,South
+2024-03-09,Home & Kitchen,103,57.47,5919.41,South
+2024-03-10,Apparel,109,41.86,4562.74,East
+2024-03-10,Electronics,190,82.28,15633.2,East
+2024-03-10,Home & Kitchen,110,56.16,6177.6,East
+2024-03-11,Apparel,94,40.87,3841.78,West
+2024-03-11,Electronics,146,87.89,12831.94,West
+2024-03-11,Home & Kitchen,71,55.94,3971.74,West
+2024-03-12,Apparel,84,39.79,3342.36,North
+2024-03-12,Electronics,166,81.37,13507.42,North
+2024-03-12,Home & Kitchen,93,54.21,5041.53,North
+2024-03-13,Apparel,82,38.73,3175.86,South
+2024-03-13,Electronics,144,88.46,12738.24,South
+2024-03-13,Home & Kitchen,97,54.18,5255.46,South
+2024-03-14,Apparel,108,39.94,4313.52,East
+2024-03-14,Electronics,156,85.5,13338.0,East
+2024-03-14,Home & Kitchen,75,56.52,4239.0,East
+2024-03-15,Apparel,97,39.1,3792.7,West
+2024-03-15,Electronics,146,84.02,12266.92,West
+2024-03-15,Home & Kitchen,98,54.48,5339.04,West
+2024-03-16,Apparel,117,40.36,4722.12,North
+2024-03-16,Electronics,173,84.36,14594.28,North
+2024-03-16,Home & Kitchen,103,52.57,5414.71,North
+2024-03-17,Apparel,132,36.85,4864.2,South
+2024-03-17,Electronics,168,85.2,14313.6,South
+2024-03-17,Home & Kitchen,117,57.66,6746.22,South
+2024-03-18,Apparel,94,40.19,3777.86,East
+2024-03-18,Electronics,141,86.36,12176.76,East
+2024-03-18,Home & Kitchen,99,52.72,5219.28,East
+2024-03-19,Apparel,103,40.48,4169.44,West
+2024-03-19,Electronics,196,80.47,15772.12,West
+2024-03-19,Home & Kitchen,99,54.91,5436.09,West
+2024-03-20,Apparel,107,39.63,4240.41,North
+2024-03-20,Electronics,158,83.06,13123.48,North
+2024-03-20,Home & Kitchen,106,56.0,5936.0,North
+2024-03-21,Apparel,100,39.71,3971.0,South
+2024-03-21,Electronics,162,85.12,13789.44,South
+2024-03-21,Home & Kitchen,69,55.9,3857.1,South
+2024-03-22,Apparel,118,39.12,4616.16,East
+2024-03-22,Electronics,166,88.0,14608.0,East
+2024-03-22,Home & Kitchen,89,52.65,4685.85,East
+2024-03-23,Apparel,124,40.22,4987.28,West
+2024-03-23,Electronics,176,87.89,15468.64,West
+2024-03-23,Home & Kitchen,115,55.68,6403.2,West
+2024-03-24,Apparel,145,39.64,5747.8,North
+2024-03-24,Electronics,132,89.06,11755.92,North
+2024-03-24,Home & Kitchen,98,56.16,5503.68,North
+2024-03-25,Apparel,119,41.48,4936.12,South
+2024-03-25,Electronics,162,87.75,14215.5,South
+2024-03-25,Home & Kitchen,107,55.08,5893.56,South
+2024-03-26,Apparel,108,39.75,4293.0,East
+2024-03-26,Electronics,137,82.88,11354.56,East
+2024-03-26,Home & Kitchen,91,53.38,4857.58,East
+2024-03-27,Apparel,106,39.69,4207.14,West
+2024-03-27,Electronics,159,84.96,13508.64,West
+2024-03-27,Home & Kitchen,111,52.51,5828.61,West
+2024-03-28,Apparel,120,40.28,4833.6,North
+2024-03-28,Electronics,162,87.77,14218.74,North
+2024-03-28,Home & Kitchen,111,54.73,6075.03,North
+2024-03-29,Apparel,114,38.65,4406.1,South
+2024-03-29,Electronics,130,87.48,11372.4,South
+2024-03-29,Home & Kitchen,100,52.18,5218.0,South
+2024-03-30,Apparel,118,42.57,5023.26,East
+2024-03-30,Electronics,177,84.48,14952.96,East
+2024-03-30,Home & Kitchen,118,56.01,6609.18,East
+2024-03-31,Apparel,129,39.07,5040.03,West
+2024-03-31,Electronics,152,86.28,13114.56,West
+2024-03-31,Home & Kitchen,104,55.82,5805.28,West
+2024-04-01,Apparel,130,40.34,5244.2,North
+2024-04-01,Electronics,122,86.65,10571.3,North
+2024-04-01,Home & Kitchen,103,53.94,5555.82,North
+2024-04-02,Apparel,121,39.83,4819.43,South
+2024-04-02,Electronics,137,85.14,11664.18,South
+2024-04-02,Home & Kitchen,111,51.37,5702.07,South
+2024-04-03,Apparel,112,39.8,4457.6,East
+2024-04-03,Electronics,160,87.98,14076.8,East
+2024-04-03,Home & Kitchen,107,57.67,6170.69,East
+2024-04-04,Apparel,100,39.89,3989.0,West
+2024-04-04,Electronics,159,83.23,13233.57,West
+2024-04-04,Home & Kitchen,118,55.64,6565.52,West
+2024-04-05,Apparel,121,42.22,5108.62,North
+2024-04-05,Electronics,155,88.25,13678.75,North
+2024-04-05,Home & Kitchen,101,53.95,5448.95,North
+2024-04-06,Apparel,137,37.2,5096.4,South
+2024-04-06,Electronics,191,84.02,16047.82,South
+2024-04-06,Home & Kitchen,118,55.9,6596.2,South
+2024-04-07,Apparel,135,43.29,5844.15,East
+2024-04-07,Electronics,178,81.0,14418.0,East
+2024-04-07,Home & Kitchen,113,56.25,6356.25,East
+2024-04-08,Apparel,130,39.03,5073.9,West
+2024-04-08,Electronics,171,80.51,13767.21,West
+2024-04-08,Home & Kitchen,127,54.9,6972.3,West
+2024-04-09,Apparel,127,39.11,4966.97,North
+2024-04-09,Electronics,178,85.33,15188.74,North
+2024-04-09,Home & Kitchen,91,52.78,4802.98,North
+2024-04-10,Apparel,105,39.58,4155.9,South
+2024-04-10,Electronics,206,82.19,16931.14,South
+2024-04-10,Home & Kitchen,114,54.9,6258.6,South
+2024-04-11,Apparel,123,37.75,4643.25,East
+2024-04-11,Electronics,165,89.59,14782.35,East
+2024-04-11,Home & Kitchen,115,54.12,6223.8,East
+2024-04-12,Apparel,109,40.01,4361.09,West
+2024-04-12,Electronics,188,83.22,15645.36,West
+2024-04-12,Home & Kitchen,115,54.74,6295.1,West
+2024-04-13,Apparel,136,40.47,5503.92,North
+2024-04-13,Electronics,190,85.01,16151.9,North
+2024-04-13,Home & Kitchen,116,54.34,6303.44,North
+2024-04-14,Apparel,125,40.86,5107.5,South
+2024-04-14,Electronics,192,83.22,15978.24,South
+2024-04-14,Home & Kitchen,110,58.28,6410.8,South
+2024-04-15,Apparel,110,41.97,4616.7,East
+2024-04-15,Electronics,168,80.92,13594.56,East
+2024-04-15,Home & Kitchen,107,56.06,5998.42,East
+2024-04-16,Apparel,104,38.69,4023.76,West
+2024-04-16,Electronics,172,86.15,14817.8,West
+2024-04-16,Home & Kitchen,102,53.26,5432.52,West
+2024-04-17,Apparel,132,42.0,5544.0,North
+2024-04-17,Electronics,167,80.88,13506.96,North
+2024-04-17,Home & Kitchen,106,56.82,6022.92,North
+2024-04-18,Apparel,131,40.68,5329.08,South
+2024-04-18,Electronics,188,85.93,16154.84,South
+2024-04-18,Home & Kitchen,103,53.56,5516.68,South
+2024-04-19,Apparel,128,38.77,4962.56,East
+2024-04-19,Electronics,159,84.28,13400.52,East
+2024-04-19,Home & Kitchen,111,55.82,6196.02,East
+2024-04-20,Apparel,140,38.55,5397.0,West
+2024-04-20,Electronics,162,82.39,13347.18,West
+2024-04-20,Home & Kitchen,148,55.58,8225.84,West
+2024-04-21,Apparel,129,40.48,5221.92,North
+2024-04-21,Electronics,181,88.13,15951.53,North
+2024-04-21,Home & Kitchen,136,56.19,7641.84,North
+2024-04-22,Apparel,116,40.38,4684.08,South
+2024-04-22,Electronics,163,86.63,14120.69,South
+2024-04-22,Home & Kitchen,97,53.41,5180.77,South
+2024-04-23,Apparel,114,40.36,4601.04,East
+2024-04-23,Electronics,165,85.63,14128.95,East
+2024-04-23,Home & Kitchen,98,52.8,5174.4,East
+2024-04-24,Apparel,126,41.69,5252.94,West
+2024-04-24,Electronics,173,87.23,15090.79,West
+2024-04-24,Home & Kitchen,120,55.48,6657.6,West
+2024-04-25,Apparel,137,41.48,5682.76,North
+2024-04-25,Electronics,166,80.99,13444.34,North
+2024-04-25,Home & Kitchen,112,50.72,5680.64,North
+2024-04-26,Apparel,123,40.07,4928.61,South
+2024-04-26,Electronics,152,83.64,12713.28,South
+2024-04-26,Home & Kitchen,135,53.52,7225.2,South
+2024-04-27,Apparel,137,39.5,5411.5,East
+2024-04-27,Electronics,170,86.05,14628.5,East
+2024-04-27,Home & Kitchen,157,52.61,8259.77,East
+2024-04-28,Apparel,149,39.13,5830.37,West
+2024-04-28,Electronics,186,91.06,16937.16,West
+2024-04-28,Home & Kitchen,120,51.37,6164.4,West
+2024-04-29,Apparel,119,38.3,4557.7,North
+2024-04-29,Electronics,147,85.52,12571.44,North
+2024-04-29,Home & Kitchen,117,53.18,6222.06,North
+2024-04-30,Apparel,104,38.73,4027.92,South
+2024-04-30,Electronics,158,83.74,13230.92,South
+2024-04-30,Home & Kitchen,101,52.74,5326.74,South
+2024-05-01,Apparel,146,38.08,5559.68,East
+2024-05-01,Electronics,182,79.07,14390.74,East
+2024-05-01,Home & Kitchen,122,56.17,6852.74,East
+2024-05-02,Apparel,119,42.15,5015.85,West
+2024-05-02,Electronics,184,89.85,16532.4,West
+2024-05-02,Home & Kitchen,134,53.87,7218.58,West
+2024-05-03,Apparel,130,40.39,5250.7,North
+2024-05-03,Electronics,172,85.66,14733.52,North
+2024-05-03,Home & Kitchen,117,52.87,6185.79,North
+2024-05-04,Apparel,167,40.8,6813.6,South
+2024-05-04,Electronics,219,84.58,18523.02,South
+2024-05-04,Home & Kitchen,128,54.14,6929.92,South
+2024-05-05,Apparel,134,39.72,5322.48,East
+2024-05-05,Electronics,188,79.2,14889.6,East
+2024-05-05,Home & Kitchen,139,56.68,7878.52,East
+2024-05-06,Apparel,118,42.94,5066.92,West
+2024-05-06,Electronics,194,84.71,16433.74,West
+2024-05-06,Home & Kitchen,126,53.61,6754.86,West
+2024-05-07,Apparel,119,38.74,4610.06,North
+2024-05-07,Electronics,164,85.32,13992.48,North
+2024-05-07,Home & Kitchen,127,54.93,6976.11,North
+2024-05-08,Apparel,127,38.2,4851.4,South
+2024-05-08,Electronics,172,83.65,14387.8,South
+2024-05-08,Home & Kitchen,112,53.83,6028.96,South
+2024-05-09,Apparel,162,42.91,6951.42,East
+2024-05-09,Electronics,195,81.59,15910.05,East
+2024-05-09,Home & Kitchen,109,57.87,6307.83,East
+2024-05-10,Apparel,136,38.42,5225.12,West
+2024-05-10,Electronics,203,81.44,16532.32,West
+2024-05-10,Home & Kitchen,120,55.29,6634.8,West
+2024-05-11,Apparel,125,39.71,4963.75,North
+2024-05-11,Electronics,189,89.9,16991.1,North
+2024-05-11,Home & Kitchen,131,59.04,7734.24,North
+2024-05-12,Apparel,157,39.22,6157.54,South
+2024-05-12,Electronics,226,85.25,19266.5,South
+2024-05-12,Home & Kitchen,153,53.81,8232.93,South
+2024-05-13,Apparel,148,40.47,5989.56,East
+2024-05-13,Electronics,168,83.65,14053.2,East
+2024-05-13,Home & Kitchen,114,54.65,6230.1,East
+2024-05-14,Apparel,150,39.62,5943.0,West
+2024-05-14,Electronics,188,85.1,15998.8,West
+2024-05-14,Home & Kitchen,119,53.84,6406.96,West
+2024-05-15,Apparel,130,40.8,5304.0,North
+2024-05-15,Electronics,185,84.92,15710.2,North
+2024-05-15,Home & Kitchen,123,57.4,7060.2,North
+2024-05-16,Apparel,147,41.07,6037.29,South
+2024-05-16,Electronics,183,81.32,14881.56,South
+2024-05-16,Home & Kitchen,102,53.14,5420.28,South
+2024-05-17,Apparel,159,38.29,6088.11,East
+2024-05-17,Electronics,178,87.33,15544.74,East
+2024-05-17,Home & Kitchen,113,54.28,6133.64,East
+2024-05-18,Apparel,142,39.09,5550.78,West
+2024-05-18,Electronics,178,84.52,15044.56,West
+2024-05-18,Home & Kitchen,164,56.65,9290.6,West
+2024-05-19,Apparel,149,40.91,6095.59,North
+2024-05-19,Electronics,190,85.28,16203.2,North
+2024-05-19,Home & Kitchen,150,54.56,8184.0,North
+2024-05-20,Apparel,154,41.32,6363.28,South
+2024-05-20,Electronics,182,88.77,16156.14,South
+2024-05-20,Home & Kitchen,116,52.6,6101.6,South
+2024-05-21,Apparel,156,40.25,6279.0,East
+2024-05-21,Electronics,199,81.65,16248.35,East
+2024-05-21,Home & Kitchen,129,55.81,7199.49,East
+2024-05-22,Apparel,168,40.56,6814.08,West
+2024-05-22,Electronics,203,83.02,16853.06,West
+2024-05-22,Home & Kitchen,135,54.65,7377.75,West
+2024-05-23,Apparel,152,41.78,6350.56,North
+2024-05-23,Electronics,179,85.8,15358.2,North
+2024-05-23,Home & Kitchen,118,55.28,6523.04,North
+2024-05-24,Apparel,153,39.63,6063.39,South
+2024-05-24,Electronics,181,87.28,15797.68,South
+2024-05-24,Home & Kitchen,131,52.57,6886.67,South
+2024-05-25,Apparel,155,40.84,6330.2,East
+2024-05-25,Electronics,193,83.42,16100.06,East
+2024-05-25,Home & Kitchen,149,54.97,8190.53,East
+2024-05-26,Apparel,191,39.94,7628.54,West
+2024-05-26,Electronics,196,83.56,16377.76,West
+2024-05-26,Home & Kitchen,124,51.56,6393.44,West
+2024-05-27,Apparel,173,37.64,6511.72,North
+2024-05-27,Electronics,213,86.6,18445.8,North
+2024-05-27,Home & Kitchen,119,57.39,6829.41,North
+2024-05-28,Apparel,152,39.95,6072.4,South
+2024-05-28,Electronics,225,90.78,20425.5,South
+2024-05-28,Home & Kitchen,142,55.59,7893.78,South
+2024-05-29,Apparel,142,42.86,6086.12,East
+2024-05-29,Electronics,173,85.18,14736.14,East
+2024-05-29,Home & Kitchen,145,54.93,7964.85,East
+2024-05-30,Apparel,153,39.51,6045.03,West
+2024-05-30,Electronics,170,83.02,14113.4,West
+2024-05-30,Home & Kitchen,133,54.26,7216.58,West
+2024-05-31,Apparel,155,37.6,5828.0,North
+2024-05-31,Electronics,181,82.3,14896.3,North
+2024-05-31,Home & Kitchen,116,53.88,6250.08,North
+2024-06-01,Apparel,160,41.18,6588.8,South
+2024-06-01,Electronics,190,84.63,16079.7,South
+2024-06-01,Home & Kitchen,111,57.12,6340.32,South
+2024-06-02,Apparel,162,39.01,6319.62,East
+2024-06-02,Electronics,186,87.15,16209.9,East
+2024-06-02,Home & Kitchen,131,53.68,7032.08,East
+2024-06-03,Apparel,176,41.61,7323.36,West
+2024-06-03,Electronics,177,92.16,16312.32,West
+2024-06-03,Home & Kitchen,108,54.66,5903.28,West
+2024-06-04,Apparel,164,39.45,6469.8,North
+2024-06-04,Electronics,186,85.18,15843.48,North
+2024-06-04,Home & Kitchen,144,58.45,8416.8,North
+2024-06-05,Apparel,153,39.04,5973.12,South
+2024-06-05,Electronics,170,89.35,15189.5,South
+2024-06-05,Home & Kitchen,102,54.42,5550.84,South
+2024-06-06,Apparel,141,38.75,5463.75,East
+2024-06-06,Electronics,217,85.76,18609.92,East
+2024-06-06,Home & Kitchen,110,56.63,6229.3,East
+2024-06-07,Apparel,147,38.76,5697.72,West
+2024-06-07,Electronics,169,85.54,14456.26,West
+2024-06-07,Home & Kitchen,127,53.95,6851.65,West
+2024-06-08,Apparel,148,40.26,5958.48,North
+2024-06-08,Electronics,190,88.73,16858.7,North
+2024-06-08,Home & Kitchen,142,54.21,7697.82,North
+2024-06-09,Apparel,180,42.04,7567.2,South
+2024-06-09,Electronics,232,85.24,19775.68,South
+2024-06-09,Home & Kitchen,165,55.9,9223.5,South
+2024-06-10,Apparel,148,40.36,5973.28,East
+2024-06-10,Electronics,149,82.49,12291.01,East
+2024-06-10,Home & Kitchen,132,50.6,6679.2,East
+2024-06-11,Apparel,163,39.7,6471.1,West
+2024-06-11,Electronics,211,88.09,18586.99,West
+2024-06-11,Home & Kitchen,123,58.44,7188.12,West
+2024-06-12,Apparel,171,40.93,6999.03,North
+2024-06-12,Electronics,219,80.94,17725.86,North
+2024-06-12,Home & Kitchen,141,51.95,7324.95,North
+2024-06-13,Apparel,164,39.69,6509.16,South
+2024-06-13,Electronics,203,87.59,17780.77,South
+2024-06-13,Home & Kitchen,120,53.02,6362.4,South
+2024-06-14,Apparel,154,38.36,5907.44,East
+2024-06-14,Electronics,165,84.98,14021.7,East
+2024-06-14,Home & Kitchen,146,55.4,8088.4,East
+2024-06-15,Apparel,163,39.25,6397.75,West
+2024-06-15,Electronics,222,84.23,18699.06,West
+2024-06-15,Home & Kitchen,132,55.06,7267.92,West
+2024-06-16,Apparel,158,40.53,6403.74,North
+2024-06-16,Electronics,176,84.17,14813.92,North
+2024-06-16,Home & Kitchen,105,53.21,5587.05,North
+2024-06-17,Apparel,179,38.91,6964.89,South
+2024-06-17,Electronics,192,84.62,16247.04,South
+2024-06-17,Home & Kitchen,125,56.4,7050.0,South
+2024-06-18,Apparel,165,38.76,6395.4,East
+2024-06-18,Electronics,187,83.87,15683.69,East
+2024-06-18,Home & Kitchen,101,54.37,5491.37,East
+2024-06-19,Apparel,156,39.17,6110.52,West
+2024-06-19,Electronics,198,86.13,17053.74,West
+2024-06-19,Home & Kitchen,138,52.61,7260.18,West
+2024-06-20,Apparel,170,39.19,6662.3,North
+2024-06-20,Electronics,193,83.96,16204.28,North
+2024-06-20,Home & Kitchen,128,55.11,7054.08,North
+2024-06-21,Apparel,177,39.71,7028.67,South
+2024-06-21,Electronics,201,80.1,16100.1,South
+2024-06-21,Home & Kitchen,147,54.62,8029.14,South
+2024-06-22,Apparel,167,38.5,6429.5,East
+2024-06-22,Electronics,228,85.0,19380.0,East
+2024-06-22,Home & Kitchen,141,56.41,7953.81,East
+2024-06-23,Apparel,184,41.07,7556.88,West
+2024-06-23,Electronics,218,87.45,19064.1,West
+2024-06-23,Home & Kitchen,124,54.64,6775.36,West
+2024-06-24,Apparel,166,42.69,7086.54,North
+2024-06-24,Electronics,160,79.97,12795.2,North
+2024-06-24,Home & Kitchen,120,54.77,6572.4,North
+2024-06-25,Apparel,185,39.63,7331.55,South
+2024-06-25,Electronics,205,84.98,17420.9,South
+2024-06-25,Home & Kitchen,136,55.91,7603.76,South
+2024-06-26,Apparel,156,40.56,6327.36,East
+2024-06-26,Electronics,203,83.82,17015.46,East
+2024-06-26,Home & Kitchen,116,55.23,6406.68,East
+2024-06-27,Apparel,148,41.4,6127.2,West
+2024-06-27,Electronics,213,87.38,18611.94,West
+2024-06-27,Home & Kitchen,145,53.63,7776.35,West
+2024-06-28,Apparel,168,40.31,6772.08,North
+2024-06-28,Electronics,210,84.33,17709.3,North
+2024-06-28,Home & Kitchen,128,54.68,6999.04,North
+2024-06-29,Apparel,192,42.07,8077.44,South
+2024-06-29,Electronics,172,86.96,14957.12,South
+2024-06-29,Home & Kitchen,143,52.31,7480.33,South
+2024-06-30,Apparel,183,39.86,7294.38,East
+2024-06-30,Electronics,245,86.64,21226.8,East
+2024-06-30,Home & Kitchen,164,53.72,8810.08,East
+2024-07-01,Apparel,186,41.16,7655.76,West
+2024-07-01,Electronics,182,86.72,15783.04,West
+2024-07-01,Home & Kitchen,139,53.97,7501.83,West
+2024-07-02,Apparel,157,40.01,6281.57,North
+2024-07-02,Electronics,217,88.97,19306.49,North
+2024-07-02,Home & Kitchen,118,57.0,6726.0,North
+2024-07-03,Apparel,165,40.43,6670.95,South
+2024-07-03,Electronics,183,84.42,15448.86,South
+2024-07-03,Home & Kitchen,139,55.34,7692.26,South
+2024-07-04,Apparel,140,38.15,5341.0,East
+2024-07-04,Electronics,215,85.15,18307.25,East
+2024-07-04,Home & Kitchen,136,54.52,7414.72,East
+2024-07-05,Apparel,147,38.84,5709.48,West
+2024-07-05,Electronics,178,86.06,15318.68,West
+2024-07-05,Home & Kitchen,126,53.91,6792.66,West
+2024-07-06,Apparel,168,40.76,6847.68,North
+2024-07-06,Electronics,231,85.22,19685.82,North
+2024-07-06,Home & Kitchen,157,53.86,8456.02,North
+2024-07-07,Apparel,177,40.24,7122.48,South
+2024-07-07,Electronics,223,84.34,18807.82,South
+2024-07-07,Home & Kitchen,166,54.48,9043.68,South
+2024-07-08,Apparel,142,39.45,5601.9,East
+2024-07-08,Electronics,230,82.7,19021.0,East
+2024-07-08,Home & Kitchen,126,56.25,7087.5,East
+2024-07-09,Apparel,171,40.71,6961.41,West
+2024-07-09,Electronics,188,85.03,15985.64,West
+2024-07-09,Home & Kitchen,126,54.51,6868.26,West
+2024-07-10,Apparel,150,40.19,6028.5,North
+2024-07-10,Electronics,218,81.18,17697.24,North
+2024-07-10,Home & Kitchen,126,56.47,7115.22,North
+2024-07-11,Apparel,197,39.98,7876.06,South
+2024-07-11,Electronics,174,79.8,13885.2,South
+2024-07-11,Home & Kitchen,118,54.79,6465.22,South
+2024-07-12,Apparel,150,39.79,5968.5,East
+2024-07-12,Electronics,201,82.15,16512.15,East
+2024-07-12,Home & Kitchen,126,56.43,7110.18,East
+2024-07-13,Apparel,181,39.82,7207.42,West
+2024-07-13,Electronics,210,86.69,18204.9,West
+2024-07-13,Home & Kitchen,143,57.98,8291.14,West
+2024-07-14,Apparel,179,38.27,6850.33,North
+2024-07-14,Electronics,204,85.59,17460.36,North
+2024-07-14,Home & Kitchen,142,54.61,7754.62,North
+2024-07-15,Apparel,146,39.82,5813.72,South
+2024-07-15,Electronics,194,86.71,16821.74,South
+2024-07-15,Home & Kitchen,124,52.83,6550.92,South
+2024-07-16,Apparel,158,39.32,6212.56,East
+2024-07-16,Electronics,209,83.24,17397.16,East
+2024-07-16,Home & Kitchen,113,54.12,6115.56,East
+2024-07-17,Apparel,158,40.07,6331.06,West
+2024-07-17,Electronics,196,87.66,17181.36,West
+2024-07-17,Home & Kitchen,140,54.95,7693.0,West
+2024-07-18,Apparel,175,39.88,6979.0,North
+2024-07-18,Electronics,207,81.44,16858.08,North
+2024-07-18,Home & Kitchen,120,57.02,6842.4,North
+2024-07-19,Apparel,167,39.35,6571.45,South
+2024-07-19,Electronics,213,82.23,17514.99,South
+2024-07-19,Home & Kitchen,145,57.07,8275.15,South
+2024-07-20,Apparel,188,40.45,7604.6,East
+2024-07-20,Electronics,248,87.61,21727.28,East
+2024-07-20,Home & Kitchen,131,54.18,7097.58,East
+2024-07-21,Apparel,193,40.86,7885.98,West
+2024-07-21,Electronics,223,85.4,19044.2,West
+2024-07-21,Home & Kitchen,170,55.4,9418.0,West
+2024-07-22,Apparel,169,39.88,6739.72,North
+2024-07-22,Electronics,195,86.73,16912.35,North
+2024-07-22,Home & Kitchen,122,56.19,6855.18,North
+2024-07-23,Apparel,163,41.28,6728.64,South
+2024-07-23,Electronics,191,85.6,16349.6,South
+2024-07-23,Home & Kitchen,138,54.06,7460.28,South
+2024-07-24,Apparel,149,39.25,5848.25,East
+2024-07-24,Electronics,216,83.57,18051.12,East
+2024-07-24,Home & Kitchen,128,56.53,7235.84,East
+2024-07-25,Apparel,162,40.5,6561.0,West
+2024-07-25,Electronics,186,81.95,15242.7,West
+2024-07-25,Home & Kitchen,111,55.02,6107.22,West
+2024-07-26,Apparel,146,39.91,5826.86,North
+2024-07-26,Electronics,177,80.34,14220.18,North
+2024-07-26,Home & Kitchen,111,53.38,5925.18,North
+2024-07-27,Apparel,175,37.34,6534.5,South
+2024-07-27,Electronics,232,89.61,20789.52,South
+2024-07-27,Home & Kitchen,135,55.79,7531.65,South
+2024-07-28,Apparel,172,39.81,6847.32,East
+2024-07-28,Electronics,247,80.85,19969.95,East
+2024-07-28,Home & Kitchen,138,53.93,7442.34,East
+2024-07-29,Apparel,155,41.7,6463.5,West
+2024-07-29,Electronics,212,88.63,18789.56,West
+2024-07-29,Home & Kitchen,126,53.11,6691.86,West
+2024-07-30,Apparel,138,39.01,5383.38,North
+2024-07-30,Electronics,188,85.26,16028.88,North
+2024-07-30,Home & Kitchen,130,56.87,7393.1,North
+2024-07-31,Apparel,116,39.42,4572.72,South
+2024-07-31,Electronics,157,85.68,13451.76,South
+2024-07-31,Home & Kitchen,124,54.67,6779.08,South
+2024-08-01,Apparel,151,39.39,5947.89,East
+2024-08-01,Electronics,176,85.51,15049.76,East
+2024-08-01,Home & Kitchen,129,51.65,6662.85,East
+2024-08-02,Apparel,174,41.03,7139.22,West
+2024-08-02,Electronics,166,86.38,14339.08,West
+2024-08-02,Home & Kitchen,131,60.12,7875.72,West
+2024-08-03,Apparel,175,39.56,6923.0,North
+2024-08-03,Electronics,236,83.0,19588.0,North
+2024-08-03,Home & Kitchen,140,54.8,7672.0,North
+2024-08-04,Apparel,191,39.98,7636.18,South
+2024-08-04,Electronics,190,79.5,15105.0,South
+2024-08-04,Home & Kitchen,153,57.71,8829.63,South
+2024-08-05,Apparel,142,37.94,5387.48,East
+2024-08-05,Electronics,191,83.52,15952.32,East
+2024-08-05,Home & Kitchen,136,51.44,6995.84,East
+2024-08-06,Apparel,148,40.91,6054.68,West
+2024-08-06,Electronics,165,86.16,14216.4,West
+2024-08-06,Home & Kitchen,131,59.24,7760.44,West
+2024-08-07,Apparel,190,40.07,7613.3,North
+2024-08-07,Electronics,186,82.26,15300.36,North
+2024-08-07,Home & Kitchen,131,53.09,6954.79,North
+2024-08-08,Apparel,142,38.58,5478.36,South
+2024-08-08,Electronics,184,87.73,16142.32,South
+2024-08-08,Home & Kitchen,127,52.89,6717.03,South
+2024-08-09,Apparel,162,37.88,6136.56,East
+2024-08-09,Electronics,206,84.67,17442.02,East
+2024-08-09,Home & Kitchen,139,53.42,7425.38,East
+2024-08-10,Apparel,180,40.98,7376.4,West
+2024-08-10,Electronics,225,82.04,18459.0,West
+2024-08-10,Home & Kitchen,142,53.58,7608.36,West
+2024-08-11,Apparel,178,39.74,7073.72,North
+2024-08-11,Electronics,213,85.38,18185.94,North
+2024-08-11,Home & Kitchen,133,57.45,7640.85,North
+2024-08-12,Apparel,161,40.21,6473.81,South
+2024-08-12,Electronics,185,86.11,15930.35,South
+2024-08-12,Home & Kitchen,124,54.08,6705.92,South
+2024-08-13,Apparel,140,42.22,5910.8,East
+2024-08-13,Electronics,178,86.3,15361.4,East
+2024-08-13,Home & Kitchen,108,51.91,5606.28,East
+2024-08-14,Apparel,146,40.93,5975.78,West
+2024-08-14,Electronics,204,77.56,15822.24,West
+2024-08-14,Home & Kitchen,107,55.18,5904.26,West
+2024-08-15,Apparel,114,41.53,4734.42,North
+2024-08-15,Electronics,216,77.23,16681.68,North
+2024-08-15,Home & Kitchen,134,54.08,7246.72,North
+2024-08-16,Apparel,172,40.04,6886.88,South
+2024-08-16,Electronics,180,87.61,15769.8,South
+2024-08-16,Home & Kitchen,141,53.82,7588.62,South
+2024-08-17,Apparel,177,40.67,7198.59,East
+2024-08-17,Electronics,203,81.26,16495.78,East
+2024-08-17,Home & Kitchen,136,53.22,7237.92,East
+2024-08-18,Apparel,156,40.66,6342.96,West
+2024-08-18,Electronics,186,87.62,16297.32,West
+2024-08-18,Home & Kitchen,153,58.46,8944.38,West
+2024-08-19,Apparel,136,39.27,5340.72,North
+2024-08-19,Electronics,154,87.88,13533.52,North
+2024-08-19,Home & Kitchen,100,54.43,5443.0,North
+2024-08-20,Apparel,165,41.17,6793.05,South
+2024-08-20,Electronics,190,81.96,15572.4,South
+2024-08-20,Home & Kitchen,137,52.61,7207.57,South
+2024-08-21,Apparel,137,39.12,5359.44,East
+2024-08-21,Electronics,179,82.41,14751.39,East
+2024-08-21,Home & Kitchen,128,57.02,7298.56,East
+2024-08-22,Apparel,137,40.88,5600.56,West
+2024-08-22,Electronics,206,86.87,17895.22,West
+2024-08-22,Home & Kitchen,122,55.91,6821.02,West
+2024-08-23,Apparel,132,40.43,5336.76,North
+2024-08-23,Electronics,157,83.97,13183.29,North
+2024-08-23,Home & Kitchen,142,58.21,8265.82,North
+2024-08-24,Apparel,176,39.89,7020.64,South
+2024-08-24,Electronics,189,88.3,16688.7,South
+2024-08-24,Home & Kitchen,137,54.12,7414.44,South
+2024-08-25,Apparel,180,39.63,7133.4,East
+2024-08-25,Electronics,179,89.09,15947.11,East
+2024-08-25,Home & Kitchen,125,56.61,7076.25,East
+2024-08-26,Apparel,141,38.83,5475.03,West
+2024-08-26,Electronics,187,82.04,15341.48,West
+2024-08-26,Home & Kitchen,103,54.58,5621.74,West
+2024-08-27,Apparel,159,39.08,6213.72,North
+2024-08-27,Electronics,175,82.96,14518.0,North
+2024-08-27,Home & Kitchen,121,54.17,6554.57,North
+2024-08-28,Apparel,148,39.91,5906.68,South
+2024-08-28,Electronics,163,85.24,13894.12,South
+2024-08-28,Home & Kitchen,123,59.23,7285.29,South
+2024-08-29,Apparel,128,39.27,5026.56,East
+2024-08-29,Electronics,164,79.44,13028.16,East
+2024-08-29,Home & Kitchen,118,54.28,6405.04,East
+2024-08-30,Apparel,162,40.24,6518.88,West
+2024-08-30,Electronics,179,80.4,14391.6,West
+2024-08-30,Home & Kitchen,131,55.4,7257.4,West
+2024-08-31,Apparel,143,40.37,5772.91,North
+2024-08-31,Electronics,188,82.68,15543.84,North
+2024-08-31,Home & Kitchen,156,55.27,8622.12,North
+2024-09-01,Apparel,156,44.14,6885.84,South
+2024-09-01,Electronics,186,90.1,16758.6,South
+2024-09-01,Home & Kitchen,133,52.06,6923.98,South
+2024-09-02,Apparel,144,39.54,5693.76,East
+2024-09-02,Electronics,186,85.63,15927.18,East
+2024-09-02,Home & Kitchen,99,51.97,5145.03,East
+2024-09-03,Apparel,159,37.79,6008.61,West
+2024-09-03,Electronics,152,83.33,12666.16,West
+2024-09-03,Home & Kitchen,122,52.75,6435.5,West
+2024-09-04,Apparel,140,42.39,5934.6,North
+2024-09-04,Electronics,188,82.39,15489.32,North
+2024-09-04,Home & Kitchen,132,55.05,7266.6,North
+2024-09-05,Apparel,137,37.92,5195.04,South
+2024-09-05,Electronics,200,81.93,16386.0,South
+2024-09-05,Home & Kitchen,114,53.61,6111.54,South
+2024-09-06,Apparel,132,41.75,5511.0,East
+2024-09-06,Electronics,178,83.51,14864.78,East
+2024-09-06,Home & Kitchen,124,53.67,6655.08,East
+2024-09-07,Apparel,161,38.99,6277.39,West
+2024-09-07,Electronics,204,83.37,17007.48,West
+2024-09-07,Home & Kitchen,121,56.96,6892.16,West
+2024-09-08,Apparel,144,39.33,5663.52,North
+2024-09-08,Electronics,194,84.4,16373.6,North
+2024-09-08,Home & Kitchen,139,54.61,7590.79,North
+2024-09-09,Apparel,140,41.61,5825.4,South
+2024-09-09,Electronics,168,86.24,14488.32,South
+2024-09-09,Home & Kitchen,124,55.01,6821.24,South
+2024-09-10,Apparel,149,40.55,6041.95,East
+2024-09-10,Electronics,185,84.77,15682.45,East
+2024-09-10,Home & Kitchen,120,53.65,6438.0,East
+2024-09-11,Apparel,116,38.41,4455.56,West
+2024-09-11,Electronics,173,87.03,15056.19,West
+2024-09-11,Home & Kitchen,140,54.04,7565.6,West
+2024-09-12,Apparel,140,38.39,5374.6,North
+2024-09-12,Electronics,176,84.22,14822.72,North
+2024-09-12,Home & Kitchen,133,54.69,7273.77,North
+2024-09-13,Apparel,130,40.36,5246.8,South
+2024-09-13,Electronics,181,89.33,16168.73,South
+2024-09-13,Home & Kitchen,124,56.21,6970.04,South
+2024-09-14,Apparel,133,38.77,5156.41,East
+2024-09-14,Electronics,170,86.96,14783.2,East
+2024-09-14,Home & Kitchen,148,53.61,7934.28,East
+2024-09-15,Apparel,148,40.6,6008.8,West
+2024-09-15,Electronics,159,85.55,13602.45,West
+2024-09-15,Home & Kitchen,147,58.05,8533.35,West
+2024-09-16,Apparel,144,40.73,5865.12,North
+2024-09-16,Electronics,206,86.25,17767.5,North
+2024-09-16,Home & Kitchen,111,55.06,6111.66,North
+2024-09-17,Apparel,131,39.1,5122.1,South
+2024-09-17,Electronics,180,83.57,15042.6,South
+2024-09-17,Home & Kitchen,108,54.43,5878.44,South
+2024-09-18,Apparel,115,39.39,4529.85,East
+2024-09-18,Electronics,177,84.36,14931.72,East
+2024-09-18,Home & Kitchen,133,53.34,7094.22,East
+2024-09-19,Apparel,134,40.4,5413.6,West
+2024-09-19,Electronics,162,84.26,13650.12,West
+2024-09-19,Home & Kitchen,102,57.66,5881.32,West
+2024-09-20,Apparel,101,39.06,3945.06,North
+2024-09-20,Electronics,179,83.04,14864.16,North
+2024-09-20,Home & Kitchen,120,58.5,7020.0,North
+2024-09-21,Apparel,162,40.1,6496.2,South
+2024-09-21,Electronics,177,81.53,14430.81,South
+2024-09-21,Home & Kitchen,125,55.21,6901.25,South
+2024-09-22,Apparel,124,42.83,5310.92,East
+2024-09-22,Electronics,200,86.39,17278.0,East
+2024-09-22,Home & Kitchen,122,55.24,6739.28,East
+2024-09-23,Apparel,125,40.46,5057.5,West
+2024-09-23,Electronics,178,87.46,15567.88,West
+2024-09-23,Home & Kitchen,92,56.13,5163.96,West
+2024-09-24,Apparel,130,39.56,5142.8,North
+2024-09-24,Electronics,175,86.0,15050.0,North
+2024-09-24,Home & Kitchen,115,54.91,6314.65,North
+2024-09-25,Apparel,115,42.55,4893.25,South
+2024-09-25,Electronics,178,84.77,15089.06,South
+2024-09-25,Home & Kitchen,107,53.52,5726.64,South
+2024-09-26,Apparel,136,40.99,5574.64,East
+2024-09-26,Electronics,163,90.65,14775.95,East
+2024-09-26,Home & Kitchen,119,53.07,6315.33,East
+2024-09-27,Apparel,129,38.8,5005.2,West
+2024-09-27,Electronics,164,83.3,13661.2,West
+2024-09-27,Home & Kitchen,116,58.42,6776.72,West
+2024-09-28,Apparel,158,38.99,6160.42,North
+2024-09-28,Electronics,197,85.64,16871.08,North
+2024-09-28,Home & Kitchen,148,52.52,7772.96,North
+2024-09-29,Apparel,143,38.03,5438.29,South
+2024-09-29,Electronics,162,87.86,14233.32,South
+2024-09-29,Home & Kitchen,121,55.7,6739.7,South
+2024-09-30,Apparel,96,40.38,3876.48,East
+2024-09-30,Electronics,168,82.17,13804.56,East
+2024-09-30,Home & Kitchen,109,52.69,5743.21,East
+2024-10-01,Apparel,110,37.61,4137.1,West
+2024-10-01,Electronics,190,86.6,16454.0,West
+2024-10-01,Home & Kitchen,114,54.98,6267.72,West
+2024-10-02,Apparel,125,42.54,5317.5,North
+2024-10-02,Electronics,148,89.53,13250.44,North
+2024-10-02,Home & Kitchen,130,54.58,7095.4,North
+2024-10-03,Apparel,134,39.69,5318.46,South
+2024-10-03,Electronics,180,84.97,15294.6,South
+2024-10-03,Home & Kitchen,122,52.91,6455.02,South
+2024-10-04,Apparel,117,41.07,4805.19,East
+2024-10-04,Electronics,195,85.41,16654.95,East
+2024-10-04,Home & Kitchen,97,56.19,5450.43,East
+2024-10-05,Apparel,150,39.59,5938.5,West
+2024-10-05,Electronics,185,83.32,15414.2,West
+2024-10-05,Home & Kitchen,140,53.42,7478.8,West
+2024-10-06,Apparel,134,40.36,5408.24,North
+2024-10-06,Electronics,196,86.22,16899.12,North
+2024-10-06,Home & Kitchen,126,52.72,6642.72,North
+2024-10-07,Apparel,121,39.84,4820.64,South
+2024-10-07,Electronics,166,82.99,13776.34,South
+2024-10-07,Home & Kitchen,106,56.38,5976.28,South
+2024-10-08,Apparel,113,41.66,4707.58,East
+2024-10-08,Electronics,168,84.82,14249.76,East
+2024-10-08,Home & Kitchen,103,54.59,5622.77,East
+2024-10-09,Apparel,127,40.57,5152.39,West
+2024-10-09,Electronics,143,81.25,11618.75,West
+2024-10-09,Home & Kitchen,95,53.93,5123.35,West
+2024-10-10,Apparel,132,39.54,5219.28,North
+2024-10-10,Electronics,174,78.37,13636.38,North
+2024-10-10,Home & Kitchen,126,55.12,6945.12,North
+2024-10-11,Apparel,130,40.65,5284.5,South
+2024-10-11,Electronics,167,83.78,13991.26,South
+2024-10-11,Home & Kitchen,96,54.48,5230.08,South
+2024-10-12,Apparel,172,38.57,6634.04,East
+2024-10-12,Electronics,205,83.74,17166.7,East
+2024-10-12,Home & Kitchen,104,53.33,5546.32,East
+2024-10-13,Apparel,120,40.5,4860.0,West
+2024-10-13,Electronics,193,83.99,16210.07,West
+2024-10-13,Home & Kitchen,141,54.76,7721.16,West
+2024-10-14,Apparel,114,42.34,4826.76,North
+2024-10-14,Electronics,164,86.88,14248.32,North
+2024-10-14,Home & Kitchen,126,54.84,6909.84,North
+2024-10-15,Apparel,102,41.09,4191.18,South
+2024-10-15,Electronics,154,87.54,13481.16,South
+2024-10-15,Home & Kitchen,105,56.06,5886.3,South
+2024-10-16,Apparel,121,40.85,4942.85,East
+2024-10-16,Electronics,145,85.75,12433.75,East
+2024-10-16,Home & Kitchen,77,55.34,4261.18,East
+2024-10-17,Apparel,97,41.69,4043.93,West
+2024-10-17,Electronics,176,86.68,15255.68,West
+2024-10-17,Home & Kitchen,104,57.45,5974.8,West
+2024-10-18,Apparel,120,40.72,4886.4,North
+2024-10-18,Electronics,191,83.05,15862.55,North
+2024-10-18,Home & Kitchen,115,53.13,6109.95,North
+2024-10-19,Apparel,127,40.27,5114.29,South
+2024-10-19,Electronics,153,82.46,12616.38,South
+2024-10-19,Home & Kitchen,137,54.57,7476.09,South
+2024-10-20,Apparel,123,40.77,5014.71,East
+2024-10-20,Electronics,189,86.27,16305.03,East
+2024-10-20,Home & Kitchen,111,55.33,6141.63,East
+2024-10-21,Apparel,105,38.98,4092.9,West
+2024-10-21,Electronics,160,82.14,13142.4,West
+2024-10-21,Home & Kitchen,102,57.54,5869.08,West
+2024-10-22,Apparel,93,39.1,3636.3,North
+2024-10-22,Electronics,170,81.88,13919.6,North
+2024-10-22,Home & Kitchen,107,55.34,5921.38,North
+2024-10-23,Apparel,106,39.97,4236.82,South
+2024-10-23,Electronics,176,92.29,16243.04,South
+2024-10-23,Home & Kitchen,112,56.8,6361.6,South
+2024-10-24,Apparel,105,40.6,4263.0,East
+2024-10-24,Electronics,163,86.49,14097.87,East
+2024-10-24,Home & Kitchen,111,57.34,6364.74,East
+2024-10-25,Apparel,96,41.76,4008.96,West
+2024-10-25,Electronics,149,80.38,11976.62,West
+2024-10-25,Home & Kitchen,109,55.28,6025.52,West
+2024-10-26,Apparel,116,39.48,4579.68,North
+2024-10-26,Electronics,164,82.21,13482.44,North
+2024-10-26,Home & Kitchen,135,54.85,7404.75,North
+2024-10-27,Apparel,125,37.8,4725.0,South
+2024-10-27,Electronics,149,89.39,13319.11,South
+2024-10-27,Home & Kitchen,120,57.84,6940.8,South
+2024-10-28,Apparel,92,41.18,3788.56,East
+2024-10-28,Electronics,159,85.97,13669.23,East
+2024-10-28,Home & Kitchen,118,54.99,6488.82,East
+2024-10-29,Apparel,82,41.34,3389.88,West
+2024-10-29,Electronics,150,84.56,12684.0,West
+2024-10-29,Home & Kitchen,97,57.41,5568.77,West
+2024-10-30,Apparel,114,39.56,4509.84,North
+2024-10-30,Electronics,169,84.92,14351.48,North
+2024-10-30,Home & Kitchen,109,55.52,6051.68,North
+2024-10-31,Apparel,101,41.34,4175.34,South
+2024-10-31,Electronics,162,84.5,13689.0,South
+2024-10-31,Home & Kitchen,98,55.55,5443.9,South
+2024-11-01,Apparel,93,41.04,3816.72,East
+2024-11-01,Electronics,148,81.41,12048.68,East
+2024-11-01,Home & Kitchen,100,53.9,5390.0,East
+2024-11-02,Apparel,107,39.43,4219.01,West
+2024-11-02,Electronics,137,84.33,11553.21,West
+2024-11-02,Home & Kitchen,120,55.44,6652.8,West
+2024-11-03,Apparel,105,40.41,4243.05,North
+2024-11-03,Electronics,171,81.72,13974.12,North
+2024-11-03,Home & Kitchen,114,56.49,6439.86,North
+2024-11-04,Apparel,107,39.78,4256.46,South
+2024-11-04,Electronics,151,85.14,12856.14,South
+2024-11-04,Home & Kitchen,113,56.6,6395.8,South
+2024-11-05,Apparel,83,38.7,3212.1,East
+2024-11-05,Electronics,119,82.67,9837.73,East
+2024-11-05,Home & Kitchen,97,56.25,5456.25,East
+2024-11-06,Apparel,98,42.21,4136.58,West
+2024-11-06,Electronics,157,85.99,13500.43,West
+2024-11-06,Home & Kitchen,100,52.96,5296.0,West
+2024-11-07,Apparel,98,39.54,3874.92,North
+2024-11-07,Electronics,133,85.4,11358.2,North
+2024-11-07,Home & Kitchen,106,55.24,5855.44,North
+2024-11-08,Apparel,100,39.71,3971.0,South
+2024-11-08,Electronics,166,86.98,14438.68,South
+2024-11-08,Home & Kitchen,125,57.4,7175.0,South
+2024-11-09,Apparel,106,38.85,4118.1,East
+2024-11-09,Electronics,166,83.81,13912.46,East
+2024-11-09,Home & Kitchen,125,55.41,6926.25,East
+2024-11-10,Apparel,126,36.95,4655.7,West
+2024-11-10,Electronics,157,86.19,13531.83,West
+2024-11-10,Home & Kitchen,118,53.34,6294.12,West
+2024-11-11,Apparel,99,39.44,3904.56,North
+2024-11-11,Electronics,152,86.6,13163.2,North
+2024-11-11,Home & Kitchen,81,53.56,4338.36,North
+2024-11-12,Apparel,87,42.03,3656.61,South
+2024-11-12,Electronics,150,87.09,13063.5,South
+2024-11-12,Home & Kitchen,98,51.53,5049.94,South
+2024-11-13,Apparel,84,39.18,3291.12,East
+2024-11-13,Electronics,150,87.0,13050.0,East
+2024-11-13,Home & Kitchen,92,54.59,5022.28,East
+2024-11-14,Apparel,89,40.5,3604.5,West
+2024-11-14,Electronics,161,82.95,13354.95,West
+2024-11-14,Home & Kitchen,96,53.91,5175.36,West
+2024-11-15,Apparel,85,38.11,3239.35,North
+2024-11-15,Electronics,121,88.94,10761.74,North
+2024-11-15,Home & Kitchen,94,57.84,5436.96,North
+2024-11-16,Apparel,98,41.54,4070.92,South
+2024-11-16,Electronics,169,80.63,13626.47,South
+2024-11-16,Home & Kitchen,123,54.08,6651.84,South
+2024-11-17,Apparel,107,40.54,4337.78,East
+2024-11-17,Electronics,153,86.97,13306.41,East
+2024-11-17,Home & Kitchen,114,54.95,6264.3,East
+2024-11-18,Apparel,86,39.21,3372.06,West
+2024-11-18,Electronics,142,83.69,11883.98,West
+2024-11-18,Home & Kitchen,89,53.73,4781.97,West
+2024-11-19,Apparel,102,39.77,4056.54,North
+2024-11-19,Electronics,166,82.33,13666.78,North
+2024-11-19,Home & Kitchen,106,54.31,5756.86,North
+2024-11-20,Apparel,83,41.32,3429.56,South
+2024-11-20,Electronics,134,85.54,11462.36,South
+2024-11-20,Home & Kitchen,86,54.93,4723.98,South
+2024-11-21,Apparel,80,39.29,3143.2,East
+2024-11-21,Electronics,151,86.27,13026.77,East
+2024-11-21,Home & Kitchen,97,51.75,5019.75,East
+2024-11-22,Apparel,86,40.0,3440.0,West
+2024-11-22,Electronics,158,85.51,13510.58,West
+2024-11-22,Home & Kitchen,96,56.43,5417.28,West
+2024-11-23,Apparel,106,42.51,4506.06,North
+2024-11-23,Electronics,171,84.34,14422.14,North
+2024-11-23,Home & Kitchen,119,58.68,6982.92,North
+2024-11-24,Apparel,107,37.15,3975.05,South
+2024-11-24,Electronics,163,85.27,13899.01,South
+2024-11-24,Home & Kitchen,128,57.39,7345.92,South
+2024-11-25,Apparel,87,40.05,3484.35,East
+2024-11-25,Electronics,147,86.97,12784.59,East
+2024-11-25,Home & Kitchen,122,56.25,6862.5,East
+2024-11-26,Apparel,85,40.3,3425.5,West
+2024-11-26,Electronics,152,85.11,12936.72,West
+2024-11-26,Home & Kitchen,97,56.61,5491.17,West
+2024-11-27,Apparel,84,39.94,3354.96,North
+2024-11-27,Electronics,132,85.17,11242.44,North
+2024-11-27,Home & Kitchen,90,55.18,4966.2,North
+2024-11-28,Apparel,89,39.35,3502.15,South
+2024-11-28,Electronics,143,85.49,12225.07,South
+2024-11-28,Home & Kitchen,89,55.66,4953.74,South
+2024-11-29,Apparel,75,43.63,3272.25,East
+2024-11-29,Electronics,174,83.66,14556.84,East
+2024-11-29,Home & Kitchen,89,53.87,4794.43,East
+2024-11-30,Apparel,93,40.12,3731.16,West
+2024-11-30,Electronics,167,87.72,14649.24,West
+2024-11-30,Home & Kitchen,118,54.77,6462.86,West
+2024-12-01,Apparel,85,40.14,3411.9,North
+2024-12-01,Electronics,162,90.96,14735.52,North
+2024-12-01,Home & Kitchen,91,52.6,4786.6,North
+2024-12-02,Apparel,74,39.47,2920.78,South
+2024-12-02,Electronics,137,85.83,11758.71,South
+2024-12-02,Home & Kitchen,84,53.54,4497.36,South
+2024-12-03,Apparel,90,40.57,3651.3,East
+2024-12-03,Electronics,130,84.1,10933.0,East
+2024-12-03,Home & Kitchen,98,55.36,5425.28,East
+2024-12-04,Apparel,86,37.87,3256.82,West
+2024-12-04,Electronics,145,87.16,12638.2,West
+2024-12-04,Home & Kitchen,104,56.24,5848.96,West
+2024-12-05,Apparel,96,38.57,3702.72,North
+2024-12-05,Electronics,146,88.21,12878.66,North
+2024-12-05,Home & Kitchen,104,56.0,5824.0,North
+2024-12-06,Apparel,93,41.23,3834.39,South
+2024-12-06,Electronics,140,84.15,11781.0,South
+2024-12-06,Home & Kitchen,96,56.81,5453.76,South
+2024-12-07,Apparel,104,38.97,4052.88,East
+2024-12-07,Electronics,202,86.01,17374.02,East
+2024-12-07,Home & Kitchen,122,55.62,6785.64,East
+2024-12-08,Apparel,100,39.43,3943.0,West
+2024-12-08,Electronics,147,83.23,12234.81,West
+2024-12-08,Home & Kitchen,126,51.13,6442.38,West
+2024-12-09,Apparel,80,39.7,3176.0,North
+2024-12-09,Electronics,127,87.39,11098.53,North
+2024-12-09,Home & Kitchen,91,54.5,4959.5,North
+2024-12-10,Apparel,63,41.35,2605.05,South
+2024-12-10,Electronics,135,85.32,11518.2,South
+2024-12-10,Home & Kitchen,105,57.59,6046.95,South
+2024-12-11,Apparel,79,39.42,3114.18,East
+2024-12-11,Electronics,139,86.87,12074.93,East
+2024-12-11,Home & Kitchen,80,57.33,4586.4,East
+2024-12-12,Apparel,75,40.43,3032.25,West
+2024-12-12,Electronics,128,82.26,10529.28,West
+2024-12-12,Home & Kitchen,83,53.12,4408.96,West
+2024-12-13,Apparel,72,37.29,2684.88,North
+2024-12-13,Electronics,143,86.53,12373.79,North
+2024-12-13,Home & Kitchen,91,54.47,4956.77,North
+2024-12-14,Apparel,101,40.62,4102.62,South
+2024-12-14,Electronics,163,82.94,13519.22,South
+2024-12-14,Home & Kitchen,94,56.07,5270.58,South
+2024-12-15,Apparel,95,38.62,3668.9,East
+2024-12-15,Electronics,168,83.1,13960.8,East
+2024-12-15,Home & Kitchen,119,56.74,6752.06,East
+2024-12-16,Apparel,79,38.24,3020.96,West
+2024-12-16,Electronics,132,82.59,10901.88,West
+2024-12-16,Home & Kitchen,89,54.93,4888.77,West
+2024-12-17,Apparel,70,39.1,2737.0,North
+2024-12-17,Electronics,158,86.62,13685.96,North
+2024-12-17,Home & Kitchen,93,57.79,5374.47,North
+2024-12-18,Apparel,85,39.56,3362.6,South
+2024-12-18,Electronics,148,88.18,13050.64,South
+2024-12-18,Home & Kitchen,67,53.42,3579.14,South
+2024-12-19,Apparel,74,42.35,3133.9,East
+2024-12-19,Electronics,179,80.64,14434.56,East
+2024-12-19,Home & Kitchen,93,53.21,4948.53,East
+2024-12-20,Apparel,81,40.41,3273.21,West
+2024-12-20,Electronics,129,83.43,10762.47,West
+2024-12-20,Home & Kitchen,91,54.79,4985.89,West
+2024-12-21,Apparel,92,39.28,3613.76,North
+2024-12-21,Electronics,144,82.25,11844.0,North
+2024-12-21,Home & Kitchen,104,55.11,5731.44,North
+2024-12-22,Apparel,75,41.16,3087.0,South
+2024-12-22,Electronics,152,81.9,12448.8,South
+2024-12-22,Home & Kitchen,118,54.61,6443.98,South
+2024-12-23,Apparel,81,39.79,3222.99,East
+2024-12-23,Electronics,144,85.13,12258.72,East
+2024-12-23,Home & Kitchen,89,54.73,4870.97,East
+2024-12-24,Apparel,76,40.88,3106.88,West
+2024-12-24,Electronics,146,86.29,12598.34,West
+2024-12-24,Home & Kitchen,93,52.13,4848.09,West
+2024-12-25,Apparel,65,39.29,2553.85,North
+2024-12-25,Electronics,148,84.05,12439.4,North
+2024-12-25,Home & Kitchen,97,54.26,5263.22,North
+2024-12-26,Apparel,69,42.13,2906.97,South
+2024-12-26,Electronics,169,85.6,14466.4,South
+2024-12-26,Home & Kitchen,105,55.98,5877.9,South
+2024-12-27,Apparel,84,37.36,3138.24,East
+2024-12-27,Electronics,113,82.44,9315.72,East
+2024-12-27,Home & Kitchen,104,53.33,5546.32,East
+2024-12-28,Apparel,81,39.84,3227.04,West
+2024-12-28,Electronics,130,85.04,11055.2,West
+2024-12-28,Home & Kitchen,107,52.95,5665.65,West
+2024-12-29,Apparel,91,38.41,3495.31,North
+2024-12-29,Electronics,155,83.81,12990.55,North
+2024-12-29,Home & Kitchen,103,57.07,5878.21,North
+2024-12-30,Apparel,92,40.38,3714.96,South
+2024-12-30,Electronics,167,86.4,14428.8,South
+2024-12-30,Home & Kitchen,107,53.11,5682.77,South
+2024-12-31,Apparel,81,39.17,3172.77,East
+2024-12-31,Electronics,149,82.63,12311.87,East
+2024-12-31,Home & Kitchen,89,54.87,4883.43,East

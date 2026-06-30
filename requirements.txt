@@ -1,0 +1,18 @@
+# Core data stack (Python 3.9 compatible)
+pandas>=1.5,<2.3
+numpy>=1.23,<2.0
+
+# Forecasting. Prophet 1.1.x ships prebuilt Stan and runs fully offline.
+# If Prophet cannot be installed in your environment, the pipeline falls back
+# to a built-in trend + seasonality model (see src/forecast.py).
+prophet>=1.1,<1.2
+
+# Charts
+matplotlib>=3.6,<3.10
+
+# Tests
+pytest>=7.2,<9.0
+
+# Optional: production-only OpenAI support via OPENAI_API_KEY (NOT used in the
+# demo or tests, which run fully offline). Uncomment to enable.
+# openai>=1.0,<2.0
